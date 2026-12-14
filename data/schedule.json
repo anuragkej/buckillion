@@ -1,0 +1,60 @@
+{
+  "startDate": "2026-12-14",
+  "timeZone": "America/New_York",
+  "sets": [
+    [
+      "nicknames",
+      "eat_drink",
+      "heisman",
+      "landmarks",
+      "songs",
+      "big_ten",
+      "cabs_routes"
+    ],
+    [
+      "football_traditions",
+      "residence_halls",
+      "famous_alumni",
+      "libraries",
+      "michigan_week",
+      "venues",
+      "campus_slang"
+    ],
+    [
+      "title_years",
+      "colleges",
+      "student_orgs",
+      "ghost_buildings",
+      "inventions",
+      "weedout_courses",
+      "mascot"
+    ],
+    [
+      "presidents",
+      "cse_buildings",
+      "band_rituals",
+      "dining_halls",
+      "coaches",
+      "mirror_lake",
+      "hidden_spots"
+    ],
+    [
+      "honorary_idotters",
+      "orton_finds",
+      "roundball",
+      "colors",
+      "luck_traditions",
+      "varsity_sports",
+      "neighborhoods"
+    ],
+    [
+      "regional_campuses",
+      "student_media",
+      "shoe_concerts",
+      "cabs_stops",
+      "block_sections",
+      "register_buildings",
+      "hardware"
+    ]
+  ]
+}
