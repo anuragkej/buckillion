@@ -1,0 +1,4857 @@
+[
+  {
+    "id": "nicknames",
+    "text": "Name a nickname students use for an Ohio State place",
+    "hint": "What people say out loud, not the name on the sign.",
+    "source": "https://ohiostatebuckeyes.com",
+    "tags": [
+      "slang",
+      "campus"
+    ],
+    "golden": "The House That Harley Built",
+    "goldenWhy": "Chic Harley's crowds in 1919 are why the stadium campaign started. The building is still called the house he built.",
+    "decoys": [
+      {
+        "names": [
+          "Ohio Stadium",
+          "the stadium"
+        ],
+        "why": "That's the name on the sign. Students say the Shoe."
+      },
+      {
+        "names": [
+          "Schottenstein Center",
+          "the Schottenstein Center"
+        ],
+        "why": "Students just say the Schott."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "The Shoe",
+          "Shoe",
+          "the Shoe"
+        ],
+        "points": 10,
+        "sharePct": 20,
+        "note": ""
+      },
+      {
+        "names": [
+          "The Oval",
+          "Oval"
+        ],
+        "points": 10,
+        "sharePct": 14,
+        "note": ""
+      },
+      {
+        "names": [
+          "The Horseshoe",
+          "Horseshoe"
+        ],
+        "points": 15,
+        "sharePct": 9,
+        "note": ""
+      },
+      {
+        "names": [
+          "The Schott",
+          "Schott",
+          "Schottenstein"
+        ],
+        "points": 30,
+        "sharePct": 6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Oval Beach"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "The NutHouse",
+          "NutHouse",
+          "Nut House",
+          "Buckeye NutHouse"
+        ],
+        "points": 60,
+        "sharePct": 2.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "C-Deck",
+          "C Deck",
+          "C deck"
+        ],
+        "points": 85,
+        "sharePct": 0.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "The House That Harley Built",
+          "House That Harley Built",
+          "Harley Built"
+        ],
+        "points": 100,
+        "sharePct": 0.25,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "eat_drink",
+    "text": "Name a place to eat or drink on or right next to campus",
+    "hint": "A dining hall, cafe, bar, truck, or restaurant students actually name. Past or present.",
+    "source": "https://www.wosu.org/news/2018-06-11/youre-not-imagining-it-north-high-street-really-has-changed",
+    "tags": [
+      "food"
+    ],
+    "golden": "Parker Dairy Store",
+    "goldenWhy": "You can buy a Drumstick there. Ohio State professors helped invent it by coating the cone in chocolate so it would not go soggy.",
+    "decoys": [
+      {
+        "names": [
+          "McDonald's",
+          "McDonalds"
+        ],
+        "why": "A High Street landmark during Michigan week, not a campus kitchen."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Buckeye Donuts",
+          "Buckeye Donut"
+        ],
+        "points": 10,
+        "sharePct": 16,
+        "note": ""
+      },
+      {
+        "names": [
+          "Traditions at Scott",
+          "Scott Traditions",
+          "Traditions Scott"
+        ],
+        "points": 10,
+        "sharePct": 12,
+        "note": ""
+      },
+      {
+        "names": [
+          "Raising Cane's",
+          "Canes",
+          "Raising Canes",
+          "Cane's"
+        ],
+        "points": 10,
+        "sharePct": 10,
+        "note": ""
+      },
+      {
+        "names": [
+          "Sloopy's Diner",
+          "Sloopys",
+          "Sloopy's",
+          "Sloopys Diner"
+        ],
+        "points": 15,
+        "sharePct": 8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Woody's Tavern",
+          "Woodys",
+          "Woody's"
+        ],
+        "points": 30,
+        "sharePct": 5.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Marketplace on Neil",
+          "Neil Marketplace",
+          "the Marketplace"
+        ],
+        "points": 30,
+        "sharePct": 4.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Out-R-Inn",
+          "Out R Inn",
+          "Outrinn",
+          "the Out-R-Inn"
+        ],
+        "points": 30,
+        "sharePct": 3.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Union Market"
+        ],
+        "points": 30,
+        "sharePct": 3.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Oxley's by the Numbers",
+          "Oxleys",
+          "Oxley's"
+        ],
+        "points": 60,
+        "sharePct": 2.0,
+        "note": ""
+      },
+      {
+        "names": [
+          "Curl Market",
+          "Curl Hall",
+          "Curl"
+        ],
+        "points": 60,
+        "sharePct": 1.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Mirror Lake Eatery"
+        ],
+        "points": 60,
+        "sharePct": 1.3,
+        "note": ""
+      },
+      {
+        "names": [
+          "Varsity Club"
+        ],
+        "points": 60,
+        "sharePct": 1.1,
+        "note": ""
+      },
+      {
+        "names": [
+          "Espress-OH",
+          "Espress OH",
+          "Espress O-H"
+        ],
+        "points": 85,
+        "sharePct": 0.7,
+        "note": ""
+      },
+      {
+        "names": [
+          "Dos Hermanos",
+          "Dos Hermanos Taco Truck"
+        ],
+        "points": 85,
+        "sharePct": 0.55,
+        "note": ""
+      },
+      {
+        "names": [
+          "Moy's",
+          "Moys"
+        ],
+        "points": 85,
+        "sharePct": 0.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Parker Dairy Store",
+          "Parker Dairy",
+          "the Dairy Store"
+        ],
+        "points": 100,
+        "sharePct": 0.22,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "heisman",
+    "text": "Name an Ohio State Heisman Trophy winner",
+    "hint": "The player. Seven Buckeyes have won it, Archie twice.",
+    "source": "https://ohiostatebuckeyes.com",
+    "tags": [
+      "football"
+    ],
+    "golden": "Les Horvath",
+    "goldenWhy": "The first Buckeye Heisman, in 1944. His number 22 is the one the program retired.",
+    "decoys": [
+      {
+        "names": [
+          "Orlando Pace",
+          "Pace"
+        ],
+        "why": "Two Lombardi trophies. No Heisman."
+      },
+      {
+        "names": [
+          "Ezekiel Elliott",
+          "Zeke",
+          "Elliott"
+        ],
+        "why": "A star, not a Heisman winner."
+      },
+      {
+        "names": [
+          "Maurice Clarett",
+          "Clarett"
+        ],
+        "why": "A star, not a Heisman winner."
+      },
+      {
+        "names": [
+          "Chris Spielman",
+          "Spielman"
+        ],
+        "why": "A Lombardi winner, not a Heisman winner."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Archie Griffin",
+          "Archie",
+          "Griffin"
+        ],
+        "points": 10,
+        "sharePct": 22,
+        "note": ""
+      },
+      {
+        "names": [
+          "Eddie George",
+          "Eddie",
+          "George"
+        ],
+        "points": 10,
+        "sharePct": 14,
+        "note": ""
+      },
+      {
+        "names": [
+          "Troy Smith",
+          "Troy"
+        ],
+        "points": 10,
+        "sharePct": 11,
+        "note": ""
+      },
+      {
+        "names": [
+          "Howard Cassady",
+          "Hopalong Cassady",
+          "Hopalong",
+          "Cassady"
+        ],
+        "points": 30,
+        "sharePct": 6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Vic Janowicz",
+          "Janowicz",
+          "Vic Janowicz"
+        ],
+        "points": 60,
+        "sharePct": 2.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Les Horvath",
+          "Horvath",
+          "Les"
+        ],
+        "points": 100,
+        "sharePct": 0.3,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "landmarks",
+    "text": "Name a landmark on the Columbus campus",
+    "hint": "A building, lawn, lake, or stadium a visitor could find on a map.",
+    "source": "https://library.osu.edu/archives",
+    "tags": [
+      "campus"
+    ],
+    "golden": "40th Parallel Marker",
+    "goldenWhy": "A stone between University Hall and the Main Library. It marks the line of latitude the campus sits on.",
+    "decoys": [
+      {
+        "names": [
+          "the Shoe"
+        ],
+        "why": "Use the place, or its nickname on the nickname prompt. Here, Ohio Stadium counts."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Ohio Stadium",
+          "the Stadium"
+        ],
+        "points": 10,
+        "sharePct": 18,
+        "note": ""
+      },
+      {
+        "names": [
+          "The Oval"
+        ],
+        "points": 10,
+        "sharePct": 14,
+        "note": ""
+      },
+      {
+        "names": [
+          "Ohio Union"
+        ],
+        "points": 10,
+        "sharePct": 11,
+        "note": ""
+      },
+      {
+        "names": [
+          "Thompson Library",
+          "the Main Library",
+          "Main Library"
+        ],
+        "points": 10,
+        "sharePct": 9,
+        "note": ""
+      },
+      {
+        "names": [
+          "Mirror Lake"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "RPAC",
+          "the RPAC",
+          "Recreation and Physical Activity Center"
+        ],
+        "points": 30,
+        "sharePct": 4.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Orton Hall"
+        ],
+        "points": 30,
+        "sharePct": 3.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Wexner Center",
+          "the Wexner",
+          "Wex"
+        ],
+        "points": 30,
+        "sharePct": 3.1,
+        "note": ""
+      },
+      {
+        "names": [
+          "Hayes Hall"
+        ],
+        "points": 60,
+        "sharePct": 2.0,
+        "note": ""
+      },
+      {
+        "names": [
+          "St. John Arena",
+          "Saint John Arena",
+          "St John Arena"
+        ],
+        "points": 60,
+        "sharePct": 1.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Browning Amphitheater",
+          "Browning Amphitheatre",
+          "Browning"
+        ],
+        "points": 60,
+        "sharePct": 1.3,
+        "note": ""
+      },
+      {
+        "names": [
+          "Chadwick Arboretum",
+          "Chadwick",
+          "the Arboretum"
+        ],
+        "points": 85,
+        "sharePct": 0.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Jack Nicklaus Museum",
+          "Nicklaus Museum"
+        ],
+        "points": 85,
+        "sharePct": 0.55,
+        "note": ""
+      },
+      {
+        "names": [
+          "Hale Hall"
+        ],
+        "points": 85,
+        "sharePct": 0.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "40th Parallel Marker",
+          "the 40th parallel",
+          "40th parallel",
+          "parallel marker"
+        ],
+        "points": 100,
+        "sharePct": 0.2,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "songs",
+    "text": "Name a song the band or the crowd actually performs",
+    "hint": "A fight song, the alma mater, or a Skull Session hymn. Not the chant letters by themselves.",
+    "source": "https://tbdbitl.osu.edu",
+    "tags": [
+      "band",
+      "traditions"
+    ],
+    "golden": "The Navy Hymn",
+    "goldenWhy": "Eternal Father, Strong to Save. The band plays it at Skull Session, and a lot of people know the tune without the title.",
+    "decoys": [
+      {
+        "names": [
+          "OHIO",
+          "O-H-I-O",
+          "OH-IO"
+        ],
+        "why": "That's the chant. Name the song underneath it."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Carmen Ohio",
+          "Carmen"
+        ],
+        "points": 10,
+        "sharePct": 20,
+        "note": ""
+      },
+      {
+        "names": [
+          "Across the Field"
+        ],
+        "points": 10,
+        "sharePct": 14,
+        "note": ""
+      },
+      {
+        "names": [
+          "Hang On Sloopy",
+          "Sloopy"
+        ],
+        "points": 10,
+        "sharePct": 11,
+        "note": ""
+      },
+      {
+        "names": [
+          "Buckeye Battle Cry",
+          "Battle Cry"
+        ],
+        "points": 15,
+        "sharePct": 8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Le Regiment de Sambre et Meuse",
+          "Le Regiment",
+          "Sambre et Meuse",
+          "the Script Ohio song"
+        ],
+        "points": 60,
+        "sharePct": 2.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "The Navy Hymn",
+          "Navy Hymn",
+          "Eternal Father Strong to Save",
+          "Eternal Father"
+        ],
+        "points": 100,
+        "sharePct": 0.28,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "big_ten",
+    "text": "Name a Big Ten school Ohio State plays",
+    "hint": "A current member, or Chicago, the old Western Conference school that left.",
+    "source": "https://ohiostatebuckeyes.com",
+    "tags": [
+      "football"
+    ],
+    "golden": "Chicago",
+    "goldenWhy": "A founding Western Conference member. It dropped football in 1939 and left the conference in 1946. The series is ancient history.",
+    "decoys": [
+      {
+        "names": [
+          "Ohio State",
+          "OSU",
+          "the Buckeyes"
+        ],
+        "why": "That's you. Name an opponent."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Michigan"
+        ],
+        "points": 10,
+        "sharePct": 20,
+        "note": ""
+      },
+      {
+        "names": [
+          "Penn State",
+          "Pennsylvania State"
+        ],
+        "points": 10,
+        "sharePct": 12,
+        "note": ""
+      },
+      {
+        "names": [
+          "Michigan State",
+          "MSU"
+        ],
+        "points": 15,
+        "sharePct": 8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Wisconsin"
+        ],
+        "points": 30,
+        "sharePct": 5.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "USC",
+          "Southern Cal",
+          "Southern California"
+        ],
+        "points": 30,
+        "sharePct": 4.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Oregon"
+        ],
+        "points": 30,
+        "sharePct": 4.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Iowa"
+        ],
+        "points": 30,
+        "sharePct": 3.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Indiana"
+        ],
+        "points": 30,
+        "sharePct": 3.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Nebraska"
+        ],
+        "points": 60,
+        "sharePct": 2.0,
+        "note": ""
+      },
+      {
+        "names": [
+          "UCLA"
+        ],
+        "points": 60,
+        "sharePct": 1.7,
+        "note": ""
+      },
+      {
+        "names": [
+          "Washington"
+        ],
+        "points": 60,
+        "sharePct": 1.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Minnesota"
+        ],
+        "points": 60,
+        "sharePct": 1.3,
+        "note": ""
+      },
+      {
+        "names": [
+          "Purdue"
+        ],
+        "points": 60,
+        "sharePct": 1.1,
+        "note": ""
+      },
+      {
+        "names": [
+          "Illinois"
+        ],
+        "points": 60,
+        "sharePct": 1.0,
+        "note": ""
+      },
+      {
+        "names": [
+          "Rutgers"
+        ],
+        "points": 85,
+        "sharePct": 0.7,
+        "note": ""
+      },
+      {
+        "names": [
+          "Maryland"
+        ],
+        "points": 85,
+        "sharePct": 0.55,
+        "note": ""
+      },
+      {
+        "names": [
+          "Northwestern"
+        ],
+        "points": 85,
+        "sharePct": 0.45,
+        "note": ""
+      },
+      {
+        "names": [
+          "Chicago",
+          "University of Chicago"
+        ],
+        "points": 100,
+        "sharePct": 0.2,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "cabs_routes",
+    "text": "Name a CABS bus route",
+    "hint": "A current Campus Area Bus Service route. The code or the full name works. There are four.",
+    "source": "https://ttm.osu.edu/cabs",
+    "tags": [
+      "transport"
+    ],
+    "golden": "Med Center Express",
+    "goldenWhy": "The MC is the one that still rolls after midnight, hauling hospital shifts between Carmack and the medical center.",
+    "decoys": [
+      {
+        "names": [
+          "COTA",
+          "the COTA",
+          "CBUS",
+          "CMAX"
+        ],
+        "why": "That's city transit. CABS is the free campus system."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Campus Connector",
+          "CC",
+          "the Connector"
+        ],
+        "points": 10,
+        "sharePct": 28,
+        "note": ""
+      },
+      {
+        "names": [
+          "Campus Loop South",
+          "CLS",
+          "South Loop",
+          "Campus Loop"
+        ],
+        "points": 30,
+        "sharePct": 12,
+        "note": ""
+      },
+      {
+        "names": [
+          "East Residential",
+          "ER"
+        ],
+        "points": 60,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Med Center Express",
+          "MC",
+          "Medical Center Express",
+          "Med Center"
+        ],
+        "points": 100,
+        "sharePct": 0.35,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "football_traditions",
+    "text": "Name an Ohio State football tradition",
+    "hint": "A game-day ritual, award, or ceremony tied to the football program.",
+    "source": "https://ohiostatebuckeyes.com/sports/2018/6/4/football-traditions",
+    "tags": [
+      "football",
+      "traditions"
+    ],
+    "golden": "Illibuck Trophy",
+    "goldenWhy": "The prize for beating Illinois was a live turtle until 1927. It has been a wooden replica ever since.",
+    "decoys": [],
+    "answers": [
+      {
+        "names": [
+          "Script Ohio",
+          "dotting the i",
+          "dot the i"
+        ],
+        "points": 10,
+        "sharePct": 16,
+        "note": ""
+      },
+      {
+        "names": [
+          "Skull Session",
+          "Skull Sessions"
+        ],
+        "points": 10,
+        "sharePct": 12,
+        "note": ""
+      },
+      {
+        "names": [
+          "Gold Pants",
+          "Gold Pants charm",
+          "Gold Pants Club"
+        ],
+        "points": 10,
+        "sharePct": 10,
+        "note": ""
+      },
+      {
+        "names": [
+          "Crossing out the M",
+          "crossing out the Ms",
+          "the Ms",
+          "red tape"
+        ],
+        "points": 15,
+        "sharePct": 7.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Carmen Ohio"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Buckeye Grove"
+        ],
+        "points": 30,
+        "sharePct": 4.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Buckeye Leaves",
+          "helmet stickers",
+          "buckeye leaf"
+        ],
+        "points": 30,
+        "sharePct": 3.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Hang On Sloopy"
+        ],
+        "points": 30,
+        "sharePct": 3.1,
+        "note": ""
+      },
+      {
+        "names": [
+          "Victory Bell"
+        ],
+        "points": 30,
+        "sharePct": 2.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Tunnel of Pride"
+        ],
+        "points": 60,
+        "sharePct": 1.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Senior Tackle"
+        ],
+        "points": 60,
+        "sharePct": 1.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Ramp Entrance",
+          "the Ramp"
+        ],
+        "points": 60,
+        "sharePct": 1.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Card stunts",
+          "card stunt"
+        ],
+        "points": 60,
+        "sharePct": 1.0,
+        "note": ""
+      },
+      {
+        "names": [
+          "Captain's Breakfast",
+          "Captains Breakfast"
+        ],
+        "points": 85,
+        "sharePct": 0.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Illibuck Trophy",
+          "Illibuck",
+          "the Illibuck"
+        ],
+        "points": 100,
+        "sharePct": 0.22,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "residence_halls",
+    "text": "Name an Ohio State residence hall",
+    "hint": "A hall, tower, or house. North, South, and West Campus clusters all count. A neighborhood name does not.",
+    "source": "https://housing.osu.edu",
+    "tags": [
+      "housing"
+    ],
+    "golden": "Lawrence Tower",
+    "goldenWhy": "It was a Holiday Inn. The university converted the hotel and named it for astronaut Robert Lawrence.",
+    "decoys": [
+      {
+        "names": [
+          "North Campus",
+          "South Campus",
+          "West Campus"
+        ],
+        "why": "That's a cluster, not a hall. Name the building."
+      },
+      {
+        "names": [
+          "Curl",
+          "Curl Hall"
+        ],
+        "why": "Curl is a dining hall."
+      },
+      {
+        "names": [
+          "the Towers"
+        ],
+        "why": "Name Lincoln or Morrill."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Lincoln Tower",
+          "Lincoln"
+        ],
+        "points": 10,
+        "sharePct": 16,
+        "note": ""
+      },
+      {
+        "names": [
+          "Morrill Tower",
+          "Morrill"
+        ],
+        "points": 10,
+        "sharePct": 12,
+        "note": ""
+      },
+      {
+        "names": [
+          "Taylor Tower",
+          "Taylor"
+        ],
+        "points": 10,
+        "sharePct": 9,
+        "note": ""
+      },
+      {
+        "names": [
+          "Park-Stradley",
+          "Park Stradley",
+          "Park",
+          "Stradley"
+        ],
+        "points": 30,
+        "sharePct": 5.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Smith-Steeb",
+          "Smith Steeb",
+          "Steeb"
+        ],
+        "points": 30,
+        "sharePct": 4.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Jones Tower",
+          "Jones"
+        ],
+        "points": 30,
+        "sharePct": 4.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Scott House",
+          "Scott"
+        ],
+        "points": 30,
+        "sharePct": 3.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Blackburn House",
+          "Blackburn"
+        ],
+        "points": 30,
+        "sharePct": 3.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Houston House",
+          "Houston"
+        ],
+        "points": 30,
+        "sharePct": 2.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Drackett Tower",
+          "Drackett"
+        ],
+        "points": 60,
+        "sharePct": 1.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Morrison Tower",
+          "Morrison"
+        ],
+        "points": 60,
+        "sharePct": 1.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Mack Hall",
+          "Mack"
+        ],
+        "points": 60,
+        "sharePct": 1.3,
+        "note": ""
+      },
+      {
+        "names": [
+          "Baker Hall",
+          "Baker East",
+          "Baker West",
+          "Baker"
+        ],
+        "points": 60,
+        "sharePct": 1.1,
+        "note": ""
+      },
+      {
+        "names": [
+          "Siebert Hall",
+          "Siebert"
+        ],
+        "points": 60,
+        "sharePct": 1.0,
+        "note": ""
+      },
+      {
+        "names": [
+          "Torres House",
+          "Torres"
+        ],
+        "points": 60,
+        "sharePct": 0.9,
+        "note": ""
+      },
+      {
+        "names": [
+          "Canfield Hall",
+          "Canfield"
+        ],
+        "points": 85,
+        "sharePct": 0.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Barrett House",
+          "Barrett"
+        ],
+        "points": 85,
+        "sharePct": 0.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Nosker House",
+          "Nosker"
+        ],
+        "points": 85,
+        "sharePct": 0.45,
+        "note": ""
+      },
+      {
+        "names": [
+          "Raney House",
+          "Raney"
+        ],
+        "points": 85,
+        "sharePct": 0.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Worthington Building",
+          "Worthington"
+        ],
+        "points": 85,
+        "sharePct": 0.35,
+        "note": ""
+      },
+      {
+        "names": [
+          "Paterson Hall",
+          "Paterson"
+        ],
+        "points": 85,
+        "sharePct": 0.32,
+        "note": ""
+      },
+      {
+        "names": [
+          "Lawrence Tower",
+          "Lawrence"
+        ],
+        "points": 100,
+        "sharePct": 0.2,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "famous_alumni",
+    "text": "Name a famous Ohio State alum",
+    "hint": "Someone who studied here and ended up on the university's prominent-alumni or prize lists. Coaches who only worked here do not count.",
+    "source": "https://library.osu.edu",
+    "tags": [
+      "alumni"
+    ],
+    "golden": "David Huffman",
+    "goldenWhy": "He did his bachelor's and master's at Ohio State. Huffman coding, the compression trick inside zip files, came out of his later doctoral work.",
+    "decoys": [
+      {
+        "names": [
+          "Urban Meyer",
+          "Meyer"
+        ],
+        "why": "He coached here. He is not an alum."
+      },
+      {
+        "names": [
+          "Ryan Day"
+        ],
+        "why": "He coaches here. He is not an alum."
+      },
+      {
+        "names": [
+          "Woody Hayes",
+          "Woody"
+        ],
+        "why": "The coach, not an alum on this list."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Jesse Owens",
+          "Owens"
+        ],
+        "points": 10,
+        "sharePct": 14,
+        "note": ""
+      },
+      {
+        "names": [
+          "Jack Nicklaus",
+          "Nicklaus"
+        ],
+        "points": 10,
+        "sharePct": 11,
+        "note": ""
+      },
+      {
+        "names": [
+          "Kirk Herbstreit",
+          "Herbstreit"
+        ],
+        "points": 10,
+        "sharePct": 9,
+        "note": ""
+      },
+      {
+        "names": [
+          "Patricia Heaton",
+          "Heaton"
+        ],
+        "points": 30,
+        "sharePct": 4.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "R. L. Stine",
+          "RL Stine",
+          "R.L. Stine",
+          "Stine"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "John Kasich",
+          "Kasich"
+        ],
+        "points": 30,
+        "sharePct": 3.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "JD Vance",
+          "J.D. Vance",
+          "Vance"
+        ],
+        "points": 30,
+        "sharePct": 3.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Archie Griffin"
+        ],
+        "points": 30,
+        "sharePct": 2.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Roy Lichtenstein",
+          "Lichtenstein"
+        ],
+        "points": 60,
+        "sharePct": 1.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Tyler Joseph",
+          "twenty one pilots",
+          "Twenty One Pilots"
+        ],
+        "points": 60,
+        "sharePct": 1.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Larry Sanger",
+          "Sanger"
+        ],
+        "points": 60,
+        "sharePct": 1.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Jack Buck"
+        ],
+        "points": 60,
+        "sharePct": 1.1,
+        "note": ""
+      },
+      {
+        "names": [
+          "Jim Jinkins",
+          "Jinkins",
+          "Doug"
+        ],
+        "points": 60,
+        "sharePct": 1.0,
+        "note": ""
+      },
+      {
+        "names": [
+          "Roy Plunkett",
+          "Plunkett"
+        ],
+        "points": 85,
+        "sharePct": 0.7,
+        "note": ""
+      },
+      {
+        "names": [
+          "Charles Kettering",
+          "Kettering"
+        ],
+        "points": 85,
+        "sharePct": 0.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Mary Oliver"
+        ],
+        "points": 85,
+        "sharePct": 0.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Paul Flory",
+          "Flory"
+        ],
+        "points": 85,
+        "sharePct": 0.42,
+        "note": ""
+      },
+      {
+        "names": [
+          "Melvin De Groote",
+          "De Groote",
+          "DeGroote"
+        ],
+        "points": 85,
+        "sharePct": 0.36,
+        "note": ""
+      },
+      {
+        "names": [
+          "David Huffman",
+          "Huffman",
+          "David A. Huffman"
+        ],
+        "points": 100,
+        "sharePct": 0.18,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "libraries",
+    "text": "Name an Ohio State library",
+    "hint": "A University Libraries location on the Columbus campus, including the ones hiding inside other buildings.",
+    "source": "https://library.osu.edu/locations",
+    "tags": [
+      "campus"
+    ],
+    "golden": "Hilandar Research Library",
+    "goldenWhy": "The largest collection of medieval Slavic manuscripts on microform, sitting inside Thompson. A library hiding in the library.",
+    "decoys": [
+      {
+        "names": [
+          "the library"
+        ],
+        "why": "Which one? Thompson is the usual answer."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Thompson Library",
+          "Thompson",
+          "the Main Library",
+          "Main Library"
+        ],
+        "points": 10,
+        "sharePct": 22,
+        "note": ""
+      },
+      {
+        "names": [
+          "18th Avenue Library",
+          "18th Ave Library",
+          "SEL",
+          "Science and Engineering Library",
+          "eighteenth avenue library"
+        ],
+        "points": 15,
+        "sharePct": 9,
+        "note": ""
+      },
+      {
+        "names": [
+          "Billy Ireland Cartoon Library",
+          "Billy Ireland",
+          "Cartoon Library",
+          "BICLM"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Geology Library",
+          "Orton Library",
+          "Orton Hall Library"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Health Sciences Library",
+          "Health Sciences",
+          "Prior Hall"
+        ],
+        "points": 60,
+        "sharePct": 2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Moritz Law Library",
+          "Law Library",
+          "the Law Library",
+          "Drinko"
+        ],
+        "points": 60,
+        "sharePct": 1.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Architecture Library",
+          "Knowlton Library"
+        ],
+        "points": 60,
+        "sharePct": 1.3,
+        "note": ""
+      },
+      {
+        "names": [
+          "Fine Arts Library"
+        ],
+        "points": 85,
+        "sharePct": 0.7,
+        "note": ""
+      },
+      {
+        "names": [
+          "Music and Dance Library",
+          "Music Library"
+        ],
+        "points": 85,
+        "sharePct": 0.55,
+        "note": ""
+      },
+      {
+        "names": [
+          "Veterinary Medicine Library",
+          "Vet Med Library"
+        ],
+        "points": 85,
+        "sharePct": 0.45,
+        "note": ""
+      },
+      {
+        "names": [
+          "FAES Library",
+          "Agriculture Library",
+          "Food Agricultural and Environmental Sciences Library"
+        ],
+        "points": 85,
+        "sharePct": 0.38,
+        "note": ""
+      },
+      {
+        "names": [
+          "Hilandar Research Library",
+          "Hilandar",
+          "Hilandar Library"
+        ],
+        "points": 100,
+        "sharePct": 0.2,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "michigan_week",
+    "text": "Name a Michigan week tradition",
+    "hint": "Something Buckeyes do because That Team is on the schedule. The lake jump is not an answer here.",
+    "source": "https://ohiostatebuckeyes.com",
+    "tags": [
+      "football",
+      "traditions"
+    ],
+    "golden": "Blood Battle",
+    "goldenWhy": "Versiti's rivalry blood drive. The two schools compete to donate more during the week. The trophy is a pint.",
+    "decoys": [
+      {
+        "names": [
+          "Mirror Lake jump",
+          "the jump",
+          "jumping in the lake",
+          "lake jump"
+        ],
+        "why": "That one stays out of the dive."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Crossing out the M",
+          "crossing out the Ms",
+          "the Ms",
+          "red tape",
+          "taping the M"
+        ],
+        "points": 10,
+        "sharePct": 20,
+        "note": ""
+      },
+      {
+        "names": [
+          "Gold Pants"
+        ],
+        "points": 10,
+        "sharePct": 12,
+        "note": ""
+      },
+      {
+        "names": [
+          "Scarlet Letter Saturday"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Rivalry Run"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Tunnel of Pride"
+        ],
+        "points": 60,
+        "sharePct": 2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Blood Battle",
+          "the Blood Battle"
+        ],
+        "points": 100,
+        "sharePct": 0.3,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "venues",
+    "text": "Name a place Buckeye teams play or train",
+    "hint": "A stadium, arena, field, or pool on campus. The football stadium counts.",
+    "source": "https://ohiostatebuckeyes.com",
+    "tags": [
+      "athletics"
+    ],
+    "golden": "McCorkle Aquatic Pavilion",
+    "goldenWhy": "The pool across from the RPAC. Students can get in free, which is why the people who know it seem personally offended that you don't.",
+    "decoys": [],
+    "answers": [
+      {
+        "names": [
+          "Ohio Stadium",
+          "the Shoe",
+          "the Horseshoe"
+        ],
+        "points": 10,
+        "sharePct": 18,
+        "note": ""
+      },
+      {
+        "names": [
+          "Schottenstein Center",
+          "the Schott",
+          "the Schott"
+        ],
+        "points": 10,
+        "sharePct": 12,
+        "note": ""
+      },
+      {
+        "names": [
+          "St. John Arena",
+          "Saint John Arena",
+          "St John Arena"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "RPAC"
+        ],
+        "points": 30,
+        "sharePct": 4.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Jesse Owens Memorial Stadium",
+          "Jesse Owens Stadium"
+        ],
+        "points": 30,
+        "sharePct": 3.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Covelli Center",
+          "the Covelli"
+        ],
+        "points": 60,
+        "sharePct": 2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Bill Davis Stadium"
+        ],
+        "points": 60,
+        "sharePct": 1.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Woody Hayes Athletic Center",
+          "WHAC",
+          "the Woody"
+        ],
+        "points": 60,
+        "sharePct": 1.3,
+        "note": ""
+      },
+      {
+        "names": [
+          "Ohio State Golf Club",
+          "the Scarlet course",
+          "Scarlet course"
+        ],
+        "points": 85,
+        "sharePct": 0.7,
+        "note": ""
+      },
+      {
+        "names": [
+          "McCorkle Aquatic Pavilion",
+          "McCorkle",
+          "the Aquatic Pavilion"
+        ],
+        "points": 100,
+        "sharePct": 0.25,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "campus_slang",
+    "text": "Name a piece of campus slang, a local character, or a phrase students actually say",
+    "hint": "Words and in-jokes. A building's official name belongs on another prompt.",
+    "source": "https://u.osu.edu/uofye",
+    "tags": [
+      "slang"
+    ],
+    "golden": "Afro Duck",
+    "goldenWhy": "A crested mallard at Mirror Lake who became a campus celebrity, complete with a Twitter account.",
+    "decoys": [],
+    "answers": [
+      {
+        "names": [
+          "BuckID",
+          "Buck ID"
+        ],
+        "points": 10,
+        "sharePct": 16,
+        "note": ""
+      },
+      {
+        "names": [
+          "O-H-I-O",
+          "OHIO chant",
+          "OH-IO"
+        ],
+        "points": 10,
+        "sharePct": 14,
+        "note": ""
+      },
+      {
+        "names": [
+          "Go Bucks"
+        ],
+        "points": 10,
+        "sharePct": 10,
+        "note": ""
+      },
+      {
+        "names": [
+          "Oval Beach"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "34 Chitt",
+          "34 Chittenden",
+          "thirty four chitt"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "TBDBITL",
+          "The Best Damn Band in the Land"
+        ],
+        "points": 30,
+        "sharePct": 3.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "the Lantern",
+          "Lantern"
+        ],
+        "points": 60,
+        "sharePct": 1.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Buckeye Nuthouse"
+        ],
+        "points": 85,
+        "sharePct": 0.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Afro Duck",
+          "the Afro Duck"
+        ],
+        "points": 100,
+        "sharePct": 0.22,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "title_years",
+    "text": "Name a year of a football national title Ohio State claims",
+    "hint": "The season year, not the January date of a playoff game. The university claims nine.",
+    "source": "https://ohiostatebuckeyes.com",
+    "tags": [
+      "football"
+    ],
+    "golden": "1942",
+    "goldenWhy": "Paul Brown's Buckeyes. The first title the university claims, in the middle of the war.",
+    "decoys": [
+      {
+        "names": [
+          "1960"
+        ],
+        "why": "That was the men's basketball title."
+      },
+      {
+        "names": [
+          "2025 season"
+        ],
+        "why": "The January game belongs to the 2024 season."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "2014"
+        ],
+        "points": 10,
+        "sharePct": 18,
+        "note": ""
+      },
+      {
+        "names": [
+          "2024",
+          "2025"
+        ],
+        "points": 10,
+        "sharePct": 14,
+        "note": ""
+      },
+      {
+        "names": [
+          "2002"
+        ],
+        "points": 10,
+        "sharePct": 11,
+        "note": ""
+      },
+      {
+        "names": [
+          "1968"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "1970"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "1954"
+        ],
+        "points": 60,
+        "sharePct": 2,
+        "note": ""
+      },
+      {
+        "names": [
+          "1957"
+        ],
+        "points": 60,
+        "sharePct": 1.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "1961"
+        ],
+        "points": 85,
+        "sharePct": 0.7,
+        "note": ""
+      },
+      {
+        "names": [
+          "1942"
+        ],
+        "points": 100,
+        "sharePct": 0.25,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "colleges",
+    "text": "Name one of Ohio State's colleges",
+    "hint": "A college, not a major. Engineering counts. CSE does not. The Graduate School counts too.",
+    "source": "https://www.osu.edu",
+    "tags": [
+      "academics"
+    ],
+    "golden": "College of Veterinary Medicine",
+    "goldenWhy": "The vet school sits on the west campus, which is why you mostly meet those students on the bus, in scrubs.",
+    "decoys": [
+      {
+        "names": [
+          "CSE",
+          "computer science",
+          "computer science and engineering"
+        ],
+        "why": "That's a major inside Engineering."
+      },
+      {
+        "names": [
+          "Knowlton",
+          "Knowlton School"
+        ],
+        "why": "Knowlton is a school inside Engineering."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "College of Engineering",
+          "Engineering"
+        ],
+        "points": 10,
+        "sharePct": 14,
+        "note": ""
+      },
+      {
+        "names": [
+          "College of Arts and Sciences",
+          "Arts and Sciences",
+          "Arts & Sciences",
+          "ASC"
+        ],
+        "points": 10,
+        "sharePct": 11,
+        "note": ""
+      },
+      {
+        "names": [
+          "Fisher College of Business",
+          "Fisher",
+          "College of Business",
+          "Business School"
+        ],
+        "points": 10,
+        "sharePct": 9,
+        "note": ""
+      },
+      {
+        "names": [
+          "College of Medicine",
+          "Medicine",
+          "Med School"
+        ],
+        "points": 30,
+        "sharePct": 4.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "College of Nursing",
+          "Nursing"
+        ],
+        "points": 30,
+        "sharePct": 3.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "College of Food, Agricultural, and Environmental Sciences",
+          "FAES",
+          "College of Ag",
+          "Agriculture"
+        ],
+        "points": 30,
+        "sharePct": 3.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "John Glenn College of Public Affairs",
+          "Glenn College",
+          "Public Affairs"
+        ],
+        "points": 30,
+        "sharePct": 2.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Moritz College of Law",
+          "Moritz",
+          "College of Law",
+          "Law School"
+        ],
+        "points": 60,
+        "sharePct": 1.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "College of Education and Human Ecology",
+          "EHE",
+          "College of Education",
+          "Education"
+        ],
+        "points": 60,
+        "sharePct": 1.3,
+        "note": ""
+      },
+      {
+        "names": [
+          "College of Pharmacy",
+          "Pharmacy"
+        ],
+        "points": 60,
+        "sharePct": 1.1,
+        "note": ""
+      },
+      {
+        "names": [
+          "College of Public Health",
+          "Public Health"
+        ],
+        "points": 60,
+        "sharePct": 1.0,
+        "note": ""
+      },
+      {
+        "names": [
+          "College of Dentistry",
+          "Dentistry"
+        ],
+        "points": 85,
+        "sharePct": 0.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "College of Social Work",
+          "Social Work"
+        ],
+        "points": 85,
+        "sharePct": 0.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Graduate School"
+        ],
+        "points": 85,
+        "sharePct": 0.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "College of Optometry",
+          "Optometry"
+        ],
+        "points": 85,
+        "sharePct": 0.35,
+        "note": ""
+      },
+      {
+        "names": [
+          "College of Veterinary Medicine",
+          "Vet Med",
+          "Veterinary Medicine",
+          "CVM"
+        ],
+        "points": 100,
+        "sharePct": 0.2,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "student_orgs",
+    "text": "Name an Ohio State student organization tied to a campus tradition",
+    "hint": "A group a student would recognize from a game, a ceremony, or a tour. Not a random club sport.",
+    "source": "https://activities.osu.edu",
+    "tags": [
+      "traditions"
+    ],
+    "golden": "Scarlet Mask",
+    "goldenWhy": "A 1919 musical comedy club. Football players in frilly dresses, and James Thurber writing early shows.",
+    "decoys": [],
+    "answers": [
+      {
+        "names": [
+          "Block O",
+          "Block-O"
+        ],
+        "points": 10,
+        "sharePct": 16,
+        "note": ""
+      },
+      {
+        "names": [
+          "TBDBITL",
+          "the marching band",
+          "Ohio State Marching Band",
+          "the band"
+        ],
+        "points": 10,
+        "sharePct": 12,
+        "note": ""
+      },
+      {
+        "names": [
+          "Ohio Staters",
+          "Ohio Staters Inc",
+          "Ohio Staters, Inc."
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Undergraduate Student Government",
+          "USG"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "OUAB",
+          "Ohio Union Activities Board"
+        ],
+        "points": 30,
+        "sharePct": 3.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Alpha Phi Omega",
+          "APO"
+        ],
+        "points": 60,
+        "sharePct": 1.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Men's Glee Club",
+          "Glee Club",
+          "the Glee Club"
+        ],
+        "points": 60,
+        "sharePct": 1.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "the NutHouse",
+          "NutHouse"
+        ],
+        "points": 60,
+        "sharePct": 1.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Buckeye Sluggers"
+        ],
+        "points": 60,
+        "sharePct": 1.0,
+        "note": ""
+      },
+      {
+        "names": [
+          "Bucket and Dipper",
+          "Bucket & Dipper"
+        ],
+        "points": 85,
+        "sharePct": 0.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Sphinx",
+          "Sphinx Senior Honorary"
+        ],
+        "points": 85,
+        "sharePct": 0.45,
+        "note": ""
+      },
+      {
+        "names": [
+          "Romophos"
+        ],
+        "points": 85,
+        "sharePct": 0.35,
+        "note": ""
+      },
+      {
+        "names": [
+          "Scarlet Mask",
+          "Scarlet Mask Club"
+        ],
+        "points": 100,
+        "sharePct": 0.2,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "ghost_buildings",
+    "text": "Name a campus building with its own ghost story or legend",
+    "hint": "Give the building. The English department's campus-legends list and the well-known tour stops count.",
+    "source": "https://english.osu.edu/news/campus-legends-horrors-and-lore",
+    "tags": [
+      "legends"
+    ],
+    "golden": "Bricker Hall",
+    "goldenWhy": "A trustee's ashes sit behind a plaque near the boardroom. The story says his ghost still drinks the punch.",
+    "decoys": [],
+    "answers": [
+      {
+        "names": [
+          "Orton Hall",
+          "Orton"
+        ],
+        "points": 10,
+        "sharePct": 16,
+        "note": ""
+      },
+      {
+        "names": [
+          "Ohio Union",
+          "the Union"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Thompson Library",
+          "Thompson"
+        ],
+        "points": 30,
+        "sharePct": 4.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Hayes Hall",
+          "Hayes"
+        ],
+        "points": 30,
+        "sharePct": 3.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Pomerene Hall",
+          "Pomerene"
+        ],
+        "points": 30,
+        "sharePct": 3,
+        "note": ""
+      },
+      {
+        "names": [
+          "Denney Hall",
+          "Denney"
+        ],
+        "points": 60,
+        "sharePct": 1.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Derby Hall",
+          "Derby"
+        ],
+        "points": 60,
+        "sharePct": 1.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Hopkins Hall",
+          "Hopkins"
+        ],
+        "points": 60,
+        "sharePct": 1.3,
+        "note": ""
+      },
+      {
+        "names": [
+          "Oxley Hall",
+          "Oxley"
+        ],
+        "points": 60,
+        "sharePct": 1.1,
+        "note": ""
+      },
+      {
+        "names": [
+          "Morrill Tower",
+          "Morrill"
+        ],
+        "points": 60,
+        "sharePct": 0.9,
+        "note": ""
+      },
+      {
+        "names": [
+          "Mendenhall Laboratory",
+          "Mendenhall",
+          "Mendenhall Lab"
+        ],
+        "points": 85,
+        "sharePct": 0.55,
+        "note": ""
+      },
+      {
+        "names": [
+          "Mack Hall",
+          "Mack"
+        ],
+        "points": 85,
+        "sharePct": 0.42,
+        "note": ""
+      },
+      {
+        "names": [
+          "Rhodes Hall",
+          "Rhodes"
+        ],
+        "points": 85,
+        "sharePct": 0.34,
+        "note": ""
+      },
+      {
+        "names": [
+          "Bricker Hall",
+          "Bricker"
+        ],
+        "points": 100,
+        "sharePct": 0.18,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "inventions",
+    "text": "Name something invented or developed by an Ohio State alum or professor",
+    "hint": "A product, vehicle, treat, or algorithm tied to someone who studied or taught here.",
+    "source": "https://library.osu.edu",
+    "tags": [
+      "alumni"
+    ],
+    "golden": "Huffman coding",
+    "goldenWhy": "David Huffman did his bachelor's and master's here. The algorithm with his name came later, and it is still hiding inside your zip files.",
+    "decoys": [],
+    "answers": [
+      {
+        "names": [
+          "Teflon"
+        ],
+        "points": 10,
+        "sharePct": 14,
+        "note": ""
+      },
+      {
+        "names": [
+          "Windex"
+        ],
+        "points": 10,
+        "sharePct": 10,
+        "note": ""
+      },
+      {
+        "names": [
+          "the Jeep",
+          "Jeep"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "the Drumstick",
+          "Drumstick",
+          "ice cream drumstick"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Buckeye Bullet"
+        ],
+        "points": 60,
+        "sharePct": 2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Huffman coding",
+          "Huffman code",
+          "Huffman"
+        ],
+        "points": 100,
+        "sharePct": 0.3,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "weedout_courses",
+    "text": "Name a first-year course students warn each other about",
+    "hint": "A course number in math, physics, chemistry, engineering, or CSE. The number is enough.",
+    "source": "https://cse.osu.edu",
+    "tags": [
+      "academics"
+    ],
+    "golden": "Chem 1250",
+    "goldenWhy": "The compressed general chemistry for engineers. One semester, and the people who placed into it still talk about the labs.",
+    "decoys": [],
+    "answers": [
+      {
+        "names": [
+          "Math 1151",
+          "1151"
+        ],
+        "points": 10,
+        "sharePct": 16,
+        "note": ""
+      },
+      {
+        "names": [
+          "Math 1172",
+          "1172"
+        ],
+        "points": 10,
+        "sharePct": 13,
+        "note": ""
+      },
+      {
+        "names": [
+          "Physics 1250",
+          "1250"
+        ],
+        "points": 10,
+        "sharePct": 10,
+        "note": ""
+      },
+      {
+        "names": [
+          "ENGR 1181",
+          "Engineering 1181",
+          "1181"
+        ],
+        "points": 15,
+        "sharePct": 7,
+        "note": ""
+      },
+      {
+        "names": [
+          "Chem 1210",
+          "Chemistry 1210"
+        ],
+        "points": 30,
+        "sharePct": 4.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Physics 1251",
+          "1251"
+        ],
+        "points": 30,
+        "sharePct": 3.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "CSE 2221",
+          "Software I",
+          "Software 1"
+        ],
+        "points": 30,
+        "sharePct": 3.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Chem 1220",
+          "Chemistry 1220"
+        ],
+        "points": 60,
+        "sharePct": 1.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "CSE 2231",
+          "Software II",
+          "Software 2"
+        ],
+        "points": 60,
+        "sharePct": 1.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "CSE 2321",
+          "Foundations I",
+          "Foundations 1"
+        ],
+        "points": 60,
+        "sharePct": 1.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "CSE 2421",
+          "Systems I",
+          "Systems 1"
+        ],
+        "points": 85,
+        "sharePct": 0.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "CSE 2331",
+          "Foundations II",
+          "Foundations 2"
+        ],
+        "points": 85,
+        "sharePct": 0.45,
+        "note": ""
+      },
+      {
+        "names": [
+          "Chem 1250",
+          "Chemistry 1250"
+        ],
+        "points": 100,
+        "sharePct": 0.22,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "mascot",
+    "text": "Name a mascot Ohio State used or seriously considered",
+    "hint": "Brutus counts. So do the animals that lost, and the dog who showed up before there was an official mascot.",
+    "source": "https://library.osu.edu",
+    "tags": [
+      "mascot"
+    ],
+    "golden": "Chris",
+    "goldenWhy": "A German police dog owned by an assistant cheerleader. He appeared at a basketball game in 1941, decades before Brutus.",
+    "decoys": [
+      {
+        "names": [
+          "Buckeye the dog"
+        ],
+        "why": "Close in spirit. The early dog's name was Chris."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Brutus",
+          "Brutus Buckeye"
+        ],
+        "points": 10,
+        "sharePct": 28,
+        "note": ""
+      },
+      {
+        "names": [
+          "a buck",
+          "a deer",
+          "buck deer",
+          "a buck deer"
+        ],
+        "points": 30,
+        "sharePct": 6,
+        "note": ""
+      },
+      {
+        "names": [
+          "a ram",
+          "ram"
+        ],
+        "points": 60,
+        "sharePct": 2,
+        "note": ""
+      },
+      {
+        "names": [
+          "an elk",
+          "elk"
+        ],
+        "points": 60,
+        "sharePct": 1.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "a moose",
+          "moose"
+        ],
+        "points": 60,
+        "sharePct": 1.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Chris",
+          "Chris the dog",
+          "the police dog"
+        ],
+        "points": 100,
+        "sharePct": 0.25,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "presidents",
+    "text": "Name a president of Ohio State",
+    "hint": "Numbered presidents and the interim or acting ones all count. Give the person, not the building.",
+    "source": "https://president.osu.edu/about-office/past-presidents",
+    "tags": [
+      "history"
+    ],
+    "golden": "Walter Quincy Scott",
+    "goldenWhy": "The second president. He lasted from 1881 to 1883, the short reign between the two Scotts people mix up.",
+    "decoys": [
+      {
+        "names": [
+          "Woody Hayes",
+          "Woody"
+        ],
+        "why": "He coached the football team. He never held this office."
+      },
+      {
+        "names": [
+          "William Scott",
+          "Scott"
+        ],
+        "why": "Which Scott? Walter Quincy was second. William Henry was third."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Gordon Gee",
+          "E. Gordon Gee",
+          "Gee",
+          "Elwood Gordon Gee"
+        ],
+        "points": 10,
+        "sharePct": 16,
+        "note": ""
+      },
+      {
+        "names": [
+          "Michael Drake",
+          "Drake",
+          "Michael V. Drake"
+        ],
+        "points": 10,
+        "sharePct": 11,
+        "note": ""
+      },
+      {
+        "names": [
+          "Kristina Johnson",
+          "Kristina M. Johnson",
+          "Johnson"
+        ],
+        "points": 15,
+        "sharePct": 7,
+        "note": ""
+      },
+      {
+        "names": [
+          "Ted Carter",
+          "Walter Ted Carter",
+          "Carter"
+        ],
+        "points": 30,
+        "sharePct": 4.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "William Oxley Thompson",
+          "Oxley Thompson",
+          "Thompson"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Ravi Bellamkonda",
+          "Bellamkonda",
+          "Ravi V. Bellamkonda"
+        ],
+        "points": 30,
+        "sharePct": 3.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Karen Holbrook",
+          "Holbrook",
+          "Karen A. Holbrook"
+        ],
+        "points": 60,
+        "sharePct": 1.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Harold Enarson",
+          "Enarson",
+          "Harold L. Enarson"
+        ],
+        "points": 60,
+        "sharePct": 1.3,
+        "note": ""
+      },
+      {
+        "names": [
+          "Edward Jennings",
+          "Jennings",
+          "Ed Jennings"
+        ],
+        "points": 60,
+        "sharePct": 1.1,
+        "note": ""
+      },
+      {
+        "names": [
+          "Novice Fawcett",
+          "Fawcett",
+          "Novice G. Fawcett"
+        ],
+        "points": 60,
+        "sharePct": 0.9,
+        "note": ""
+      },
+      {
+        "names": [
+          "Howard Bevis",
+          "Bevis",
+          "Howard L. Bevis"
+        ],
+        "points": 85,
+        "sharePct": 0.55,
+        "note": ""
+      },
+      {
+        "names": [
+          "William Kirwan",
+          "Kirwan",
+          "Brit Kirwan",
+          "William English Kirwan"
+        ],
+        "points": 85,
+        "sharePct": 0.45,
+        "note": ""
+      },
+      {
+        "names": [
+          "Edward Orton",
+          "Orton",
+          "Edward Orton Sr"
+        ],
+        "points": 85,
+        "sharePct": 0.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "George Rightmire",
+          "Rightmire"
+        ],
+        "points": 85,
+        "sharePct": 0.34,
+        "note": ""
+      },
+      {
+        "names": [
+          "James Canfield",
+          "Canfield"
+        ],
+        "points": 85,
+        "sharePct": 0.3,
+        "note": ""
+      },
+      {
+        "names": [
+          "Joseph Alutto",
+          "Alutto"
+        ],
+        "points": 85,
+        "sharePct": 0.26,
+        "note": ""
+      },
+      {
+        "names": [
+          "William McPherson",
+          "McPherson"
+        ],
+        "points": 85,
+        "sharePct": 0.22,
+        "note": ""
+      },
+      {
+        "names": [
+          "Peter Mohler",
+          "Mohler"
+        ],
+        "points": 85,
+        "sharePct": 0.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "William Henry Scott",
+          "William H. Scott"
+        ],
+        "points": 85,
+        "sharePct": 0.18,
+        "note": ""
+      },
+      {
+        "names": [
+          "John Sisson",
+          "John Richard Sisson",
+          "Sisson"
+        ],
+        "points": 85,
+        "sharePct": 0.16,
+        "note": ""
+      },
+      {
+        "names": [
+          "Walter Quincy Scott",
+          "Walter Q. Scott",
+          "Walter Scott",
+          "W. Q. Scott"
+        ],
+        "points": 100,
+        "sharePct": 0.15,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "cse_buildings",
+    "text": "Name a building a CSE or engineering student practically lives in",
+    "hint": "Labs and halls on the engineering side of campus, plus the library that stays open all night.",
+    "source": "https://cse.osu.edu",
+    "tags": [
+      "academics",
+      "campus"
+    ],
+    "golden": "Hitchcock Hall",
+    "goldenWhy": "The lobby has a jet engine with the cowling off, so you can see the inside on the way to class.",
+    "decoys": [
+      {
+        "names": [
+          "Thompson Library"
+        ],
+        "why": "Beloved, and not where the problem sets happen."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Dreese Lab",
+          "Dreese",
+          "Dreese Laboratories",
+          "DL"
+        ],
+        "points": 10,
+        "sharePct": 16,
+        "note": ""
+      },
+      {
+        "names": [
+          "Caldwell Lab",
+          "Caldwell",
+          "Caldwell Laboratory"
+        ],
+        "points": 10,
+        "sharePct": 11,
+        "note": ""
+      },
+      {
+        "names": [
+          "Smith Lab",
+          "Smith Laboratory"
+        ],
+        "points": 10,
+        "sharePct": 8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Baker Systems",
+          "Baker Systems Engineering",
+          "BSE"
+        ],
+        "points": 30,
+        "sharePct": 4.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Scott Lab",
+          "Scott Laboratory"
+        ],
+        "points": 30,
+        "sharePct": 3.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Bolz Hall",
+          "Bolz"
+        ],
+        "points": 30,
+        "sharePct": 3.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "18th Avenue Library",
+          "18th Ave",
+          "SEL"
+        ],
+        "points": 30,
+        "sharePct": 2.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "CBEC",
+          "Chemical and Biomolecular Engineering"
+        ],
+        "points": 60,
+        "sharePct": 1.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Fontana Lab",
+          "Fontana",
+          "Fontana Laboratories"
+        ],
+        "points": 60,
+        "sharePct": 1.3,
+        "note": ""
+      },
+      {
+        "names": [
+          "McPherson Lab",
+          "McPherson"
+        ],
+        "points": 60,
+        "sharePct": 1.1,
+        "note": ""
+      },
+      {
+        "names": [
+          "Koffolt Lab",
+          "Koffolt",
+          "Koffolt Laboratories"
+        ],
+        "points": 85,
+        "sharePct": 0.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Watts Hall",
+          "Watts"
+        ],
+        "points": 85,
+        "sharePct": 0.45,
+        "note": ""
+      },
+      {
+        "names": [
+          "Evans Lab",
+          "Evans Laboratory"
+        ],
+        "points": 85,
+        "sharePct": 0.35,
+        "note": ""
+      },
+      {
+        "names": [
+          "Hitchcock Hall",
+          "Hitchcock"
+        ],
+        "points": 100,
+        "sharePct": 0.22,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "band_rituals",
+    "text": "Name a part of the marching band's pregame",
+    "hint": "A formation, an entrance, a song, or the person at the top of the i.",
+    "source": "https://tbdbitl.osu.edu/marching-band/traditions",
+    "tags": [
+      "band"
+    ],
+    "golden": "The bow",
+    "goldenWhy": "In 1938 the drum major reached the top of the i a few measures early. Sousaphone player Glen Johnson turned and bowed to fill the time. The crowd roared, and the bow stuck.",
+    "decoys": [],
+    "answers": [
+      {
+        "names": [
+          "Script Ohio"
+        ],
+        "points": 10,
+        "sharePct": 18,
+        "note": ""
+      },
+      {
+        "names": [
+          "dotting the i",
+          "the i-dot",
+          "i dot",
+          "i-dotter"
+        ],
+        "points": 10,
+        "sharePct": 12,
+        "note": ""
+      },
+      {
+        "names": [
+          "Skull Session"
+        ],
+        "points": 10,
+        "sharePct": 9,
+        "note": ""
+      },
+      {
+        "names": [
+          "Hang On Sloopy",
+          "Sloopy"
+        ],
+        "points": 30,
+        "sharePct": 4.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Ramp Entrance",
+          "the Ramp"
+        ],
+        "points": 30,
+        "sharePct": 3.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Carmen Ohio"
+        ],
+        "points": 30,
+        "sharePct": 3,
+        "note": ""
+      },
+      {
+        "names": [
+          "the sousaphone",
+          "sousaphone"
+        ],
+        "points": 60,
+        "sharePct": 1.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Le Regiment",
+          "Sambre et Meuse"
+        ],
+        "points": 85,
+        "sharePct": 0.7,
+        "note": ""
+      },
+      {
+        "names": [
+          "The bow",
+          "the i-dotter's bow",
+          "Johnson's bow"
+        ],
+        "points": 100,
+        "sharePct": 0.25,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "dining_halls",
+    "text": "Name an Ohio State dining hall or campus eatery",
+    "hint": "Student Life dining, not a High Street chain. Say which Traditions you mean.",
+    "source": "https://dining.osu.edu",
+    "tags": [
+      "food"
+    ],
+    "golden": "Curl Market",
+    "goldenWhy": "Curl Hall opened in 2015 and is named for James Curl, an Air Force pilot and Silver Star recipient.",
+    "decoys": [
+      {
+        "names": [
+          "Traditions"
+        ],
+        "why": "Say which one. Scott and Morrill are both real."
+      },
+      {
+        "names": [
+          "Buckeye Donuts"
+        ],
+        "why": "High Street. Beloved. Not a dining hall."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Traditions at Scott",
+          "Scott Traditions"
+        ],
+        "points": 10,
+        "sharePct": 18,
+        "note": ""
+      },
+      {
+        "names": [
+          "Sloopy's",
+          "Sloopys Diner",
+          "Sloopy's Diner"
+        ],
+        "points": 10,
+        "sharePct": 11,
+        "note": ""
+      },
+      {
+        "names": [
+          "Oxley's by the Numbers",
+          "Oxleys"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Union Market"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Marketplace on Neil"
+        ],
+        "points": 30,
+        "sharePct": 3.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Traditions at Morrill",
+          "Morrill Traditions"
+        ],
+        "points": 60,
+        "sharePct": 1.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Mirror Lake Eatery"
+        ],
+        "points": 60,
+        "sharePct": 1.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Connecting Grounds"
+        ],
+        "points": 85,
+        "sharePct": 0.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Curl Market",
+          "Curl Hall",
+          "Curl"
+        ],
+        "points": 100,
+        "sharePct": 0.28,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "coaches",
+    "text": "Name a head coach of Ohio State football",
+    "hint": "The person who held the job, any era. Assistants do not count.",
+    "source": "https://ohiostatebuckeyes.com",
+    "tags": [
+      "football"
+    ],
+    "golden": "Francis Schmidt",
+    "goldenWhy": "He said in 1934 that Michigan puts its pants on one leg at a time. His team won 34-0, and the gold pants charm was born.",
+    "decoys": [
+      {
+        "names": [
+          "Ryan Day's staff",
+          "the OC",
+          "the coordinator"
+        ],
+        "why": "Name the head coach."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Woody Hayes",
+          "Woody",
+          "Hayes"
+        ],
+        "points": 10,
+        "sharePct": 18,
+        "note": ""
+      },
+      {
+        "names": [
+          "Urban Meyer",
+          "Meyer",
+          "Urban"
+        ],
+        "points": 10,
+        "sharePct": 12,
+        "note": ""
+      },
+      {
+        "names": [
+          "Ryan Day",
+          "Day"
+        ],
+        "points": 10,
+        "sharePct": 9,
+        "note": ""
+      },
+      {
+        "names": [
+          "Jim Tressel",
+          "Tressel"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Earle Bruce",
+          "Bruce"
+        ],
+        "points": 30,
+        "sharePct": 3.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "John Cooper",
+          "Cooper"
+        ],
+        "points": 60,
+        "sharePct": 1.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Paul Brown"
+        ],
+        "points": 60,
+        "sharePct": 1.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Luke Fickell",
+          "Fickell"
+        ],
+        "points": 60,
+        "sharePct": 1.1,
+        "note": ""
+      },
+      {
+        "names": [
+          "Francis Schmidt",
+          "Schmidt"
+        ],
+        "points": 100,
+        "sharePct": 0.25,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "mirror_lake",
+    "text": "Name something associated with Mirror Lake, other than the jump",
+    "hint": "A tradition, a creature, a legend, or a fact about the water.",
+    "source": "https://library.osu.edu",
+    "tags": [
+      "traditions"
+    ],
+    "golden": "Afro Duck",
+    "goldenWhy": "A crested mallard who held court at the lake and got a Twitter account out of it.",
+    "decoys": [
+      {
+        "names": [
+          "the jump",
+          "mirror lake jump",
+          "jumping in",
+          "the Michigan week jump"
+        ],
+        "why": "That one stays out of the dive."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Light Up the Lake"
+        ],
+        "points": 10,
+        "sharePct": 18,
+        "note": ""
+      },
+      {
+        "names": [
+          "the Lady of the Lake",
+          "Lady of the Lake"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Carmen Ohio"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "the spring",
+          "Mirror Lake spring"
+        ],
+        "points": 60,
+        "sharePct": 1.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "the quick drain",
+          "quick-drain"
+        ],
+        "points": 85,
+        "sharePct": 0.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Afro Duck",
+          "the Afro Duck"
+        ],
+        "points": 100,
+        "sharePct": 0.25,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "hidden_spots",
+    "text": "Name a hidden spot or oddity students tell each other to go see",
+    "hint": "A place or an object on campus. Not a restaurant.",
+    "source": "https://library.osu.edu",
+    "tags": [
+      "campus"
+    ],
+    "golden": "the moon rock",
+    "goldenWhy": "The John Glenn College keeps a moon rock, and Page Hall shows Mercury-era Glenn memorabilia beside it.",
+    "decoys": [],
+    "answers": [
+      {
+        "names": [
+          "Thompson 11th floor",
+          "the 11th floor",
+          "Thompson view"
+        ],
+        "points": 10,
+        "sharePct": 14,
+        "note": ""
+      },
+      {
+        "names": [
+          "Knowlton rooftop",
+          "Knowlton roof",
+          "the rooftop garden"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Orton bell tower",
+          "the bell tower"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "the jet engine",
+          "Hitchcock jet engine",
+          "jet engine in Hitchcock"
+        ],
+        "points": 60,
+        "sharePct": 1.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Smith Lab planetarium",
+          "the planetarium",
+          "Ohio State Planetarium"
+        ],
+        "points": 60,
+        "sharePct": 1.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Chadwick Arboretum"
+        ],
+        "points": 60,
+        "sharePct": 1.1,
+        "note": ""
+      },
+      {
+        "names": [
+          "the secret desk",
+          "Orton secret desk"
+        ],
+        "points": 85,
+        "sharePct": 0.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Aronoff jungle room",
+          "the jungle room"
+        ],
+        "points": 85,
+        "sharePct": 0.45,
+        "note": ""
+      },
+      {
+        "names": [
+          "the moon rock",
+          "moon rock",
+          "Glenn moon rock"
+        ],
+        "points": 100,
+        "sharePct": 0.22,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "honorary_idotters",
+    "text": "Name an honorary i-dotter for Script Ohio",
+    "hint": "A non-band member invited to dot the i. Give the person.",
+    "source": "https://tbdbitl.osu.edu/marching-band/traditions",
+    "tags": [
+      "band"
+    ],
+    "golden": "Anthony Violi",
+    "goldenWhy": "A 100-year-old alumnus who dotted the i in 2018.",
+    "decoys": [],
+    "answers": [
+      {
+        "names": [
+          "Woody Hayes",
+          "Woody"
+        ],
+        "points": 10,
+        "sharePct": 18,
+        "note": ""
+      },
+      {
+        "names": [
+          "Jack Nicklaus",
+          "Nicklaus"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Bob Hope"
+        ],
+        "points": 30,
+        "sharePct": 4.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "John Glenn",
+          "Glenn"
+        ],
+        "points": 30,
+        "sharePct": 3.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Archie Griffin",
+          "Archie"
+        ],
+        "points": 30,
+        "sharePct": 3,
+        "note": ""
+      },
+      {
+        "names": [
+          "Earle Bruce"
+        ],
+        "points": 30,
+        "sharePct": 2.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Annie Glenn",
+          "Anne Glenn"
+        ],
+        "points": 60,
+        "sharePct": 1.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Jon Woods"
+        ],
+        "points": 85,
+        "sharePct": 0.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Anthony Violi",
+          "Tony Violi",
+          "Violi"
+        ],
+        "points": 100,
+        "sharePct": 0.2,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "orton_finds",
+    "text": "Name something you can find in or on Orton Hall",
+    "hint": "An object, a material, or a feature of the building. The building itself is not the answer.",
+    "source": "https://library.osu.edu",
+    "tags": [
+      "campus"
+    ],
+    "golden": "the secret desk",
+    "goldenWhy": "A desk tucked into the Orton library. The Lantern wrote it up in 2019, and people still go looking.",
+    "decoys": [
+      {
+        "names": [
+          "Orton Hall",
+          "Orton"
+        ],
+        "why": "That's the building. Name something in it."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "the bell tower",
+          "bell tower",
+          "the chimes",
+          "chimes"
+        ],
+        "points": 10,
+        "sharePct": 16,
+        "note": ""
+      },
+      {
+        "names": [
+          "fossils",
+          "fossil steps",
+          "fossils in the steps"
+        ],
+        "points": 10,
+        "sharePct": 11,
+        "note": ""
+      },
+      {
+        "names": [
+          "the giant ground sloth",
+          "ground sloth",
+          "the sloth"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "gargoyles",
+          "grotesques"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "the geology museum",
+          "Orton Geological Museum"
+        ],
+        "points": 30,
+        "sharePct": 3.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "geologic stone",
+          "stone in geologic order",
+          "Ohio stone"
+        ],
+        "points": 60,
+        "sharePct": 1.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "lamp scorch marks",
+          "scorch marks"
+        ],
+        "points": 85,
+        "sharePct": 0.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "the secret desk",
+          "secret desk"
+        ],
+        "points": 100,
+        "sharePct": 0.22,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "roundball",
+    "text": "Name an Ohio State basketball great, or the year of the men's title",
+    "hint": "A player, a famous player who later coached, or the championship year.",
+    "source": "https://ohiostatebuckeyes.com",
+    "tags": [
+      "basketball"
+    ],
+    "golden": "1960",
+    "goldenWhy": "The only men's basketball national championship. Lucas and Havlicek were on the floor.",
+    "decoys": [],
+    "answers": [
+      {
+        "names": [
+          "Jerry Lucas",
+          "Lucas"
+        ],
+        "points": 10,
+        "sharePct": 16,
+        "note": ""
+      },
+      {
+        "names": [
+          "John Havlicek",
+          "Havlicek",
+          "Hondo"
+        ],
+        "points": 10,
+        "sharePct": 12,
+        "note": ""
+      },
+      {
+        "names": [
+          "Clark Kellogg",
+          "Kellogg"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Bobby Knight",
+          "Knight",
+          "Bob Knight"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "1960",
+          "1960 title",
+          "nineteen sixty"
+        ],
+        "points": 100,
+        "sharePct": 0.3,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "colors",
+    "text": "Name one of Ohio State's school colors, or the pair they almost picked",
+    "hint": "A color, both colors, or the combination a student committee dropped in 1878.",
+    "source": "https://library.osu.edu",
+    "tags": [
+      "history"
+    ],
+    "golden": "Orange and black",
+    "goldenWhy": "The first pick in 1878 was Princeton's orange and black. Scarlet and gray was the second choice, and a committee member said the new colors signified nothing.",
+    "decoys": [
+      {
+        "names": [
+          "Buckeye",
+          "buckeye nut"
+        ],
+        "why": "That's the nut, not the color."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Scarlet",
+          "red"
+        ],
+        "points": 10,
+        "sharePct": 22,
+        "note": ""
+      },
+      {
+        "names": [
+          "Gray",
+          "Grey"
+        ],
+        "points": 10,
+        "sharePct": 14,
+        "note": ""
+      },
+      {
+        "names": [
+          "Scarlet and gray",
+          "Scarlet and grey",
+          "scarlet & gray"
+        ],
+        "points": 15,
+        "sharePct": 8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Orange and black",
+          "orange & black",
+          "Princeton colors"
+        ],
+        "points": 100,
+        "sharePct": 0.3,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "luck_traditions",
+    "text": "Name a campus luck tradition that has nothing to do with football",
+    "hint": "A superstition, a walk, a statue, or a bell. Game-day rituals belong on another prompt.",
+    "source": "https://library.osu.edu",
+    "tags": [
+      "traditions"
+    ],
+    "golden": "Hayes Hall whispering arch",
+    "goldenWhy": "The proposal spot. You speak into one side of the arch and the person on the other side hears it.",
+    "decoys": [],
+    "answers": [
+      {
+        "names": [
+          "the Long Walk",
+          "Long Walk"
+        ],
+        "points": 10,
+        "sharePct": 16,
+        "note": ""
+      },
+      {
+        "names": [
+          "rub Thompson's bust",
+          "Thompson bust",
+          "rub the bust"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "the Oval seal",
+          "bronze seal",
+          "don't step on the seal"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Light Up the Lake"
+        ],
+        "points": 30,
+        "sharePct": 3.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Buckeye Grove"
+        ],
+        "points": 60,
+        "sharePct": 1.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "ring the Orton chimes",
+          "Orton chimes",
+          "ring the chimes"
+        ],
+        "points": 85,
+        "sharePct": 0.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Hayes Hall whispering arch",
+          "whispering arch",
+          "the whispering arch"
+        ],
+        "points": 100,
+        "sharePct": 0.22,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "varsity_sports",
+    "text": "Name an Ohio State varsity sport other than football",
+    "hint": "A team the athletic department fields. Club sports do not count.",
+    "source": "https://ohiostatebuckeyes.com",
+    "tags": [
+      "athletics"
+    ],
+    "golden": "Fencing",
+    "goldenWhy": "They share the Covelli Center with gymnastics, volleyball, and wrestling, and the program has an NCAA team title.",
+    "decoys": [
+      {
+        "names": [
+          "Football"
+        ],
+        "why": "Anything but that one."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Basketball",
+          "men's basketball",
+          "women's basketball"
+        ],
+        "points": 10,
+        "sharePct": 16,
+        "note": ""
+      },
+      {
+        "names": [
+          "Hockey",
+          "ice hockey",
+          "men's hockey"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Baseball"
+        ],
+        "points": 30,
+        "sharePct": 4.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Soccer"
+        ],
+        "points": 30,
+        "sharePct": 3.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Volleyball"
+        ],
+        "points": 30,
+        "sharePct": 3.1,
+        "note": ""
+      },
+      {
+        "names": [
+          "Wrestling"
+        ],
+        "points": 30,
+        "sharePct": 2.7,
+        "note": ""
+      },
+      {
+        "names": [
+          "Gymnastics"
+        ],
+        "points": 60,
+        "sharePct": 1.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Swimming",
+          "swimming and diving"
+        ],
+        "points": 60,
+        "sharePct": 1.3,
+        "note": ""
+      },
+      {
+        "names": [
+          "Softball"
+        ],
+        "points": 60,
+        "sharePct": 1.1,
+        "note": ""
+      },
+      {
+        "names": [
+          "Lacrosse"
+        ],
+        "points": 60,
+        "sharePct": 1.0,
+        "note": ""
+      },
+      {
+        "names": [
+          "Track and field",
+          "track"
+        ],
+        "points": 60,
+        "sharePct": 0.9,
+        "note": ""
+      },
+      {
+        "names": [
+          "Tennis"
+        ],
+        "points": 85,
+        "sharePct": 0.55,
+        "note": ""
+      },
+      {
+        "names": [
+          "Golf"
+        ],
+        "points": 85,
+        "sharePct": 0.42,
+        "note": ""
+      },
+      {
+        "names": [
+          "Cross country"
+        ],
+        "points": 85,
+        "sharePct": 0.34,
+        "note": ""
+      },
+      {
+        "names": [
+          "Fencing"
+        ],
+        "points": 100,
+        "sharePct": 0.2,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "neighborhoods",
+    "text": "Name a neighborhood students mean when they talk about living near campus",
+    "hint": "A Columbus neighborhood, not a residence hall.",
+    "source": "https://www.wosu.org",
+    "tags": [
+      "campus"
+    ],
+    "golden": "Weinland Park",
+    "goldenWhy": "Just north of campus, past Lane. A lot of students live there a year before they learn the name.",
+    "decoys": [
+      {
+        "names": [
+          "North Campus",
+          "South Campus"
+        ],
+        "why": "Those are dorm clusters. Name the neighborhood off campus."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Short North",
+          "the Short North"
+        ],
+        "points": 10,
+        "sharePct": 18,
+        "note": ""
+      },
+      {
+        "names": [
+          "the Gateway",
+          "South Campus Gateway",
+          "Gateway"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "University District",
+          "campus area"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Clintonville"
+        ],
+        "points": 30,
+        "sharePct": 3.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Victorian Village"
+        ],
+        "points": 60,
+        "sharePct": 1.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Grandview",
+          "Grandview Heights"
+        ],
+        "points": 60,
+        "sharePct": 1.3,
+        "note": ""
+      },
+      {
+        "names": [
+          "German Village"
+        ],
+        "points": 60,
+        "sharePct": 1.1,
+        "note": ""
+      },
+      {
+        "names": [
+          "Italian Village"
+        ],
+        "points": 85,
+        "sharePct": 0.55,
+        "note": ""
+      },
+      {
+        "names": [
+          "Weinland Park"
+        ],
+        "points": 100,
+        "sharePct": 0.22,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "regional_campuses",
+    "text": "Name a regional Ohio State campus",
+    "hint": "One of the five campuses outside Columbus. The college name or the city both work.",
+    "source": "https://www.osu.edu",
+    "tags": [
+      "academics"
+    ],
+    "golden": "Wooster",
+    "goldenWhy": "The Wooster campus is ATI, the Agricultural Technical Institute, out with the farms.",
+    "decoys": [
+      {
+        "names": [
+          "Columbus"
+        ],
+        "why": "That's the main campus."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Newark"
+        ],
+        "points": 10,
+        "sharePct": 16,
+        "note": ""
+      },
+      {
+        "names": [
+          "Marion"
+        ],
+        "points": 30,
+        "sharePct": 6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Mansfield"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Lima"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Wooster",
+          "ATI",
+          "Agricultural Technical Institute"
+        ],
+        "points": 100,
+        "sharePct": 0.3,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "student_media",
+    "text": "Name a student paper, yearbook, station, or magazine",
+    "hint": "Something students publish or broadcast. The professional public-media station counts too.",
+    "source": "https://www.thelantern.com",
+    "tags": [
+      "campus"
+    ],
+    "golden": "The Sundial",
+    "goldenWhy": "A student humor magazine founded in 1911, one of the older ones still around.",
+    "decoys": [],
+    "answers": [
+      {
+        "names": [
+          "The Lantern",
+          "Lantern"
+        ],
+        "points": 10,
+        "sharePct": 22,
+        "note": ""
+      },
+      {
+        "names": [
+          "The Makio",
+          "Makio",
+          "the yearbook"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "AROUSE"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Buckeye TV"
+        ],
+        "points": 60,
+        "sharePct": 1.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Scarlet and Gray Sports Radio"
+        ],
+        "points": 60,
+        "sharePct": 1.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "WOSU",
+          "WOSU-FM"
+        ],
+        "points": 85,
+        "sharePct": 0.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "The Sundial",
+          "Sundial"
+        ],
+        "points": 100,
+        "sharePct": 0.22,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "shoe_concerts",
+    "text": "Name an act that has played Ohio Stadium",
+    "hint": "A concert, not a football opponent. The list is the one the stadium's own history names.",
+    "source": "https://ohiostatebuckeyes.com",
+    "tags": [
+      "stadium"
+    ],
+    "golden": "Pink Floyd",
+    "goldenWhy": "On the short list of bands that have played the stadium. The argument afterward is which tour.",
+    "decoys": [],
+    "answers": [
+      {
+        "names": [
+          "Taylor Swift",
+          "Taylor"
+        ],
+        "points": 10,
+        "sharePct": 18,
+        "note": ""
+      },
+      {
+        "names": [
+          "U2"
+        ],
+        "points": 10,
+        "sharePct": 12,
+        "note": ""
+      },
+      {
+        "names": [
+          "The Rolling Stones",
+          "Rolling Stones",
+          "the Stones"
+        ],
+        "points": 30,
+        "sharePct": 5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Metallica"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Genesis"
+        ],
+        "points": 60,
+        "sharePct": 1.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Pink Floyd"
+        ],
+        "points": 100,
+        "sharePct": 0.3,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "cabs_stops",
+    "text": "Name a stop on a current CABS route",
+    "hint": "A stop printed on the campus bus list. A route code belongs on the route prompt.",
+    "source": "https://ttm.osu.edu/cabs-bus-stop-list",
+    "tags": [
+      "transport"
+    ],
+    "golden": "Fred Taylor Drive",
+    "goldenWhy": "Campus Loop South turns around where Fred Taylor Drive meets Irving Schottenstein Drive.",
+    "decoys": [
+      {
+        "names": [
+          "CC",
+          "CLS",
+          "ER",
+          "MC"
+        ],
+        "why": "That's a route. Name a stop."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Ohio Union"
+        ],
+        "points": 10,
+        "sharePct": 14,
+        "note": ""
+      },
+      {
+        "names": [
+          "Buckeye Lot"
+        ],
+        "points": 10,
+        "sharePct": 11,
+        "note": ""
+      },
+      {
+        "names": [
+          "Herrick Drive",
+          "Herrick",
+          "Herrick Transit Hub"
+        ],
+        "points": 10,
+        "sharePct": 8,
+        "note": ""
+      },
+      {
+        "names": [
+          "St. John Arena"
+        ],
+        "points": 30,
+        "sharePct": 4.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Arps Hall",
+          "Arps"
+        ],
+        "points": 30,
+        "sharePct": 3.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Carmack",
+          "Carmack lot"
+        ],
+        "points": 30,
+        "sharePct": 3.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Lane Avenue",
+          "Lane"
+        ],
+        "points": 30,
+        "sharePct": 2.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "High and 15th",
+          "15th and High",
+          "High Street and 15th"
+        ],
+        "points": 30,
+        "sharePct": 2.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Doan Hall",
+          "Doan"
+        ],
+        "points": 60,
+        "sharePct": 1.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "University Hall"
+        ],
+        "points": 60,
+        "sharePct": 1.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Mack Hall"
+        ],
+        "points": 60,
+        "sharePct": 1.0,
+        "note": ""
+      },
+      {
+        "names": [
+          "Blackburn House",
+          "Blackburn"
+        ],
+        "points": 60,
+        "sharePct": 0.9,
+        "note": ""
+      },
+      {
+        "names": [
+          "Fontana Lab",
+          "Fontana"
+        ],
+        "points": 60,
+        "sharePct": 0.8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Stillman Hall",
+          "Stillman"
+        ],
+        "points": 85,
+        "sharePct": 0.5,
+        "note": ""
+      },
+      {
+        "names": [
+          "Blankenship Hall",
+          "Blankenship"
+        ],
+        "points": 85,
+        "sharePct": 0.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Kinnear Road",
+          "Kinnear"
+        ],
+        "points": 85,
+        "sharePct": 0.32,
+        "note": ""
+      },
+      {
+        "names": [
+          "Siebert Hall"
+        ],
+        "points": 85,
+        "sharePct": 0.28,
+        "note": ""
+      },
+      {
+        "names": [
+          "Mount Hall"
+        ],
+        "points": 85,
+        "sharePct": 0.24,
+        "note": ""
+      },
+      {
+        "names": [
+          "Fred Taylor Drive",
+          "Fred Taylor",
+          "Fred Taylor and Irving Schottenstein"
+        ],
+        "points": 100,
+        "sharePct": 0.18,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "block_sections",
+    "text": "Name a Block O section or its sport sibling",
+    "hint": "The football section or one of the spin-off student sections.",
+    "source": "https://blocko.org",
+    "tags": [
+      "athletics"
+    ],
+    "golden": "Connor's Crew",
+    "goldenWhy": "The men's soccer student section. Most football fans never learn the name.",
+    "decoys": [],
+    "answers": [
+      {
+        "names": [
+          "Block O"
+        ],
+        "points": 10,
+        "sharePct": 22,
+        "note": ""
+      },
+      {
+        "names": [
+          "the NutHouse",
+          "NutHouse",
+          "Buckeye NutHouse"
+        ],
+        "points": 30,
+        "sharePct": 6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Buckeye Sluggers",
+          "the Sluggers"
+        ],
+        "points": 60,
+        "sharePct": 2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Knucklebucks"
+        ],
+        "points": 85,
+        "sharePct": 0.7,
+        "note": ""
+      },
+      {
+        "names": [
+          "Connor's Crew",
+          "Connors Crew"
+        ],
+        "points": 100,
+        "sharePct": 0.25,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "register_buildings",
+    "text": "Name a campus building on the National Register of Historic Places",
+    "hint": "There are four. Hayes Hall is the oldest one still standing.",
+    "source": "https://library.osu.edu",
+    "tags": [
+      "campus",
+      "history"
+    ],
+    "golden": "Hale Hall",
+    "goldenWhy": "It was the first Ohio Union, and the first student union at a state university. The current name honors a later chapter.",
+    "decoys": [
+      {
+        "names": [
+          "Thompson Library",
+          "University Hall"
+        ],
+        "why": "Famous, and not one of the four."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Ohio Stadium"
+        ],
+        "points": 10,
+        "sharePct": 18,
+        "note": ""
+      },
+      {
+        "names": [
+          "Orton Hall"
+        ],
+        "points": 10,
+        "sharePct": 12,
+        "note": ""
+      },
+      {
+        "names": [
+          "Hayes Hall"
+        ],
+        "points": 30,
+        "sharePct": 6,
+        "note": ""
+      },
+      {
+        "names": [
+          "Hale Hall"
+        ],
+        "points": 100,
+        "sharePct": 0.3,
+        "note": ""
+      }
+    ]
+  },
+  {
+    "id": "hardware",
+    "text": "Name an Ohio State player who won the Lombardi or the Maxwell",
+    "hint": "Lombardi is the lineman trophy. Maxwell is a player-of-the-year trophy. Either list counts.",
+    "source": "https://ohiostatebuckeyes.com",
+    "tags": [
+      "football"
+    ],
+    "golden": "Jim Stillwagon",
+    "goldenWhy": "1970. The first Buckeye to win the Lombardi, in a national-title season.",
+    "decoys": [
+      {
+        "names": [
+          "Troy Smith"
+        ],
+        "why": "Heisman winner. Not on these two lists."
+      }
+    ],
+    "answers": [
+      {
+        "names": [
+          "Archie Griffin",
+          "Archie"
+        ],
+        "points": 10,
+        "sharePct": 14,
+        "note": ""
+      },
+      {
+        "names": [
+          "Eddie George"
+        ],
+        "points": 10,
+        "sharePct": 11,
+        "note": ""
+      },
+      {
+        "names": [
+          "Orlando Pace",
+          "Pace"
+        ],
+        "points": 10,
+        "sharePct": 9,
+        "note": ""
+      },
+      {
+        "names": [
+          "Jeremiah Smith"
+        ],
+        "points": 10,
+        "sharePct": 8,
+        "note": ""
+      },
+      {
+        "names": [
+          "Chris Spielman",
+          "Spielman"
+        ],
+        "points": 30,
+        "sharePct": 4,
+        "note": ""
+      },
+      {
+        "names": [
+          "A.J. Hawk",
+          "AJ Hawk",
+          "Hawk"
+        ],
+        "points": 30,
+        "sharePct": 3.2,
+        "note": ""
+      },
+      {
+        "names": [
+          "Howard Cassady",
+          "Hopalong",
+          "Cassady"
+        ],
+        "points": 30,
+        "sharePct": 2.6,
+        "note": ""
+      },
+      {
+        "names": [
+          "John Hicks",
+          "Hicks"
+        ],
+        "points": 60,
+        "sharePct": 1.4,
+        "note": ""
+      },
+      {
+        "names": [
+          "Bob Ferguson",
+          "Ferguson"
+        ],
+        "points": 60,
+        "sharePct": 1.1,
+        "note": ""
+      },
+      {
+        "names": [
+          "Jim Stillwagon",
+          "Stillwagon"
+        ],
+        "points": 100,
+        "sharePct": 0.22,
+        "note": ""
+      }
+    ]
+  }
+]
