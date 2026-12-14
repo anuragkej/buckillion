@@ -1,0 +1,79 @@
+import { describe, expect, it } from "vitest";
+import { promptById } from "@/lib/content";
+import { damerauLevenshtein, matchAnswer, normalize } from "@/lib/matcher";
+import type { Prompt } from "@/lib/types";
+
+const sample: Prompt = {
+  id: "sample",
+  text: "Name a building",
+  hint: "A hall.",
+  source: "https://example.com",
+  tags: [],
+  golden: "Bolz Hall",
+  goldenWhy: "Because.",
+  decoys: [{ names: ["Main Stacks"], why: "Try the building name." }],
+  answers: [
+    { names: ["Thompson Library", "Thompson"], points: 10, sharePct: 20, note: "" },
+    { names: ["Caldwell Lab", "Caldwell"], points: 30, sharePct: 5, note: "" },
+    { names: ["Caldwelx"], points: 60, sharePct: 1, note: "" },
+    { names: ["Bolz Hall"], points: 100, sharePct: 0.2, note: "" },
+  ],
+};
+
+describe("normalize", () => {
+  it("folds case, punctuation, and a leading the", () => {
+    expect(normalize("  The St. John Arena! ")).toBe("st john arena");
+    expect(normalize("O-H-I-O")).toBe("o h i o");
+    expect(normalize("Café")).toBe("cafe");
+  });
+});
+
+describe("damerauLevenshtein", () => {
+  it("counts a transposition as one", () => {
+    expect(damerauLevenshtein("thompsno", "thompson")).toBe(1);
+    expect(damerauLevenshtein("thompson", "thompson")).toBe(0);
+  });
+});
+
+describe("matchAnswer", () => {
+  it("hits exact names and aliases", () => {
+    expect(matchAnswer(sample, "Thompson Library").kind).toBe("hit");
+    const alias = matchAnswer(sample, "thompson");
+    expect(alias.kind).toBe("hit");
+    if (alias.kind === "hit") expect(alias.answer.names[0]).toBe("Thompson Library");
+  });
+
+  it("ignores punctuation and a leading the", () => {
+    const hit = matchAnswer(sample, "The Thompson-Library");
+    expect(hit.kind).toBe("hit");
+    if (hit.kind === "hit") expect(hit.via).toBe("exact");
+  });
+
+  it("suggests a unique typo and refuses an ambiguous one", () => {
+    const typo = matchAnswer(sample, "thompsno library");
+    expect(typo.kind).toBe("hit");
+    if (typo.kind === "hit") expect(typo.via).toBe("fuzzy");
+
+    const ambiguous = matchAnswer(sample, "caldwel");
+    expect(ambiguous.kind).toBe("none");
+  });
+
+  it("does not fuzzy-match strings shorter than 5", () => {
+    expect(matchAnswer(sample, "bolz").kind).toBe("none");
+    expect(matchAnswer(sample, "Bolz Hall").kind).toBe("hit");
+  });
+
+  it("flags decoys", () => {
+    const decoy = matchAnswer(sample, "Main Stacks");
+    expect(decoy).toEqual({ kind: "decoy", why: "Try the building name." });
+  });
+
+  it("accepts real Heisman answers and rejects a close miss", () => {
+    const heisman = promptById("heisman");
+    const archie = matchAnswer(heisman, "archie griffin");
+    expect(archie.kind).toBe("hit");
+    const pace = matchAnswer(heisman, "Orlando Pace");
+    expect(pace.kind).toBe("decoy");
+    expect(matchAnswer(heisman, "zz").kind).toBe("none");
+  });
+});
