@@ -1,0 +1,65 @@
+# Buckillion
+
+A fan-made daily Ohio State word game. Seven prompts, 25 seconds each, the same set for everyone. Rarer answers sink you deeper, from the top of Ohio Stadium down into the steam tunnels.
+
+Fan-made. Not affiliated with The Ohio State University, and not affiliated with krillion.io.
+
+## Play locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open the printed localhost URL. One scored descent is stored in this browser under `localStorage` key `buck:v1`. The day rolls over at midnight in `America/New_York`.
+
+```bash
+npm test          # matcher, scoring, schedule, content rules
+npm run build     # production build, no env vars
+npm run test:e2e  # Playwright, desktop and mobile (needs the build, and Chrome locally)
+```
+
+Vercel Hobby can deploy this with the default Next.js settings: `next build`, no environment variables.
+
+## Add a prompt
+
+Prompts live in `scripts/build_content.py`. That file is the editable source. `data/prompts.json` and `data/schedule.json` are generated from it.
+
+1. Add a `P(...)` entry. Give it a unique `id`, a `Name ...` question a typical student can answer, a short hint, an `https` source, and exactly one 100-point answer whose first name equals `golden`.
+2. Keep points to 10, 15, 30, 60, 85, and 100. Use 15 only for a "Too Clever" answer, the obvious-obscure pick.
+3. `names[0]` is the canonical name. The rest are aliases. Within one prompt, aliases must not collide after normalization (lowercase, punctuation stripped, a leading "the" removed).
+4. Put the id in exactly one day inside `SCHEDULE`. Each day is 7 ids, and a prompt should not repeat inside a 6-day cycle.
+5. Run `npm run content`, then `npm test`.
+
+Do not add deaths, crimes, or the Mirror Lake jump. Ghost prompts use the building or the legend name.
+
+### Answer shape
+
+```json
+{
+  "id": "heisman",
+  "text": "Name an Ohio State Heisman Trophy winner",
+  "hint": "The player. Seven Buckeyes have won it, Archie twice.",
+  "source": "https://ohiostatebuckeyes.com",
+  "tags": ["football"],
+  "golden": "Les Horvath",
+  "goldenWhy": "The first Buckeye Heisman, in 1944.",
+  "decoys": [{ "names": ["Orlando Pace"], "why": "Two Lombardi trophies. No Heisman." }],
+  "answers": [
+    { "names": ["Archie Griffin", "Archie"], "points": 10, "sharePct": 22, "note": "" }
+  ]
+}
+```
+
+`sharePct` values are seeded estimates. They are labeled as estimates in The Catch. A later leaderboard can replace them with real counts without changing the match or score types: store `{ puzzleNo, promptId, canonical }` only.
+
+`data/schedule.json` holds `startDate`, `timeZone`, and `sets`. Puzzle 1 is `2026-12-14`. Puzzle number is the count of New York midnights since that date, minimum 1.
+
+## Layout
+
+- `app/` the single-page game, plus the Open Graph image
+- `components/` the descent scene and the game state machine
+- `lib/` matching, scoring, the New York clock, share text, and `localStorage`
+- `data/` generated prompts and the 6-day schedule
+- `e2e/` Playwright dives
+- `docs/DESIGN.md` theme, tiers, zones, and the prompt list
