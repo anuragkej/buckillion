@@ -1,8 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
+import { FinishBurst, Plunge } from "@/components/Plunge";
 import { Scene } from "@/components/Scene";
 import { dailyForDate, formatCountdown, isPreviewDate, nextReset } from "@/lib/daily";
+import { haptic, prefersReducedMotion } from "@/lib/feel";
 import { promptById } from "@/lib/content";
 import { applyLiveFacts, FALLBACK_FACTS, factsAreValid, type LiveFacts } from "@/lib/liveFacts";
 import { normalize } from "@/lib/matcher";
@@ -34,11 +36,9 @@ export function Game() {
   const [run, setRun] = useState<SavedRun | null>(null);
   const [phase, setPhase] = useState<Phase>("start");
   const [count, setCount] = useState(3);
-  const [draft, setDraft] = useState("");
   const [notice, setNotice] = useState<string | null>(null);
   const [noticeBad, setNoticeBad] = useState(false);
   const [pending, setPending] = useState<PendingCorrection | null>(null);
-  const [left, setLeft] = useState(25);
   const [menu, setMenu] = useState(false);
   const [how, setHow] = useState(false);
   const [catchIndex, setCatchIndex] = useState<number | null>(null);
@@ -48,19 +48,37 @@ export function Game() {
   const [mounted, setMounted] = useState(false);
   const [facts, setFacts] = useState<LiveFacts>(FALLBACK_FACTS);
   const [now, setNow] = useState<number | null>(null);
+  const [plunge, setPlunge] = useState(0);
+  const [shake, setShake] = useState(0);
+  const [draftEpoch, setDraftEpoch] = useState(0);
 
   const saveRef = useRef(save);
   const runRef = useRef(run);
-  const draftRef = useRef(draft);
+  const draftRef = useRef("");
   const pendingRef = useRef(pending);
   const resolving = useRef(false);
+  const gameRef = useRef<HTMLDivElement>(null);
   saveRef.current = save;
   runRef.current = run;
-  draftRef.current = draft;
   pendingRef.current = pending;
 
   useEffect(() => {
     setMounted(true);
+    const motion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const syncMotion = () => {
+      document.documentElement.classList.toggle("reduce-motion", motion.matches || Boolean(saveRef.current?.settings.reduceMotion));
+    };
+    syncMotion();
+    motion.addEventListener("change", syncMotion);
+    const vv = window.visualViewport;
+    const syncKeyboard = () => {
+      if (!vv) return;
+      const overlap = Math.max(0, window.innerHeight - vv.height - vv.offsetTop);
+      document.documentElement.style.setProperty("--kb", `${overlap}px`);
+    };
+    syncKeyboard();
+    vv?.addEventListener("resize", syncKeyboard);
+    vv?.addEventListener("scroll", syncKeyboard);
     const loaded = loadSave();
     const base = dailyForDate(new Date());
     const today = { ...base, prompts: applyLiveFacts(base.prompts, FALLBACK_FACTS) };
@@ -100,6 +118,11 @@ export function Game() {
         });
       })
       .catch(() => undefined);
+    return () => {
+      motion.removeEventListener("change", syncMotion);
+      vv?.removeEventListener("resize", syncKeyboard);
+      vv?.removeEventListener("scroll", syncKeyboard);
+    };
   }, []);
 
   useEffect(() => {
@@ -117,10 +140,9 @@ export function Game() {
       if (!current || current.phase === "done") return;
       const next: SavedRun = { ...current, phase: "prompt", promptStartedAt: Date.now() };
       commit(next);
-      setDraft("");
+      clearDraft();
       setPending(null);
       setNotice(null);
-      setLeft(25);
       resolving.current = false;
       setPhase("prompt");
     }, 1000);
@@ -130,30 +152,21 @@ export function Game() {
   useEffect(() => {
     if (phase !== "prompt" || !run?.promptStartedAt) return;
     const deadline = run.promptStartedAt + ROUND_MS;
-    let stopped = false;
-    const tick = () => {
-      if (stopped) return;
-      const remain = deadline - Date.now();
-      if (remain <= 0) {
-        stopped = true;
-        setLeft(0);
-        resolveTimeout();
-        return;
-      }
-      setLeft(remain / 1000);
-    };
-    const timeout = window.setTimeout(tick, Math.max(0, deadline - Date.now()));
-    const interval = window.setInterval(tick, 250);
+    const timeout = window.setTimeout(() => resolveTimeout(), Math.max(0, deadline - Date.now()));
     const onVis = () => {
-      if (document.visibilityState === "visible") tick();
+      if (document.visibilityState === "visible" && Date.now() >= deadline) resolveTimeout();
     };
     document.addEventListener("visibilitychange", onVis);
     return () => {
       window.clearTimeout(timeout);
-      window.clearInterval(interval);
       document.removeEventListener("visibilitychange", onVis);
     };
   }, [phase, run?.promptStartedAt, run?.answers.length]);
+
+  useEffect(() => {
+    const playing = phase === "countdown" || phase === "prompt" || phase === "feedback";
+    document.documentElement.classList.toggle("playing", playing);
+  }, [phase]);
 
   useEffect(() => {
     if (phase !== "results" && phase !== "start") return;
@@ -204,34 +217,45 @@ export function Game() {
     setPhase("countdown");
   }
 
+  function clearDraft() {
+    draftRef.current = "";
+    setDraftEpoch((value) => value + 1);
+  }
+
   function submitGuess(fromTimeout: boolean) {
     const prompt = daily?.prompts[runRef.current?.answers.length ?? -1];
     const current = runRef.current;
     if (!prompt || !current || resolving.current) return;
     const judged = judgeGuess(prompt, draftRef.current, pendingRef.current, fromTimeout);
     if (judged.type === "need-text") {
+      setShake((value) => value + 1);
+      haptic("miss");
       setNoticeBad(true);
       setNotice("Type an answer first.");
       return;
     }
     if (judged.type === "reject") {
+      setShake((value) => value + 1);
+      haptic("miss");
       setNoticeBad(true);
       setNotice(judged.message);
       return;
     }
     if (judged.type === "confirm") {
-      setPending(judged.pending);
       setNoticeBad(false);
+      setPending(judged.pending);
       setNotice(judged.message);
       return;
     }
     resolving.current = true;
     const next = withAnswer(current, judged.answer);
     commit(next);
-    setDraft("");
+    clearDraft();
     setPending(null);
     setNotice(null);
+    setPlunge((value) => value + 1);
     setPhase("feedback");
+    haptic(judged.answer.points >= 85 ? "great" : judged.answer.points > 0 ? "hit" : "miss");
     if (saveRef.current?.settings.sound) toneFor(judged.answer.tier);
   }
 
@@ -252,6 +276,7 @@ export function Game() {
         promptStartedAt: null,
       };
       commit(done);
+      haptic("finish");
       setPhase("results");
       return;
     }
@@ -323,12 +348,11 @@ export function Game() {
   const todayRun = save && daily ? save.runs[daily.dateKey] : undefined;
   const finished = todayRun?.phase === "done";
   const inProgress = Boolean(todayRun && todayRun.phase !== "done");
-  const panic = phase === "prompt" && left <= 5;
   const reduce = save?.settings.reduceMotion ?? false;
 
   return (
-    <div className={`game ${panic ? "panic" : ""} ${reduce ? "reduce-motion" : ""}`}>
-      <Scene depth={phase === "start" ? 0 : depth} />
+    <div ref={gameRef} className={`game ${reduce ? "reduce-motion" : ""}`}>
+      <Scene depth={phase === "start" ? 0 : depth} plunge={plunge} />
       {(phase === "prompt" || phase === "countdown" || phase === "feedback") && <DepthRuler depth={depth} />}
       <div className={`shell ${phase === "start" ? "is-start" : "is-playing"}`}>
         <div className={`topbar ${phase === "start" ? "" : "play-top"}`}>
@@ -371,15 +395,19 @@ export function Game() {
             count={count}
             index={phase === "feedback" ? Math.max(0, run.answers.length - 1) : run.answers.length}
             prompt={phase === "feedback" && last ? promptById(last.promptId) : prompt!}
-            draft={draft}
+            draftRef={draftRef}
+            draftEpoch={draftEpoch}
             notice={notice}
             noticeBad={noticeBad}
-            left={left}
+            confirming={Boolean(pending)}
+            shake={shake}
+            startedAt={phase === "prompt" ? run.promptStartedAt : null}
+            gameRef={gameRef}
             feedback={phase === "feedback" ? last : null}
             finalRound={run.answers.length >= 7}
-            onDraft={(value) => {
-              setDraft(value);
-              if (pending && normalize(value) !== normalize(pending.typed)) {
+            onEdit={(value) => {
+              draftRef.current = value;
+              if (pendingRef.current && normalize(value) !== normalize(pendingRef.current.typed)) {
                 setPending(null);
                 setNotice(null);
               }
@@ -388,6 +416,8 @@ export function Game() {
             onNext={descend}
           />
         )}
+        {phase === "feedback" && last && <Plunge key={`${last.promptId}-${plunge}`} answer={last} />}
+        {phase === "results" && <FinishBurst />}
 
         {phase === "results" && run && daily && (
           <Results
@@ -415,7 +445,15 @@ export function Game() {
             <button className="btn" type="button" onClick={() => updateSettings({ sound: !save.settings.sound })}>
               Sound {save.settings.sound ? "on" : "off"}
             </button>
-            <button className="btn" type="button" onClick={() => updateSettings({ reduceMotion: !save.settings.reduceMotion })}>
+            <button
+              className="btn"
+              type="button"
+              onClick={() => {
+                const next = !save.settings.reduceMotion;
+                updateSettings({ reduceMotion: next });
+                document.documentElement.classList.toggle("reduce-motion", next || prefersReducedMotion());
+              }}
+            >
               Motion {save.settings.reduceMotion ? "reduced" : "on"}
             </button>
             <button className="btn" type="button" onClick={erase}>Erase local dives</button>
@@ -512,13 +550,46 @@ function shareText(run: SavedRun, daily: Daily): string {
   });
 }
 
+function TweenText({ value, format, className = "hud-value" }: { value: number; format: (n: number) => string; className?: string }) {
+  const node = useRef<HTMLSpanElement>(null);
+  const shown = useRef(value);
+  useEffect(() => {
+    const el = node.current;
+    if (!el) return;
+    const from = shown.current;
+    const to = value;
+    if (prefersReducedMotion() || from === to) {
+      shown.current = to;
+      el.textContent = format(Math.round(to));
+      return;
+    }
+    const started = performance.now();
+    let frame = 0;
+    const step = (now: number) => {
+      const t = Math.min(1, (now - started) / 820);
+      const eased = 1 - Math.pow(1 - t, 3);
+      const next = from + (to - from) * eased;
+      shown.current = next;
+      el.textContent = format(Math.round(next));
+      if (t < 1) frame = requestAnimationFrame(step);
+    };
+    frame = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(frame);
+  }, [format, value]);
+  return (
+    <span ref={node} className={className}>
+      {format(Math.round(shown.current))}
+    </span>
+  );
+}
+
 function Hud({ score, depth, zoneName, index, active }: { score: number; depth: number; zoneName: string; index: number; active: boolean }) {
   const shown = active ? index : Math.max(0, index - 1);
   return (
     <div className="hud" aria-label="Score and depth">
       <div className="hud-block">
         <span className="hud-label">Depth</span>
-        <span className="hud-value">{formatMeters(depth)}</span>
+        <TweenText value={depth} format={formatMeters} />
         <span className="hud-zone">{zoneName}</span>
       </div>
       <div className="pips" aria-label={`Prompt ${Math.min(shown + 1, 7)} of 7`}>
@@ -528,7 +599,7 @@ function Hud({ score, depth, zoneName, index, active }: { score: number; depth: 
       </div>
       <div className="hud-block right">
         <span className="hud-label">Score</span>
-        <span className="hud-value">{score}</span>
+        <TweenText value={score} format={formatScore} />
       </div>
     </div>
   );
@@ -608,18 +679,30 @@ function Start({
   );
 }
 
+function formatScore(value: number): string {
+  return String(value);
+}
+
+function keepFieldFocused(event: { preventDefault: () => void }) {
+  event.preventDefault();
+}
+
 function Play({
   phase,
   count,
   index,
   prompt,
-  draft,
+  draftRef,
+  draftEpoch,
   notice,
   noticeBad,
-  left,
+  confirming,
+  shake,
+  startedAt,
+  gameRef,
   feedback,
   finalRound,
-  onDraft,
+  onEdit,
   onSubmit,
   onNext,
 }: {
@@ -627,26 +710,63 @@ function Play({
   count: number;
   index: number;
   prompt: Prompt;
-  draft: string;
+  draftRef: { current: string };
+  draftEpoch: number;
   notice: string | null;
   noticeBad: boolean;
-  left: number;
+  confirming: boolean;
+  shake: number;
+  startedAt: number | null;
+  gameRef: { current: HTMLDivElement | null };
   feedback: SavedAnswer | null;
   finalRound: boolean;
-  onDraft: (value: string) => void;
+  onEdit: (value: string) => void;
   onSubmit: () => void;
   onNext: () => void;
 }) {
   const inputRef = useRef<HTMLInputElement>(null);
-  useEffect(() => {
-    const field = inputRef.current;
-    if (!field || phase !== "prompt") return;
-    if (document.activeElement !== field) field.focus();
-  }, [phase, prompt.id]);
-
+  const ringRef = useRef<SVGCircleElement>(null);
+  const ringText = useRef<SVGTextElement>(null);
+  const [local, setLocal] = useState("");
   const radius = 18;
   const circ = 2 * Math.PI * radius;
-  const ratio = Math.max(0, Math.min(1, left / 25));
+
+  useEffect(() => {
+    if (phase !== "prompt") return;
+    draftRef.current = "";
+    setLocal("");
+    const field = inputRef.current;
+    if (field && document.activeElement !== field) field.focus({ preventScroll: true });
+  }, [draftEpoch, draftRef, phase, prompt.id]);
+
+  useEffect(() => {
+    const field = inputRef.current;
+    if (!field || shake === 0) return;
+    field.classList.remove("shake");
+    void field.offsetWidth;
+    field.classList.add("shake");
+  }, [shake]);
+
+  useEffect(() => {
+    if (phase !== "prompt" || !startedAt) return;
+    const deadline = startedAt + ROUND_MS;
+    let frame = 0;
+    const paint = () => {
+      const remain = Math.max(0, deadline - Date.now());
+      const ratio = Math.min(1, remain / ROUND_MS);
+      if (ringRef.current) ringRef.current.style.strokeDashoffset = String(circ * (1 - ratio));
+      if (ringText.current) ringText.current.textContent = String(Math.ceil(remain / 1000));
+      gameRef.current?.classList.toggle("panic", remain > 0 && remain <= 5000);
+      if (remain > 0) frame = requestAnimationFrame(paint);
+    };
+    frame = requestAnimationFrame(paint);
+    return () => {
+      cancelAnimationFrame(frame);
+      gameRef.current?.classList.remove("panic");
+    };
+  }, [circ, gameRef, phase, startedAt]);
+
+  const noticeClass = noticeBad ? "notice bad" : confirming ? "notice confirm" : "notice";
 
   return (
     <>
@@ -658,12 +778,8 @@ function Play({
             <p className="pixel-label" style={{ color: "#9ad7ff" }}>Prompt {index + 1} of 7</p>
             <h2>{prompt.text}</h2>
             <p className="hint">{prompt.hint}</p>
-            {phase === "countdown" && (
-              <>
-                <p className="hint">Clock starts in</p>
-                <p className="count-num">{count}</p>
-              </>
-            )}
+            <p className="hint" style={{ visibility: phase === "countdown" ? "visible" : "hidden" }}>Clock starts in</p>
+            <p className="count-num" style={{ visibility: phase === "countdown" ? "visible" : "hidden" }}>{count}</p>
           </section>
         )}
       </div>
@@ -674,36 +790,42 @@ function Play({
             if (phase === "prompt") onSubmit();
           }}
         >
-          <svg className="ring" viewBox="0 0 44 44" aria-label={`${Math.ceil(left)} seconds left`}>
+          <svg className="ring" viewBox="0 0 44 44" aria-label={phase === "prompt" ? "Seconds left" : "Get ready"}>
             <circle className="ring-track" cx="22" cy="22" r={radius} />
             <circle
+              ref={ringRef}
               className="ring-value"
               cx="22"
               cy="22"
               r={radius}
               strokeDasharray={`${circ}`}
-              strokeDashoffset={`${circ * (1 - ratio)}`}
+              strokeDashoffset="0"
             />
-            <text x="22" y="26" textAnchor="middle">{phase === "prompt" ? Math.ceil(left) : count}</text>
+            <text ref={ringText} x="22" y="26" textAnchor="middle">{phase === "prompt" ? 25 : count}</text>
           </svg>
           <input
             ref={inputRef}
             className="answer"
-            value={draft}
+            value={local}
             readOnly={phase !== "prompt"}
             maxLength={80}
+            enterKeyHint="done"
             autoCapitalize="off"
             autoCorrect="off"
             spellCheck={false}
             aria-label="Your answer"
             placeholder={phase === "prompt" ? "Type one answer" : "Get ready"}
-            onChange={(event) => onDraft(event.target.value)}
+            onChange={(event) => {
+              const value = event.target.value;
+              setLocal(value);
+              onEdit(value);
+            }}
           />
-          <button className="btn solid" type="submit" disabled={phase !== "prompt"}>
+          <button className="btn solid" type="submit" disabled={phase !== "prompt"} onPointerDown={keepFieldFocused}>
             Dive
           </button>
         </form>
-        <p className={noticeBad ? "notice bad" : "notice"} role="status">{notice ?? ""}</p>
+        <p className={noticeClass} role="status">{notice ?? ""}</p>
       </div>
     </>
   );
@@ -723,14 +845,14 @@ function FeedbackCard({
   const meta = tierMeta(answer.tier);
   const sunk = depthForPoints(answer.points);
   return (
-    <section className="feedback card-swap" aria-live="polite">
+    <section className={`feedback card-swap ${answer.points > 0 ? "hit" : "miss"}`} aria-live="polite">
       <p className="tier-name" style={{ color: meta.color }}>{meta.emoji} {meta.label}</p>
       <p className="quote">{answer.canonical ? `“${answer.canonical}”` : answer.guess ? `“${answer.guess}”` : "No answer"}</p>
       <p className="sink">+{answer.points} pts · sink {formatMeters(sunk)}</p>
       <p className="flavor">{meta.flavor}</p>
       {answer.tier === "buckillion" && <p className="why">{prompt.goldenWhy}</p>}
       <p className="fine">{zoneForDepth(sunk).name}</p>
-      <button className="btn" type="button" onClick={onNext}>
+      <button className="btn" type="button" onPointerDown={keepFieldFocused} onClick={onNext}>
         ▼ {finalRound ? "Surface" : "Descend"} ▼
       </button>
     </section>
@@ -763,11 +885,11 @@ function Results({
   const bearing = bearingForScore(score);
   const zone = zoneForDepth(depth);
   return (
-    <section className="results">
+    <section className="results reveal">
       <p className="kicker" style={{ color: "#9ad7ff", textAlign: "center" }}>Buckillion</p>
       <h2>Dive #{run.puzzleNo} complete</h2>
       <div className="score-hero">
-        <div className="points">{score}</div>
+        <TweenText value={score} format={formatScore} className="points" />
         <p className="depth">{formatMeters(depth)} · {zone.name}</p>
         <div className="bearing-name" style={{ color: "#ffd7a8" }}>{bearing.name}</div>
         <p className="fine">{bearing.blurb}</p>

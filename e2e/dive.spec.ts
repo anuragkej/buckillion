@@ -73,7 +73,7 @@ test("plays a full dive, then the next New York day", async ({ page }, testInfo)
 
   await passCountdown(page);
   await dive(page, "Buckeye Donut");
-  await expect(page.getByText("Buckeye Donuts")).toBeVisible();
+  await expect(page.locator(".quote")).toHaveText("“Buckeye Donuts”");
   await expect(page.getByText("+10 pts")).toBeVisible();
   await nextRound(page);
 
@@ -95,7 +95,7 @@ test("plays a full dive, then the next New York day", async ({ page }, testInfo)
   await passCountdown(page);
   await page.getByLabel("Your answer").fill("Carmen Ohio");
   await letTheClockRunOut(page);
-  await expect(page.getByText("Carmen Ohio")).toBeVisible();
+  await expect(page.locator(".quote")).toHaveText("“Carmen Ohio”");
   await expect(page.getByText("+10 pts")).toBeVisible();
   await nextRound(page);
 
@@ -109,7 +109,7 @@ test("plays a full dive, then the next New York day", async ({ page }, testInfo)
 
   await passCountdown(page);
   await dive(page, "CC");
-  await expect(page.getByText("Campus Connector")).toBeVisible();
+  await expect(page.locator(".quote")).toHaveText("“Campus Connector”");
   await page.getByRole("button", { name: /surface/i }).click();
 
   await expect(page.getByRole("heading", { name: "Dive #1 complete" })).toBeVisible();
