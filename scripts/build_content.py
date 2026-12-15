@@ -8,7 +8,11 @@ check that runs in CI.
 from __future__ import annotations
 
 import json
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from fan_phrases import attach_keywords
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -1021,6 +1025,8 @@ def main() -> None:
     for day in SCHEDULE:
         if len(day) != 7 or len(set(day)) != 7:
             raise SystemExit(f"bad day {day}")
+
+    attach_keywords(PROMPTS)
 
     blocked = ("dahmer", "strychnine", "john barclay", "frederick clark", "gator bowl")
     for prompt in PROMPTS:
