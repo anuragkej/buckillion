@@ -1,0 +1,39 @@
+{
+  "updatedAsOf": "2026-12-15",
+  "source": "Wikipedia",
+  "heisman": [
+    {
+      "name": "Les Horvath",
+      "year": 1944
+    },
+    {
+      "name": "Vic Janowicz",
+      "year": 1950
+    },
+    {
+      "name": "Howard Cassady",
+      "year": 1955
+    },
+    {
+      "name": "Archie Griffin",
+      "year": 1974
+    },
+    {
+      "name": "Eddie George",
+      "year": 1995
+    },
+    {
+      "name": "Troy Smith",
+      "year": 2006
+    },
+    {
+      "name": "Jeremiah Smith",
+      "year": 2026
+    }
+  ],
+  "headCoach": "Ryan Day",
+  "season": {
+    "year": 2026,
+    "record": "8-4"
+  }
+}

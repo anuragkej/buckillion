@@ -285,8 +285,8 @@
   {
     "id": "heisman",
     "text": "Name an Ohio State Heisman Trophy winner",
-    "hint": "The player. Seven Buckeyes have won it, Archie twice.",
-    "source": "https://ohiostatebuckeyes.com",
+    "hint": "The player. Eight Buckeyes have won it. Archie won it twice.",
+    "source": "https://www.heisman.com/heisman-winners/",
     "tags": [
       "football"
     ],
@@ -326,12 +326,22 @@
     "answers": [
       {
         "names": [
+          "Jeremiah Smith",
+          "Jeremiah",
+          "J Smith"
+        ],
+        "points": 10,
+        "sharePct": 20,
+        "note": ""
+      },
+      {
+        "names": [
           "Archie Griffin",
           "Archie",
           "Griffin"
         ],
         "points": 10,
-        "sharePct": 22,
+        "sharePct": 16,
         "note": ""
       },
       {
@@ -341,7 +351,7 @@
           "George"
         ],
         "points": 10,
-        "sharePct": 14,
+        "sharePct": 12,
         "note": ""
       },
       {
@@ -350,7 +360,7 @@
           "Troy"
         ],
         "points": 10,
-        "sharePct": 11,
+        "sharePct": 9,
         "note": ""
       },
       {

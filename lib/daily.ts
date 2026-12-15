@@ -25,6 +25,10 @@ export function shiftDateKey(dateKey: string, days: number): string {
   return new Date(Date.UTC(year, month - 1, day + days)).toISOString().slice(0, 10);
 }
 
+export function isPreviewDate(dateKey: string): boolean {
+  return dateKey < SCHEDULE.startDate;
+}
+
 export function puzzleNumberForKey(dateKey: string): number {
   const delta = daysBetween(SCHEDULE.startDate, dateKey);
   return Math.max(1, delta + 1);
