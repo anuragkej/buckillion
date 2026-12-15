@@ -1,11 +1,16 @@
 import { describe, expect, it } from "vitest";
 import { SCHEDULE } from "@/lib/content";
-import { dailyForDate, dateKeyInTimeZone, promptsForPuzzle, puzzleNumberForKey } from "@/lib/daily";
+import { dailyForDate, dateKeyInTimeZone, isPreviewDate, promptsForPuzzle, puzzleNumberForKey } from "@/lib/daily";
 
 describe("daily selection", () => {
   it("numbers puzzles from the New York calendar", () => {
     expect(dateKeyInTimeZone(new Date("2026-12-14T15:00:00Z"))).toBe("2026-12-14");
     expect(puzzleNumberForKey("2026-12-14")).toBe(1);
+    expect(puzzleNumberForKey("2026-12-13")).toBe(1);
+    expect(isPreviewDate("2026-12-13")).toBe(true);
+    expect(isPreviewDate("2026-12-14")).toBe(false);
+    expect(dailyForDate(new Date("2026-12-13T18:00:00Z")).dateKey).toBe("2026-12-13");
+    expect(dailyForDate(new Date("2026-12-14T18:00:00Z")).dateKey).toBe("2026-12-14");
     expect(puzzleNumberForKey("2026-12-20")).toBe(7);
 
     const beforeMidnight = dailyForDate(new Date("2026-12-15T04:59:00Z"));

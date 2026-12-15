@@ -24,6 +24,13 @@ async function passCountdown(page: Page) {
   await expect(input).toBeEnabled();
 }
 
+async function letTheClockRunOut(page: Page) {
+  for (let step = 0; step < 8; step += 1) {
+    if (await page.locator(".tier-name").count()) return;
+    await page.clock.fastForward(5_000);
+  }
+}
+
 async function dive(page: Page, answer: string) {
   await page.getByLabel("Your answer").fill(answer);
   await page.getByRole("button", { name: "Dive", exact: true }).click();
@@ -87,14 +94,14 @@ test("plays a full dive, then the next New York day", async ({ page }, testInfo)
 
   await passCountdown(page);
   await page.getByLabel("Your answer").fill("Carmen Ohio");
-  await page.clock.fastForward(26_000);
+  await letTheClockRunOut(page);
   await expect(page.getByText("Carmen Ohio")).toBeVisible();
   await expect(page.getByText("+10 pts")).toBeVisible();
   await nextRound(page);
 
   await passCountdown(page);
   await expect(page.getByText("Prompt 6 of 7")).toBeVisible();
-  await page.clock.fastForward(26_000);
+  await letTheClockRunOut(page);
   await expect(page.locator(".tier-name")).toHaveText("⬛ Whiff");
   await expect(page.getByText("+0 pts")).toBeVisible();
   await expect(page.getByText("No answer")).toBeVisible();
@@ -172,4 +179,63 @@ test("plays a full dive, then the next New York day", async ({ page }, testInfo)
   await expect(page.getByRole("heading", { name: "Dive #2 complete" })).toBeVisible();
   await expect(page.getByText("Streak 2 · played 2 · avg 65 · best 70")).toBeVisible();
   await expect(page.locator(".depth")).toContainText("700 m");
+});
+
+test("the dive button stays on screen at phone widths", async ({ page }) => {
+  const errors: string[] = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+  page.on("console", (message) => {
+    if (message.type() === "error") errors.push(message.text());
+  });
+  await page.clock.install({ time: new Date(LAUNCH) });
+  for (const width of [320, 360, 390, 430]) {
+    await page.setViewportSize({ width, height: 780 });
+    await page.goto("/");
+    await page.evaluate(() => localStorage.clear());
+    await page.reload();
+    const start = page.getByRole("button", { name: /begin descent/i });
+    await expect(start).toBeVisible();
+    await start.click();
+    await passCountdown(page);
+    const button = page.getByRole("button", { name: "Dive", exact: true });
+    const box = await button.boundingBox();
+    expect(box, `dive button at ${width}`).not.toBeNull();
+    expect(box!.x).toBeGreaterThanOrEqual(-1);
+    expect(box!.x + box!.width).toBeLessThanOrEqual(width + 1);
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
+    expect(overflow, `overflow at ${width}`).toBeLessThanOrEqual(1);
+  }
+  expect(errors.filter((line) => /hydration|minified react error #418/i.test(line))).toEqual([]);
+});
+
+test("a prior day's save does not lock the real dive", async ({ page }) => {
+  await page.clock.install({ time: new Date("2026-12-13T18:00:00.000Z") });
+  await page.goto("/");
+  await page.evaluate(() => {
+    localStorage.setItem(
+      "buck:v1",
+      JSON.stringify({
+        playerId: "preview",
+        settings: { sound: false, reduceMotion: false },
+        runs: {
+          "2026-12-13": {
+            puzzleNo: 1,
+            dateKey: "2026-12-13",
+            phase: "done",
+            answers: [],
+            promptStartedAt: null,
+            finishedAt: "2026-12-13T18:00:00.000Z",
+            rating: null,
+          },
+        },
+      }),
+    );
+  });
+  await page.reload();
+  await expect(page.getByText("Preview · Dive no. 001")).toBeVisible();
+  await expect(page.getByRole("button", { name: /view descent/i })).toBeVisible();
+  await page.clock.setFixedTime(new Date("2026-12-14T18:00:00.000Z"));
+  await page.reload();
+  await expect(page.getByText("Dive no. 001 · today")).toBeVisible();
+  await expect(page.getByRole("button", { name: /begin descent/i })).toBeVisible();
 });

@@ -72,6 +72,12 @@ describe("matchAnswer", () => {
     const heisman = promptById("heisman");
     const archie = matchAnswer(heisman, "archie griffin");
     expect(archie.kind).toBe("hit");
+    const jeremiah = matchAnswer(heisman, "Jeremiah Smith");
+    expect(jeremiah.kind).toBe("hit");
+    if (jeremiah.kind === "hit") expect(jeremiah.answer.names[0]).toBe("Jeremiah Smith");
+    const first = matchAnswer(heisman, "Jeremiah");
+    expect(first.kind).toBe("hit");
+    expect(matchAnswer(heisman, "Smith").kind).toBe("none");
     const pace = matchAnswer(heisman, "Orlando Pace");
     expect(pace.kind).toBe("decoy");
     expect(matchAnswer(heisman, "zz").kind).toBe("none");
