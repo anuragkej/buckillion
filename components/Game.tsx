@@ -2,8 +2,9 @@
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { Scene } from "@/components/Scene";
-import { dailyForDate, formatCountdown, nextReset } from "@/lib/daily";
+import { dailyForDate, formatCountdown, isPreviewDate, nextReset } from "@/lib/daily";
 import { promptById } from "@/lib/content";
+import { applyLiveFacts, FALLBACK_FACTS, factsAreValid, type LiveFacts } from "@/lib/liveFacts";
 import { normalize } from "@/lib/matcher";
 import { depthForPoints, formatMeters, zoneForDepth, bearingForScore, ZONES, BEARINGS, MAX_METERS } from "@/lib/scoring";
 import { buildShareText } from "@/lib/share";
@@ -28,7 +29,6 @@ type Daily = ReturnType<typeof dailyForDate>;
 const ROUND_MS = 25_000;
 
 export function Game() {
-  const [ready, setReady] = useState(false);
   const [daily, setDaily] = useState<Daily | null>(null);
   const [save, setSave] = useState<SaveFile | null>(null);
   const [run, setRun] = useState<SavedRun | null>(null);
@@ -45,7 +45,9 @@ export function Game() {
   const [catchQuery, setCatchQuery] = useState("");
   const [catchTier, setCatchTier] = useState<TierId | "all">("all");
   const [copied, setCopied] = useState(false);
-  const [now, setNow] = useState(() => Date.now());
+  const [mounted, setMounted] = useState(false);
+  const [facts, setFacts] = useState<LiveFacts>(FALLBACK_FACTS);
+  const [now, setNow] = useState<number | null>(null);
 
   const saveRef = useRef(save);
   const runRef = useRef(run);
@@ -58,8 +60,10 @@ export function Game() {
   pendingRef.current = pending;
 
   useEffect(() => {
+    setMounted(true);
     const loaded = loadSave();
-    const today = dailyForDate(new Date());
+    const base = dailyForDate(new Date());
+    const today = { ...base, prompts: applyLiveFacts(base.prompts, FALLBACK_FACTS) };
     const existing = loaded.runs[today.dateKey];
     setSave(loaded);
     setDaily(today);
@@ -78,13 +82,24 @@ export function Game() {
           setSave(updated);
           setRun(next);
           setPhase("feedback");
-          setReady(true);
           return;
         }
       }
       setRun(existing);
     }
-    setReady(true);
+    setNow(Date.now());
+    void fetch("/api/facts")
+      .then((response) => response.json())
+      .then((body: LiveFacts) => {
+        if (!factsAreValid(body)) return;
+        setFacts(body);
+        setDaily((current) => {
+          if (!current) return current;
+          const fresh = dailyForDate(new Date());
+          return { ...fresh, prompts: applyLiveFacts(fresh.prompts, body) };
+        });
+      })
+      .catch(() => undefined);
   }, []);
 
   useEffect(() => {
@@ -115,7 +130,6 @@ export function Game() {
   useEffect(() => {
     if (phase !== "prompt" || !run?.promptStartedAt) return;
     const deadline = run.promptStartedAt + ROUND_MS;
-    let frame = 0;
     let stopped = false;
     const tick = () => {
       if (stopped) return;
@@ -128,18 +142,14 @@ export function Game() {
       }
       setLeft(remain / 1000);
     };
-    const loop = () => {
-      tick();
-      if (!stopped) frame = window.requestAnimationFrame(loop);
-    };
-    frame = window.requestAnimationFrame(loop);
-    const interval = window.setInterval(tick, 200);
+    const timeout = window.setTimeout(tick, Math.max(0, deadline - Date.now()));
+    const interval = window.setInterval(tick, 250);
     const onVis = () => {
       if (document.visibilityState === "visible") tick();
     };
     document.addEventListener("visibilitychange", onVis);
     return () => {
-      window.cancelAnimationFrame(frame);
+      window.clearTimeout(timeout);
       window.clearInterval(interval);
       document.removeEventListener("visibilitychange", onVis);
     };
@@ -341,28 +351,32 @@ export function Game() {
 
         {phase === "start" && (
           <Start
-            ready={ready}
+            mounted={mounted}
             puzzleNo={daily?.puzzleNo ?? null}
+            preview={daily ? isPreviewDate(daily.dateKey) : false}
             finished={Boolean(finished)}
             inProgress={inProgress}
             finishedScore={finished && todayRun ? scoreOf(todayRun) : 0}
             stats={stats}
-            countdown={formatCountdown(nextReset(new Date(now)).getTime() - now)}
+            countdown={now === null ? null : formatCountdown(nextReset(new Date(now)).getTime() - now)}
             onBegin={begin}
             onHow={() => setHow(true)}
+            updatedAsOf={facts.updatedAsOf}
           />
         )}
 
-        {(phase === "countdown" || phase === "prompt") && prompt && run && (
+        {(phase === "countdown" || phase === "prompt" || phase === "feedback") && run && (prompt || last) && (
           <Play
             phase={phase}
             count={count}
-            index={run.answers.length}
-            prompt={prompt}
+            index={phase === "feedback" ? Math.max(0, run.answers.length - 1) : run.answers.length}
+            prompt={phase === "feedback" && last ? promptById(last.promptId) : prompt!}
             draft={draft}
             notice={notice}
             noticeBad={noticeBad}
             left={left}
+            feedback={phase === "feedback" ? last : null}
+            finalRound={run.answers.length >= 7}
             onDraft={(value) => {
               setDraft(value);
               if (pending && normalize(value) !== normalize(pending.typed)) {
@@ -371,18 +385,15 @@ export function Game() {
               }
             }}
             onSubmit={() => submitGuess(false)}
+            onNext={descend}
           />
-        )}
-
-        {phase === "feedback" && last && run && (
-          <Feedback answer={last} prompt={promptById(last.promptId)} finalRound={run.answers.length >= 7} onNext={descend} />
         )}
 
         {phase === "results" && run && daily && (
           <Results
             run={run}
             stats={stats}
-            countdown={formatCountdown(nextReset(new Date(now)).getTime() - now)}
+            countdown={now === null ? "--:--:--" : formatCountdown(nextReset(new Date(now)).getTime() - now)}
             copied={copied}
             sharePreview={shareText(run, daily)}
             onCopy={() => share("copy")}
@@ -529,7 +540,7 @@ function DepthRuler({ depth }: { depth: number }) {
     <div className="ruler" aria-hidden="true">
       {ZONES.map((zone) => (
         <i key={zone.id} style={{ top: `${100 - (zone.minMeters / MAX_METERS) * 100}%` }}>
-          {zone.name.split(" ")[0]}
+          {zone.id === "cdeck" ? "C-Deck" : zone.id === "oval" ? "Oval" : zone.id === "stacks" ? "Stacks" : zone.id === "chimes" ? "Chimes" : "Tunnels"}
         </i>
       ))}
       <b style={{ top: `${marker}%` }} />
@@ -538,8 +549,9 @@ function DepthRuler({ depth }: { depth: number }) {
 }
 
 function Start({
-  ready,
+  mounted,
   puzzleNo,
+  preview,
   finished,
   inProgress,
   finishedScore,
@@ -547,22 +559,27 @@ function Start({
   countdown,
   onBegin,
   onHow,
+  updatedAsOf,
 }: {
-  ready: boolean;
+  mounted: boolean;
   puzzleNo: number | null;
+  preview: boolean;
   finished: boolean;
   inProgress: boolean;
   finishedScore: number;
   stats: ReturnType<typeof statsFor> | null;
-  countdown: string;
+  countdown: string | null;
   onBegin: () => void;
   onHow: () => void;
+  updatedAsOf: string;
 }) {
-  const label = !ready ? "Loading" : finished ? "View descent" : inProgress ? "Continue descent" : "Begin descent";
+  const label = !mounted ? "Begin descent" : finished ? "View descent" : inProgress ? "Continue descent" : "Begin descent";
+  const number = puzzleNo ? String(puzzleNo).padStart(3, "0") : null;
+  const kicker = !mounted || !number ? "Today" : preview ? `Preview · Dive no. ${number}` : `Dive no. ${number} · today`;
   return (
     <>
       <div className="sky-title">
-        <p className="kicker">{puzzleNo ? `Dive no. ${String(puzzleNo).padStart(3, "0")} · today` : "Today"}</p>
+        <p className="kicker">{kicker}</p>
         <h1 className="logo">BUCKILLION</h1>
         <p className="tagline">The daily descent</p>
       </div>
@@ -575,7 +592,7 @@ function Start({
             <span>{formatMeters(depthForPoints(finishedScore))}</span>
           </div>
         )}
-        <button className="btn wide" type="button" onClick={onBegin} disabled={!ready}>
+        <button className="btn wide" type="button" onClick={onBegin} disabled={!mounted}>
           ▼ {label} ▼
         </button>
         {stats && (
@@ -583,9 +600,9 @@ function Start({
             Streak {stats.streak} · played {stats.played} · best {stats.best}
           </p>
         )}
-        <p className="fine">Next descent in {countdown}</p>
+        <p className="fine">Next descent in {countdown ?? "--:--:--"}</p>
         <button className="btn ghost" type="button" onClick={onHow}>How it works</button>
-        <p className="footer-note">Fan-made. Not affiliated with The Ohio State University.</p>
+        <p className="footer-note">Fan-made. Not affiliated with The Ohio State University. Facts updated {updatedAsOf}.</p>
       </div>
     </>
   );
@@ -600,10 +617,13 @@ function Play({
   notice,
   noticeBad,
   left,
+  feedback,
+  finalRound,
   onDraft,
   onSubmit,
+  onNext,
 }: {
-  phase: "countdown" | "prompt";
+  phase: "countdown" | "prompt" | "feedback";
   count: number;
   index: number;
   prompt: Prompt;
@@ -611,12 +631,17 @@ function Play({
   notice: string | null;
   noticeBad: boolean;
   left: number;
+  feedback: SavedAnswer | null;
+  finalRound: boolean;
   onDraft: (value: string) => void;
   onSubmit: () => void;
+  onNext: () => void;
 }) {
   const inputRef = useRef<HTMLInputElement>(null);
   useEffect(() => {
-    if (phase === "prompt") inputRef.current?.focus();
+    const field = inputRef.current;
+    if (!field || phase !== "prompt") return;
+    if (document.activeElement !== field) field.focus();
   }, [phase, prompt.id]);
 
   const radius = 18;
@@ -626,17 +651,21 @@ function Play({
   return (
     <>
       <div className="prompt-wrap">
-        <section className="prompt-card" aria-live="polite">
-          <p className="pixel-label" style={{ color: "#9ad7ff" }}>Prompt {index + 1} of 7</p>
-          <h2>{prompt.text}</h2>
-          <p className="hint">{prompt.hint}</p>
-          {phase === "countdown" && (
-            <>
-              <p className="hint">Clock starts in</p>
-              <p className="count-num">{count}</p>
-            </>
-          )}
-        </section>
+        {feedback ? (
+          <FeedbackCard answer={feedback} prompt={prompt} finalRound={finalRound} onNext={onNext} />
+        ) : (
+          <section className="prompt-card card-swap" key={prompt.id} aria-live="polite">
+            <p className="pixel-label" style={{ color: "#9ad7ff" }}>Prompt {index + 1} of 7</p>
+            <h2>{prompt.text}</h2>
+            <p className="hint">{prompt.hint}</p>
+            {phase === "countdown" && (
+              <>
+                <p className="hint">Clock starts in</p>
+                <p className="count-num">{count}</p>
+              </>
+            )}
+          </section>
+        )}
       </div>
       <div className="dock">
         <form
@@ -661,7 +690,7 @@ function Play({
             ref={inputRef}
             className="answer"
             value={draft}
-            disabled={phase !== "prompt"}
+            readOnly={phase !== "prompt"}
             maxLength={80}
             autoCapitalize="off"
             autoCorrect="off"
@@ -680,7 +709,7 @@ function Play({
   );
 }
 
-function Feedback({
+function FeedbackCard({
   answer,
   prompt,
   finalRound,
@@ -694,14 +723,14 @@ function Feedback({
   const meta = tierMeta(answer.tier);
   const sunk = depthForPoints(answer.points);
   return (
-    <section className="feedback" aria-live="polite">
+    <section className="feedback card-swap" aria-live="polite">
       <p className="tier-name" style={{ color: meta.color }}>{meta.emoji} {meta.label}</p>
       <p className="quote">{answer.canonical ? `“${answer.canonical}”` : answer.guess ? `“${answer.guess}”` : "No answer"}</p>
       <p className="sink">+{answer.points} pts · sink {formatMeters(sunk)}</p>
       <p className="flavor">{meta.flavor}</p>
       {answer.tier === "buckillion" && <p className="why">{prompt.goldenWhy}</p>}
       <p className="fine">{zoneForDepth(sunk).name}</p>
-      <button className="btn" type="button" onClick={onNext} autoFocus>
+      <button className="btn" type="button" onClick={onNext}>
         ▼ {finalRound ? "Surface" : "Descend"} ▼
       </button>
     </section>

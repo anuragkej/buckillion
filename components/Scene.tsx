@@ -2,7 +2,7 @@ import { MAX_METERS, zoneForDepth } from "@/lib/scoring";
 
 export function Scene({ depth }: { depth: number }) {
   const zone = zoneForDepth(depth);
-  const drop = 14 + (Math.min(Math.max(depth, 0), MAX_METERS) / MAX_METERS) * 58;
+  const drop = 28 + (Math.min(Math.max(depth, 0), MAX_METERS) / MAX_METERS) * 42;
 
   return (
     <div className={`scene zone-${zone.id}`} aria-hidden="true">
@@ -27,7 +27,7 @@ export function Scene({ depth }: { depth: number }) {
           <div className="steam steam-b" />
         </>
       )}
-      <div className="token" style={{ top: `${drop}%` }} />
+      <div className="token" style={{ transform: `translate3d(0, ${drop}vh, 0)` }} />
     </div>
   );
 }

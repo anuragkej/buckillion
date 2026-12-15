@@ -72,6 +72,19 @@ function uniqueAnswers(rows: Alias[]): Answer[] {
   return out;
 }
 
+function uniqueTokenHits(aliases: Alias[], norm: string): Answer[] {
+  if (norm.includes(" ") || norm.length < 5) return [];
+  const hits: Answer[] = [];
+  const seen = new Set<Answer>();
+  for (const alias of aliases) {
+    const tokens = alias.norm.split(" ").filter((token) => token.length >= 3);
+    if (!tokens.includes(norm) || seen.has(alias.answer)) continue;
+    seen.add(alias.answer);
+    hits.push(alias.answer);
+  }
+  return hits;
+}
+
 function decoyHit(decoys: Decoy[], norm: string, squeezed: string): Decoy | null {
   const hits = decoys.filter((decoy) =>
     decoy.names.some((name) => {
@@ -94,6 +107,10 @@ export function matchAnswer(prompt: Prompt, raw: string): MatchResult {
   const squeezedHits = uniqueAnswers(aliases.filter((alias) => alias.squeezed === squeezed));
   if (squeezedHits.length === 1) return { kind: "hit", answer: squeezedHits[0], via: "exact" };
   if (squeezedHits.length > 1) return { kind: "none" };
+
+  const tokenHits = uniqueTokenHits(aliases, norm);
+  if (tokenHits.length === 1) return { kind: "hit", answer: tokenHits[0], via: "exact" };
+  if (tokenHits.length > 1) return { kind: "none" };
 
   const decoy = decoyHit(prompt.decoys, norm, squeezed);
   if (decoy) return { kind: "decoy", why: decoy.why };
