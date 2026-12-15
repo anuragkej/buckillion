@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { promptById } from "@/lib/content";
-import { damerauLevenshtein, matchAnswer, normalize } from "@/lib/matcher";
+import { contentTokens, damerauLevenshtein, matchAnswer, normalize } from "@/lib/matcher";
 import type { Prompt } from "@/lib/types";
 
 const sample: Prompt = {
@@ -66,6 +66,38 @@ describe("matchAnswer", () => {
   it("flags decoys", () => {
     const decoy = matchAnswer(sample, "Main Stacks");
     expect(decoy).toEqual({ kind: "decoy", why: "Try the building name." });
+  });
+
+  it("stems filler words so natural michigan-week phrasings hit", () => {
+    expect(contentTokens("cross out ms")).toEqual(["cross", "m"]);
+    expect(contentTokens("Crossing out the M")).toEqual(["cross", "m"]);
+    const week = promptById("michigan_week");
+    for (const phrase of ["cross out ms", "crossing out the m's", "x out the m", "letter m", "cross out the ms"]) {
+      const hit = matchAnswer(week, phrase);
+      expect(hit.kind, phrase).toBe("hit");
+      if (hit.kind === "hit") expect(hit.answer.names[0]).toBe("Crossing out the M");
+      if (hit.kind === "hit") expect(hit.via).toBe("exact");
+    }
+    const traditions = promptById("football_traditions");
+    const taped = matchAnswer(traditions, "tape over the m");
+    expect(taped.kind).toBe("hit");
+    if (taped.kind === "hit") expect(taped.answer.names[0]).toBe("Crossing out the M");
+  });
+
+  it("accepts rivalry slang without stealing a more specific school", () => {
+    const schools = promptById("big_ten");
+    const ttun = matchAnswer(schools, "that team up north");
+    expect(ttun.kind).toBe("hit");
+    if (ttun.kind === "hit") expect(ttun.answer.names[0]).toBe("Michigan");
+    const week = matchAnswer(schools, "beat michigan week");
+    expect(week.kind).toBe("hit");
+    if (week.kind === "hit") expect(week.answer.names[0]).toBe("Michigan");
+    const penn = matchAnswer(schools, "happy valley");
+    expect(penn.kind).toBe("hit");
+    if (penn.kind === "hit") expect(penn.answer.names[0]).toBe("Penn State");
+    const state = matchAnswer(schools, "sparty");
+    expect(state.kind).toBe("hit");
+    if (state.kind === "hit") expect(state.answer.names[0]).toBe("Michigan State");
   });
 
   it("accepts real Heisman answers and rejects a close miss", () => {

@@ -16,6 +16,8 @@ export type Answer = {
   points: Exclude<Points, 0>;
   sharePct: number;
   note: string;
+  /** Extra fan phrasings. Each one is a keyword set, matched after stemming. */
+  keywords?: string[];
 };
 
 export type Decoy = {
