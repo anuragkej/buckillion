@@ -179,7 +179,7 @@ button { cursor: pointer; }
   margin-top: 8px;
   padding: 6px 8px;
   border-radius: 10px;
-  background: rgba(8, 16, 28, 0.78);
+  background: #101820;
 }
 .hud-block { display: flex; flex-direction: column; gap: 2px; }
 .hud-block.right { align-items: flex-end; text-align: right; }
@@ -307,7 +307,7 @@ button { cursor: pointer; }
 .prompt-card {
   width: 100%;
   min-width: 0;
-  background: rgba(10, 14, 24, 0.92);
+  background: #0b1220;
   border: 2px solid rgba(244, 240, 230, 0.16);
   padding: 18px 16px 16px;
   box-shadow: 0 16px 40px rgba(0, 0, 0, 0.28);

@@ -2,7 +2,7 @@ import { MAX_METERS, zoneForDepth } from "@/lib/scoring";
 
 export function Scene({ depth }: { depth: number }) {
   const zone = zoneForDepth(depth);
-  const drop = 28 + (Math.min(Math.max(depth, 0), MAX_METERS) / MAX_METERS) * 42;
+  const drop = 52 + (Math.min(Math.max(depth, 0), MAX_METERS) / MAX_METERS) * 28;
 
   return (
     <div className={`scene zone-${zone.id}`} aria-hidden="true">
