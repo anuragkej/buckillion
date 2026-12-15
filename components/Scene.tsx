@@ -1,11 +1,25 @@
+import { useEffect, useRef } from "react";
+import { tokenDrop } from "@/lib/feel";
 import { MAX_METERS, zoneForDepth } from "@/lib/scoring";
 
-export function Scene({ depth }: { depth: number }) {
+export function Scene({ depth, plunge }: { depth: number; plunge: number }) {
   const zone = zoneForDepth(depth);
-  const drop = 52 + (Math.min(Math.max(depth, 0), MAX_METERS) / MAX_METERS) * 28;
+  const drop = tokenDrop(depth);
+  const scale = 1 + (Math.min(Math.max(depth, 0), MAX_METERS) / MAX_METERS) * 0.18;
+  const root = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const el = root.current;
+    if (!el || plunge === 0) return;
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (document.documentElement.classList.contains("reduce-motion")) return;
+    el.classList.remove("world-plunge");
+    void el.offsetWidth;
+    el.classList.add("world-plunge");
+  }, [plunge]);
 
   return (
-    <div className={`scene zone-${zone.id}`} aria-hidden="true">
+    <div ref={root} className={`scene zone-${zone.id}`} aria-hidden="true">
       <div className="sky" />
       <div className="sun" />
       <div className="cloud cloud-a" />
@@ -27,7 +41,7 @@ export function Scene({ depth }: { depth: number }) {
           <div className="steam steam-b" />
         </>
       )}
-      <div className="token" style={{ transform: `translate3d(0, ${drop}vh, 0)` }} />
+      <div className="token" style={{ transform: `translate3d(0, ${drop}vh, 0) scale(${scale})` }} />
     </div>
   );
 }

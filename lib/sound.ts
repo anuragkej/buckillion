@@ -5,7 +5,7 @@ function audio(): AudioContext | null {
   const Ctx = window.AudioContext;
   if (!Ctx) return null;
   if (!context) context = new Ctx();
-  if (context.state === "suspended") void context.resume();
+  if (context.state === "suspended") void context.resume().catch(() => undefined);
   return context;
 }
 
