@@ -9,7 +9,8 @@
     "test": "vitest run",
     "test:e2e": "playwright test",
     "validate:content": "vitest run tests/content.test.ts",
-    "content": "python3 scripts/build_content.py"
+    "content": "python3 scripts/build_content.py",
+    "facts": "tsx scripts/refresh-live.ts"
   },
   "dependencies": {
     "next": "^15.5.7",
@@ -24,6 +25,7 @@
     "postcss": "^8.5.3",
     "tailwindcss": "^3.4.17",
     "@playwright/test": "^1.57.0",
+    "tsx": "^4.20.3",
     "typescript": "^5.8.3",
     "vitest": "^3.2.4"
   }

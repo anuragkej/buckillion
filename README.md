@@ -21,6 +21,19 @@ npm run test:e2e  # Playwright, desktop and mobile (needs the build, and Chrome 
 
 Vercel Hobby can deploy this with the default Next.js settings: `next build`, no environment variables.
 
+## Live facts
+
+Heisman winners, the current head coach, and the latest season record are refreshed from Wikipedia. `data/live.json` is the last good copy, including an `updatedAsOf` date. The game always starts from that file.
+
+- `GET /api/facts` tries Wikipedia again and falls back to `data/live.json` if the fetch fails or fails validation. Vercel caches it for a day. A Hobby cron in `vercel.json` calls that route daily at 13:00 UTC.
+- `.github/workflows/refresh.yml` runs the same fetch daily and commits `data/live.json` when it changes, which redeploys the site. A bad fetch does not commit.
+
+```bash
+npx tsx scripts/refresh-live.ts
+```
+
+Evergreen prompts stay in `scripts/build_content.py`. CollegeFootballData needs an API key, so it is not used.
+
 ## Add a prompt
 
 Prompts live in `scripts/build_content.py`. That file is the editable source. `data/prompts.json` and `data/schedule.json` are generated from it.

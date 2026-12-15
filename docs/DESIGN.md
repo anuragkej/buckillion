@@ -54,6 +54,12 @@ https://example.com
 
 The emoji row is the only clue about the answers. Copy puts that text on the clipboard and shows Copied ✓. Phones also get the system share sheet.
 
+## Live facts
+
+`data/live.json` records `updatedAsOf`, the Ohio State Heisman winners, the head coach, and the season record. The source is Wikipedia (the Heisman winners list and the current season page). `/api/facts` refreshes that snapshot once a day and serves the last good file when Wikipedia fails validation. A daily GitHub Action commits a new `data/live.json` only when the fetch is valid. Static prompts stay in `scripts/build_content.py`.
+
+Dates are America/New_York calendar dates. Dive 1 is 2026-12-14. Earlier dates can preview dive 1, but a save from that preview is stored under its own date and does not lock December 14.
+
 ## Schedule
 
 | Cycle day | Prompt ids |
