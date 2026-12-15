@@ -35,7 +35,14 @@
         ],
         "points": 10,
         "sharePct": 20,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the shoe",
+          "shoe",
+          "at the shoe",
+          "i think The Shoe",
+          "i think Shoe"
+        ]
       },
       {
         "names": [
@@ -44,7 +51,16 @@
         ],
         "points": 10,
         "sharePct": 14,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the oval",
+          "oval",
+          "on the oval",
+          "oval lawn",
+          "hanging out on the oval",
+          "i think The Oval",
+          "i think Oval"
+        ]
       },
       {
         "names": [
@@ -53,7 +69,16 @@
         ],
         "points": 15,
         "sharePct": 9,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "horseshoe",
+          "the horseshoe",
+          "the shoe horseshoe",
+          "horseshoe stadium",
+          "in the horseshoe",
+          "i think The Horseshoe",
+          "i think Horseshoe"
+        ]
       },
       {
         "names": [
@@ -63,7 +88,18 @@
         ],
         "points": 30,
         "sharePct": 6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the schott",
+          "schott",
+          "schottenstein",
+          "at the schott",
+          "the schott center",
+          "i think The Schott",
+          "i think Schott",
+          "the Schottenstein",
+          "i think Schottenstein"
+        ]
       },
       {
         "names": [
@@ -71,7 +107,15 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "oval beach",
+          "the oval beach",
+          "beach on the oval",
+          "oval tanning",
+          "tanning on the oval",
+          "i think Oval Beach"
+        ]
       },
       {
         "names": [
@@ -82,7 +126,16 @@
         ],
         "points": 60,
         "sharePct": 2.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "nuthouse",
+          "the nuthouse",
+          "buckeye nuthouse",
+          "i think The NutHouse",
+          "i think NutHouse",
+          "the Buckeye NutHouse",
+          "i think Buckeye NutHouse"
+        ]
       },
       {
         "names": [
@@ -92,7 +145,14 @@
         ],
         "points": 85,
         "sharePct": 0.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "c deck",
+          "on c deck",
+          "the c deck",
+          "i think C-Deck",
+          "yeah C-Deck"
+        ]
       },
       {
         "names": [
@@ -102,7 +162,19 @@
         ],
         "points": 100,
         "sharePct": 0.25,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "house that harley built",
+          "harley built",
+          "the house harley built",
+          "chic harleys house",
+          "house harley built",
+          "The House That Harley Built",
+          "i think The House That Harley Built",
+          "i think House That Harley Built",
+          "the Harley Built",
+          "i think Harley Built"
+        ]
       }
     ]
   },
@@ -133,7 +205,17 @@
         ],
         "points": 10,
         "sharePct": 16,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "buckeye donuts",
+          "buckeye donut",
+          "bds",
+          "donuts on high",
+          "the Buckeye Donuts",
+          "i think Buckeye Donuts",
+          "the Buckeye Donut",
+          "i think Buckeye Donut"
+        ]
       },
       {
         "names": [
@@ -143,7 +225,20 @@
         ],
         "points": 10,
         "sharePct": 12,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "traditions at scott",
+          "scott traditions",
+          "traditions scott",
+          "scott dining",
+          "eat at scott",
+          "the Traditions at Scott",
+          "i think Traditions at Scott",
+          "the Scott Traditions",
+          "i think Scott Traditions",
+          "the Traditions Scott",
+          "i think Traditions Scott"
+        ]
       },
       {
         "names": [
@@ -154,7 +249,16 @@
         ],
         "points": 10,
         "sharePct": 10,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "raising canes",
+          "canes",
+          "canes on high",
+          "the Raising Cane's",
+          "i think Raising Cane's",
+          "the Canes",
+          "i think Canes"
+        ]
       },
       {
         "names": [
@@ -165,7 +269,16 @@
         ],
         "points": 15,
         "sharePct": 8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "sloopys",
+          "sloopys diner",
+          "eat at sloopys",
+          "the Sloopy's Diner",
+          "i think Sloopy's Diner",
+          "the Sloopys",
+          "i think Sloopys"
+        ]
       },
       {
         "names": [
@@ -175,7 +288,16 @@
         ],
         "points": 30,
         "sharePct": 5.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "woodys",
+          "woodys tavern",
+          "a beer at woodys",
+          "the Woody's Tavern",
+          "i think Woody's Tavern",
+          "the Woodys",
+          "i think Woodys"
+        ]
       },
       {
         "names": [
@@ -185,7 +307,20 @@
         ],
         "points": 30,
         "sharePct": 4.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "marketplace on neil",
+          "neil marketplace",
+          "the marketplace",
+          "marketplace neil",
+          "eat at the marketplace",
+          "the Marketplace on Neil",
+          "i think Marketplace on Neil",
+          "the Neil Marketplace",
+          "i think Neil Marketplace",
+          "Marketplace",
+          "i think the Marketplace"
+        ]
       },
       {
         "names": [
@@ -196,7 +331,14 @@
         ],
         "points": 30,
         "sharePct": 3.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "out r inn",
+          "the out r inn",
+          "drinks at the out r inn",
+          "i think Out-R-Inn",
+          "i think the Out-R-Inn"
+        ]
       },
       {
         "names": [
@@ -204,7 +346,15 @@
         ],
         "points": 30,
         "sharePct": 3.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "union market",
+          "the union market",
+          "market in the union",
+          "ohio union market",
+          "eat at union market",
+          "i think Union Market"
+        ]
       },
       {
         "names": [
@@ -214,7 +364,17 @@
         ],
         "points": 60,
         "sharePct": 2.0,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "oxleys",
+          "oxleys by the numbers",
+          "the numbers",
+          "eat at oxleys",
+          "the Oxley's by the Numbers",
+          "i think Oxley's by the Numbers",
+          "the Oxleys",
+          "i think Oxleys"
+        ]
       },
       {
         "names": [
@@ -224,7 +384,20 @@
         ],
         "points": 60,
         "sharePct": 1.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "curl market",
+          "curl",
+          "curl hall",
+          "eat at curl",
+          "curl dining",
+          "the Curl Market",
+          "i think Curl Market",
+          "the Curl Hall",
+          "i think Curl Hall",
+          "the Curl",
+          "i think Curl"
+        ]
       },
       {
         "names": [
@@ -232,7 +405,16 @@
         ],
         "points": 60,
         "sharePct": 1.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "mirror lake eatery",
+          "the eatery",
+          "mirror lake dining",
+          "eatery by the lake",
+          "eat at mirror lake",
+          "the Mirror Lake Eatery",
+          "i think Mirror Lake Eatery"
+        ]
       },
       {
         "names": [
@@ -240,7 +422,15 @@
         ],
         "points": 60,
         "sharePct": 1.1,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "varsity club",
+          "the varsity club",
+          "varsity",
+          "high street varsity",
+          "drinks at varsity club",
+          "i think Varsity Club"
+        ]
       },
       {
         "names": [
@@ -250,7 +440,14 @@
         ],
         "points": 85,
         "sharePct": 0.7,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "espress oh",
+          "coffee at espress oh",
+          "the Espress-OH",
+          "i think Espress-OH",
+          "yeah Espress-OH"
+        ]
       },
       {
         "names": [
@@ -259,7 +456,19 @@
         ],
         "points": 85,
         "sharePct": 0.55,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "dos hermanos",
+          "dos hermanos taco",
+          "the taco truck",
+          "hermanos tacos",
+          "tacos at dos hermanos",
+          "the Dos Hermanos",
+          "i think Dos Hermanos",
+          "Dos Hermanos Taco Truck",
+          "the Dos Hermanos Taco Truck",
+          "i think Dos Hermanos Taco Truck"
+        ]
       },
       {
         "names": [
@@ -268,7 +477,15 @@
         ],
         "points": 85,
         "sharePct": 0.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "moys",
+          "moys chinese",
+          "eat at moys",
+          "high street moys",
+          "the Moy's",
+          "i think Moy's"
+        ]
       },
       {
         "names": [
@@ -278,7 +495,19 @@
         ],
         "points": 100,
         "sharePct": 0.22,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "parker dairy",
+          "the dairy store",
+          "parker dairy store",
+          "drumstick at the dairy",
+          "dairy store",
+          "the Parker Dairy Store",
+          "i think Parker Dairy Store",
+          "the Parker Dairy",
+          "i think Parker Dairy",
+          "i think the Dairy Store"
+        ]
       }
     ]
   },
@@ -332,7 +561,19 @@
         ],
         "points": 10,
         "sharePct": 20,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "jeremiah smith",
+          "jeremiah",
+          "j smith",
+          "jeremiah smith heisman",
+          "the Jeremiah Smith",
+          "i think Jeremiah Smith",
+          "the Jeremiah",
+          "i think Jeremiah",
+          "the J Smith",
+          "i think J Smith"
+        ]
       },
       {
         "names": [
@@ -342,7 +583,20 @@
         ],
         "points": 10,
         "sharePct": 16,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "archie griffin",
+          "archie",
+          "griffin",
+          "archie two heismans",
+          "two time archie",
+          "the Archie Griffin",
+          "i think Archie Griffin",
+          "the Archie",
+          "i think Archie",
+          "the Griffin",
+          "i think Griffin"
+        ]
       },
       {
         "names": [
@@ -352,7 +606,20 @@
         ],
         "points": 10,
         "sharePct": 12,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "eddie george",
+          "eddie",
+          "george",
+          "eddie george heisman",
+          "number 27 eddie",
+          "the Eddie George",
+          "i think Eddie George",
+          "the Eddie",
+          "i think Eddie",
+          "the George",
+          "i think George"
+        ]
       },
       {
         "names": [
@@ -361,7 +628,18 @@
         ],
         "points": 10,
         "sharePct": 9,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "troy smith",
+          "troy",
+          "troy smith heisman",
+          "t smith",
+          "troy smith 2006",
+          "the Troy Smith",
+          "i think Troy Smith",
+          "the Troy",
+          "i think Troy"
+        ]
       },
       {
         "names": [
@@ -372,7 +650,22 @@
         ],
         "points": 30,
         "sharePct": 6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "howard cassady",
+          "hopalong",
+          "hopalong cassady",
+          "cassady",
+          "hop cassady",
+          "the Howard Cassady",
+          "i think Howard Cassady",
+          "the Hopalong Cassady",
+          "i think Hopalong Cassady",
+          "the Hopalong",
+          "i think Hopalong",
+          "the Cassady",
+          "i think Cassady"
+        ]
       },
       {
         "names": [
@@ -382,7 +675,18 @@
         ],
         "points": 60,
         "sharePct": 2.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "vic janowicz",
+          "janowicz",
+          "vic",
+          "janowicz heisman",
+          "1950 heisman vic",
+          "the Vic Janowicz",
+          "i think Vic Janowicz",
+          "the Janowicz",
+          "i think Janowicz"
+        ]
       },
       {
         "names": [
@@ -392,7 +696,20 @@
         ],
         "points": 100,
         "sharePct": 0.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "les horvath",
+          "horvath",
+          "les",
+          "first heisman les",
+          "1944 horvath",
+          "the Les Horvath",
+          "i think Les Horvath",
+          "the Horvath",
+          "i think Horvath",
+          "the Les",
+          "i think Les"
+        ]
       }
     ]
   },
@@ -422,7 +739,17 @@
         ],
         "points": 10,
         "sharePct": 18,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "ohio stadium",
+          "the stadium",
+          "stadium",
+          "football stadium",
+          "the big stadium",
+          "the Ohio Stadium",
+          "i think Ohio Stadium",
+          "i think the Stadium"
+        ]
       },
       {
         "names": [
@@ -430,7 +757,15 @@
         ],
         "points": 10,
         "sharePct": 14,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the oval",
+          "oval",
+          "on the oval",
+          "oval lawn",
+          "center of campus oval",
+          "i think The Oval"
+        ]
       },
       {
         "names": [
@@ -438,7 +773,16 @@
         ],
         "points": 10,
         "sharePct": 11,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "ohio union",
+          "the union",
+          "the union building",
+          "student union",
+          "at the union",
+          "the Ohio Union",
+          "i think Ohio Union"
+        ]
       },
       {
         "names": [
@@ -448,7 +792,18 @@
         ],
         "points": 10,
         "sharePct": 9,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "thompson library",
+          "thompson",
+          "main library",
+          "the main library",
+          "thompson lib",
+          "the Thompson Library",
+          "i think Thompson Library",
+          "i think the Main Library",
+          "i think Main Library"
+        ]
       },
       {
         "names": [
@@ -456,7 +811,15 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "mirror lake",
+          "the lake",
+          "the mirror lake",
+          "lake on campus",
+          "by mirror lake",
+          "i think Mirror Lake"
+        ]
       },
       {
         "names": [
@@ -466,7 +829,19 @@
         ],
         "points": 30,
         "sharePct": 4.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "rpac",
+          "the rpac",
+          "rec center",
+          "recreation center",
+          "the gym rpac",
+          "i think RPAC",
+          "i think the RPAC",
+          "Recreation and Physical Activity Center",
+          "the Recreation and Physical Activity Center",
+          "i think Recreation and Physical Activity Center"
+        ]
       },
       {
         "names": [
@@ -474,7 +849,16 @@
         ],
         "points": 30,
         "sharePct": 3.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "orton hall",
+          "orton",
+          "orton geology",
+          "the orton building",
+          "orton on the oval",
+          "the Orton Hall",
+          "i think Orton Hall"
+        ]
       },
       {
         "names": [
@@ -484,7 +868,18 @@
         ],
         "points": 30,
         "sharePct": 3.1,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "wexner center",
+          "the wex",
+          "wex",
+          "wexner",
+          "the wexner",
+          "the Wexner Center",
+          "i think Wexner Center",
+          "i think the Wexner",
+          "i think Wex"
+        ]
       },
       {
         "names": [
@@ -492,7 +887,16 @@
         ],
         "points": 60,
         "sharePct": 2.0,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "hayes hall",
+          "hayes",
+          "the hayes building",
+          "old hayes hall",
+          "hayes on the oval",
+          "the Hayes Hall",
+          "i think Hayes Hall"
+        ]
       },
       {
         "names": [
@@ -502,7 +906,18 @@
         ],
         "points": 60,
         "sharePct": 1.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "st john arena",
+          "saint john arena",
+          "st john",
+          "saint john",
+          "the old arena",
+          "the St. John Arena",
+          "i think St. John Arena",
+          "the Saint John Arena",
+          "i think Saint John Arena"
+        ]
       },
       {
         "names": [
@@ -512,7 +927,20 @@
         ],
         "points": 60,
         "sharePct": 1.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "browning",
+          "browning amphitheater",
+          "browning amphitheatre",
+          "the amphitheater",
+          "browning by the lake",
+          "the Browning Amphitheater",
+          "i think Browning Amphitheater",
+          "the Browning Amphitheatre",
+          "i think Browning Amphitheatre",
+          "the Browning",
+          "i think Browning"
+        ]
       },
       {
         "names": [
@@ -522,7 +950,19 @@
         ],
         "points": 85,
         "sharePct": 0.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "chadwick",
+          "the arboretum",
+          "chadwick arboretum",
+          "the arb",
+          "arboretum",
+          "the Chadwick Arboretum",
+          "i think Chadwick Arboretum",
+          "the Chadwick",
+          "i think Chadwick",
+          "i think the Arboretum"
+        ]
       },
       {
         "names": [
@@ -531,7 +971,17 @@
         ],
         "points": 85,
         "sharePct": 0.55,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "nicklaus museum",
+          "jack nicklaus museum",
+          "the nicklaus museum",
+          "golf museum",
+          "nicklaus hall museum",
+          "the Jack Nicklaus Museum",
+          "i think Jack Nicklaus Museum",
+          "i think Nicklaus Museum"
+        ]
       },
       {
         "names": [
@@ -539,7 +989,16 @@
         ],
         "points": 85,
         "sharePct": 0.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "hale hall",
+          "hale",
+          "old ohio union",
+          "the old union",
+          "first union hale",
+          "the Hale Hall",
+          "i think Hale Hall"
+        ]
       },
       {
         "names": [
@@ -550,7 +1009,20 @@
         ],
         "points": 100,
         "sharePct": 0.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "40th parallel",
+          "the 40th parallel",
+          "parallel marker",
+          "40th parallel marker",
+          "latitude marker",
+          "the 40th Parallel Marker",
+          "i think 40th Parallel Marker",
+          "i think the 40th parallel",
+          "i think 40th parallel",
+          "the parallel marker",
+          "i think parallel marker"
+        ]
       }
     ]
   },
@@ -583,7 +1055,18 @@
         ],
         "points": 10,
         "sharePct": 20,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "carmen ohio",
+          "carmen",
+          "the alma mater",
+          "alma mater",
+          "sing carmen",
+          "the Carmen Ohio",
+          "i think Carmen Ohio",
+          "the Carmen",
+          "i think Carmen"
+        ]
       },
       {
         "names": [
@@ -591,7 +1074,16 @@
         ],
         "points": 10,
         "sharePct": 14,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "across the field",
+          "fight song",
+          "the fight song",
+          "across the field fight song",
+          "band fight song",
+          "the Across the Field",
+          "i think Across the Field"
+        ]
       },
       {
         "names": [
@@ -600,7 +1092,18 @@
         ],
         "points": 10,
         "sharePct": 11,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "hang on sloopy",
+          "sloopy",
+          "hang on sloopy song",
+          "sloopy at skull session",
+          "the sloopy song",
+          "the Hang On Sloopy",
+          "i think Hang On Sloopy",
+          "the Sloopy",
+          "i think Sloopy"
+        ]
       },
       {
         "names": [
@@ -609,7 +1112,17 @@
         ],
         "points": 15,
         "sharePct": 8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "buckeye battle cry",
+          "battle cry",
+          "the battle cry",
+          "battle cry song",
+          "sing the battle cry",
+          "the Buckeye Battle Cry",
+          "i think Buckeye Battle Cry",
+          "i think Battle Cry"
+        ]
       },
       {
         "names": [
@@ -620,7 +1133,22 @@
         ],
         "points": 60,
         "sharePct": 2.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "le regiment",
+          "sambre et meuse",
+          "script ohio song",
+          "the script ohio song",
+          "le regiment song",
+          "Le Regiment de Sambre et Meuse",
+          "the Le Regiment de Sambre et Meuse",
+          "i think Le Regiment de Sambre et Meuse",
+          "the Le Regiment",
+          "i think Le Regiment",
+          "the Sambre et Meuse",
+          "i think Sambre et Meuse",
+          "i think the Script Ohio song"
+        ]
       },
       {
         "names": [
@@ -631,7 +1159,20 @@
         ],
         "points": 100,
         "sharePct": 0.28,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "navy hymn",
+          "the navy hymn",
+          "eternal father",
+          "eternal father strong to save",
+          "skull session hymn",
+          "i think The Navy Hymn",
+          "i think Navy Hymn",
+          "the Eternal Father Strong to Save",
+          "i think Eternal Father Strong to Save",
+          "the Eternal Father",
+          "i think Eternal Father"
+        ]
       }
     ]
   },
@@ -662,7 +1203,18 @@
         ],
         "points": 10,
         "sharePct": 20,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "michigan",
+          "ttun",
+          "that team up north",
+          "the team up north",
+          "beat michigan week",
+          "um",
+          "michigan wolverines",
+          "the Michigan",
+          "i think Michigan"
+        ]
       },
       {
         "names": [
@@ -671,7 +1223,18 @@
         ],
         "points": 10,
         "sharePct": 12,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "penn state",
+          "psu",
+          "penn st",
+          "pennsylvania state",
+          "happy valley",
+          "the Penn State",
+          "i think Penn State",
+          "the Pennsylvania State",
+          "i think Pennsylvania State"
+        ]
       },
       {
         "names": [
@@ -680,7 +1243,18 @@
         ],
         "points": 15,
         "sharePct": 8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "michigan state",
+          "msu",
+          "sparty",
+          "state",
+          "michigan state spartans",
+          "the Michigan State",
+          "i think Michigan State",
+          "the MSU",
+          "i think MSU"
+        ]
       },
       {
         "names": [
@@ -688,7 +1262,16 @@
         ],
         "points": 30,
         "sharePct": 5.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "wisconsin",
+          "wisco",
+          "the badgers",
+          "wisconsin badgers",
+          "mad town",
+          "the Wisconsin",
+          "i think Wisconsin"
+        ]
       },
       {
         "names": [
@@ -698,7 +1281,20 @@
         ],
         "points": 30,
         "sharePct": 4.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "usc",
+          "southern cal",
+          "southern california",
+          "sc",
+          "the trojans",
+          "the USC",
+          "i think USC",
+          "the Southern Cal",
+          "i think Southern Cal",
+          "the Southern California",
+          "i think Southern California"
+        ]
       },
       {
         "names": [
@@ -706,7 +1302,16 @@
         ],
         "points": 30,
         "sharePct": 4.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "oregon",
+          "the ducks",
+          "oregon ducks",
+          "eugene",
+          "oregon team",
+          "the Oregon",
+          "i think Oregon"
+        ]
       },
       {
         "names": [
@@ -714,7 +1319,16 @@
         ],
         "points": 30,
         "sharePct": 3.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "iowa",
+          "the hawkeyes",
+          "iowa hawkeyes",
+          "hawkeyes",
+          "iowa city",
+          "the Iowa",
+          "i think Iowa"
+        ]
       },
       {
         "names": [
@@ -722,7 +1336,16 @@
         ],
         "points": 30,
         "sharePct": 3.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "indiana",
+          "iu",
+          "the hoosiers",
+          "indiana hoosiers",
+          "hoosiers",
+          "the Indiana",
+          "i think Indiana"
+        ]
       },
       {
         "names": [
@@ -730,7 +1353,16 @@
         ],
         "points": 60,
         "sharePct": 2.0,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "nebraska",
+          "the huskers",
+          "huskers",
+          "nebraska cornhuskers",
+          "lincoln nebraska",
+          "the Nebraska",
+          "i think Nebraska"
+        ]
       },
       {
         "names": [
@@ -738,7 +1370,15 @@
         ],
         "points": 60,
         "sharePct": 1.7,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "ucla",
+          "the bruins",
+          "ucla bruins",
+          "westwood",
+          "the UCLA",
+          "i think UCLA"
+        ]
       },
       {
         "names": [
@@ -746,7 +1386,16 @@
         ],
         "points": 60,
         "sharePct": 1.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "washington",
+          "uw",
+          "the huskies",
+          "washington huskies",
+          "udub",
+          "the Washington",
+          "i think Washington"
+        ]
       },
       {
         "names": [
@@ -754,7 +1403,16 @@
         ],
         "points": 60,
         "sharePct": 1.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "minnesota",
+          "the gophers",
+          "gophers",
+          "minnesota gophers",
+          "minny",
+          "the Minnesota",
+          "i think Minnesota"
+        ]
       },
       {
         "names": [
@@ -762,7 +1420,16 @@
         ],
         "points": 60,
         "sharePct": 1.1,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "purdue",
+          "the boilermakers",
+          "boilers",
+          "purdue boilermakers",
+          "west lafayette",
+          "the Purdue",
+          "i think Purdue"
+        ]
       },
       {
         "names": [
@@ -770,7 +1437,16 @@
         ],
         "points": 60,
         "sharePct": 1.0,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "illinois",
+          "the illini",
+          "illini",
+          "illinois fighting illini",
+          "champaign",
+          "the Illinois",
+          "i think Illinois"
+        ]
       },
       {
         "names": [
@@ -778,7 +1454,16 @@
         ],
         "points": 85,
         "sharePct": 0.7,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "rutgers",
+          "the scarlet knights",
+          "scarlet knights",
+          "rutgers knights",
+          "new jersey rutgers",
+          "the Rutgers",
+          "i think Rutgers"
+        ]
       },
       {
         "names": [
@@ -786,7 +1471,16 @@
         ],
         "points": 85,
         "sharePct": 0.55,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "maryland",
+          "the terps",
+          "terps",
+          "maryland terrapins",
+          "umd",
+          "the Maryland",
+          "i think Maryland"
+        ]
       },
       {
         "names": [
@@ -794,7 +1488,16 @@
         ],
         "points": 85,
         "sharePct": 0.45,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "northwestern",
+          "the wildcats",
+          "nu wildcats",
+          "northwestern wildcats",
+          "evanston",
+          "the Northwestern",
+          "i think Northwestern"
+        ]
       },
       {
         "names": [
@@ -803,7 +1506,18 @@
         ],
         "points": 100,
         "sharePct": 0.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "chicago",
+          "university of chicago",
+          "the maroons",
+          "chicago maroons",
+          "old chicago school",
+          "the Chicago",
+          "i think Chicago",
+          "the University of Chicago",
+          "i think University of Chicago"
+        ]
       }
     ]
   },
@@ -837,7 +1551,19 @@
         ],
         "points": 10,
         "sharePct": 28,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "campus connector",
+          "cc",
+          "the connector",
+          "connector bus",
+          "the cc",
+          "the Campus Connector",
+          "i think Campus Connector",
+          "i think CC",
+          "Connector",
+          "i think the Connector"
+        ]
       },
       {
         "names": [
@@ -848,7 +1574,21 @@
         ],
         "points": 30,
         "sharePct": 12,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "campus loop south",
+          "cls",
+          "south loop",
+          "campus loop",
+          "the cls",
+          "the Campus Loop South",
+          "i think Campus Loop South",
+          "i think CLS",
+          "the South Loop",
+          "i think South Loop",
+          "the Campus Loop",
+          "i think Campus Loop"
+        ]
       },
       {
         "names": [
@@ -857,7 +1597,17 @@
         ],
         "points": 60,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "east residential",
+          "er",
+          "the er",
+          "east res",
+          "er bus",
+          "the East Residential",
+          "i think East Residential",
+          "i think ER"
+        ]
       },
       {
         "names": [
@@ -868,7 +1618,22 @@
         ],
         "points": 100,
         "sharePct": 0.35,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "med center express",
+          "mc",
+          "medical center express",
+          "med center",
+          "the mc bus",
+          "the Med Center Express",
+          "i think Med Center Express",
+          "the MC",
+          "i think MC",
+          "the Medical Center Express",
+          "i think Medical Center Express",
+          "the Med Center",
+          "i think Med Center"
+        ]
       }
     ]
   },
@@ -893,7 +1658,20 @@
         ],
         "points": 10,
         "sharePct": 16,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "script ohio",
+          "dot the i",
+          "dotting the i",
+          "script",
+          "i dot",
+          "the Script Ohio",
+          "i think Script Ohio",
+          "the dotting the i",
+          "i think dotting the i",
+          "the dot the i",
+          "i think dot the i"
+        ]
       },
       {
         "names": [
@@ -902,7 +1680,17 @@
         ],
         "points": 10,
         "sharePct": 12,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "skull session",
+          "the skull session",
+          "friday skull session",
+          "skull sessions",
+          "going to skull session",
+          "i think Skull Session",
+          "the Skull Sessions",
+          "i think Skull Sessions"
+        ]
       },
       {
         "names": [
@@ -912,7 +1700,20 @@
         ],
         "points": 10,
         "sharePct": 10,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "gold pants",
+          "the gold pants",
+          "gold pants charm",
+          "pants charm",
+          "gold pant",
+          "i think Gold Pants",
+          "the Gold Pants charm",
+          "i think Gold Pants charm",
+          "Gold Pants Club",
+          "the Gold Pants Club",
+          "i think Gold Pants Club"
+        ]
       },
       {
         "names": [
@@ -923,7 +1724,29 @@
         ],
         "points": 15,
         "sharePct": 7.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "cross out ms",
+          "crossing out the ms",
+          "cross out the m's",
+          "x out the m",
+          "letter m",
+          "sharpie the m",
+          "black out the m",
+          "tape the m",
+          "red tape on the m",
+          "Crossing out the M",
+          "the Crossing out the M",
+          "i think Crossing out the M",
+          "the crossing out the Ms",
+          "i think crossing out the Ms",
+          "the Ms",
+          "Ms",
+          "i think the Ms",
+          "red tape",
+          "the red tape",
+          "i think red tape"
+        ]
       },
       {
         "names": [
@@ -931,7 +1754,16 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "carmen ohio",
+          "carmen",
+          "sing carmen",
+          "alma mater",
+          "carmen after the game",
+          "the Carmen Ohio",
+          "i think Carmen Ohio"
+        ]
       },
       {
         "names": [
@@ -939,7 +1771,16 @@
         ],
         "points": 30,
         "sharePct": 4.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "buckeye grove",
+          "the grove",
+          "captains grove",
+          "buckeye tree grove",
+          "trees for captains",
+          "the Buckeye Grove",
+          "i think Buckeye Grove"
+        ]
       },
       {
         "names": [
@@ -949,7 +1790,20 @@
         ],
         "points": 30,
         "sharePct": 3.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "buckeye leaves",
+          "helmet stickers",
+          "buckeye leaf",
+          "leaf stickers",
+          "stickers on the helmet",
+          "the Buckeye Leaves",
+          "i think Buckeye Leaves",
+          "the helmet stickers",
+          "i think helmet stickers",
+          "the buckeye leaf",
+          "i think buckeye leaf"
+        ]
       },
       {
         "names": [
@@ -957,7 +1811,16 @@
         ],
         "points": 30,
         "sharePct": 3.1,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "hang on sloopy",
+          "sloopy",
+          "sloopy in the fourth",
+          "play sloopy",
+          "the sloopy chant",
+          "the Hang On Sloopy",
+          "i think Hang On Sloopy"
+        ]
       },
       {
         "names": [
@@ -965,7 +1828,15 @@
         ],
         "points": 30,
         "sharePct": 2.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "victory bell",
+          "the victory bell",
+          "ring the victory bell",
+          "bell after a win",
+          "stadium victory bell",
+          "i think Victory Bell"
+        ]
       },
       {
         "names": [
@@ -973,7 +1844,16 @@
         ],
         "points": 60,
         "sharePct": 1.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "tunnel of pride",
+          "the tunnel",
+          "run out the tunnel",
+          "pride tunnel",
+          "player tunnel",
+          "the Tunnel of Pride",
+          "i think Tunnel of Pride"
+        ]
       },
       {
         "names": [
@@ -981,7 +1861,15 @@
         ],
         "points": 60,
         "sharePct": 1.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "senior tackle",
+          "the senior tackle",
+          "seniors tackle",
+          "last tackle tradition",
+          "senior day tackle",
+          "i think Senior Tackle"
+        ]
       },
       {
         "names": [
@@ -990,7 +1878,18 @@
         ],
         "points": 60,
         "sharePct": 1.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "ramp entrance",
+          "the ramp",
+          "band ramp",
+          "coming up the ramp",
+          "ramp into the shoe",
+          "the Ramp Entrance",
+          "i think Ramp Entrance",
+          "Ramp",
+          "i think the Ramp"
+        ]
       },
       {
         "names": [
@@ -999,7 +1898,18 @@
         ],
         "points": 60,
         "sharePct": 1.0,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "card stunts",
+          "card stunt",
+          "the card section",
+          "stadium cards",
+          "flash cards",
+          "the Card stunts",
+          "i think Card stunts",
+          "the card stunt",
+          "i think card stunt"
+        ]
       },
       {
         "names": [
@@ -1008,7 +1918,14 @@
         ],
         "points": 85,
         "sharePct": 0.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "captains breakfast",
+          "the captains breakfast",
+          "senior captains breakfast",
+          "breakfast for captains",
+          "i think Captain's Breakfast"
+        ]
       },
       {
         "names": [
@@ -1018,7 +1935,18 @@
         ],
         "points": 100,
         "sharePct": 0.22,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "illibuck",
+          "the illibuck",
+          "illibuck trophy",
+          "the turtle",
+          "illinois turtle trophy",
+          "the Illibuck Trophy",
+          "i think Illibuck Trophy",
+          "i think Illibuck",
+          "i think the Illibuck"
+        ]
       }
     ]
   },
@@ -1063,7 +1991,17 @@
         ],
         "points": 10,
         "sharePct": 16,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "lincoln tower",
+          "lincoln",
+          "the lincoln tower",
+          "north campus lincoln",
+          "linc tower",
+          "i think Lincoln Tower",
+          "the Lincoln",
+          "i think Lincoln"
+        ]
       },
       {
         "names": [
@@ -1072,7 +2010,17 @@
         ],
         "points": 10,
         "sharePct": 12,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "morrill tower",
+          "morrill",
+          "the morrill tower",
+          "morrill north",
+          "morrill towers",
+          "i think Morrill Tower",
+          "the Morrill",
+          "i think Morrill"
+        ]
       },
       {
         "names": [
@@ -1081,7 +2029,17 @@
         ],
         "points": 10,
         "sharePct": 9,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "taylor tower",
+          "taylor",
+          "the taylor tower",
+          "taylor north",
+          "taylor dorm",
+          "i think Taylor Tower",
+          "the Taylor",
+          "i think Taylor"
+        ]
       },
       {
         "names": [
@@ -1092,7 +2050,19 @@
         ],
         "points": 30,
         "sharePct": 5.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "park stradley",
+          "stradley",
+          "park",
+          "p s hall",
+          "the Park-Stradley",
+          "i think Park-Stradley",
+          "the Park",
+          "i think Park",
+          "the Stradley",
+          "i think Stradley"
+        ]
       },
       {
         "names": [
@@ -1102,7 +2072,17 @@
         ],
         "points": 30,
         "sharePct": 4.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "smith steeb",
+          "steeb",
+          "smith and steeb",
+          "south campus steeb",
+          "the Smith-Steeb",
+          "i think Smith-Steeb",
+          "the Steeb",
+          "i think Steeb"
+        ]
       },
       {
         "names": [
@@ -1111,7 +2091,17 @@
         ],
         "points": 30,
         "sharePct": 4.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "jones tower",
+          "jones",
+          "the jones tower",
+          "jones dorm",
+          "jones on south",
+          "i think Jones Tower",
+          "the Jones",
+          "i think Jones"
+        ]
       },
       {
         "names": [
@@ -1120,7 +2110,17 @@
         ],
         "points": 30,
         "sharePct": 3.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "scott house",
+          "scott",
+          "the scott house",
+          "scott dorm",
+          "live in scott",
+          "i think Scott House",
+          "the Scott",
+          "i think Scott"
+        ]
       },
       {
         "names": [
@@ -1129,7 +2129,17 @@
         ],
         "points": 30,
         "sharePct": 3.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "blackburn",
+          "blackburn house",
+          "the blackburn",
+          "blackburn dorm",
+          "south blackburn",
+          "the Blackburn House",
+          "i think Blackburn House",
+          "i think Blackburn"
+        ]
       },
       {
         "names": [
@@ -1138,7 +2148,17 @@
         ],
         "points": 30,
         "sharePct": 2.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "houston house",
+          "houston",
+          "the houston",
+          "houston dorm",
+          "live in houston",
+          "the Houston House",
+          "i think Houston House",
+          "i think Houston"
+        ]
       },
       {
         "names": [
@@ -1147,7 +2167,17 @@
         ],
         "points": 60,
         "sharePct": 1.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "drackett",
+          "drackett tower",
+          "the drackett",
+          "drackett dorm",
+          "north drackett",
+          "the Drackett Tower",
+          "i think Drackett Tower",
+          "i think Drackett"
+        ]
       },
       {
         "names": [
@@ -1156,7 +2186,17 @@
         ],
         "points": 60,
         "sharePct": 1.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "morrison tower",
+          "morrison",
+          "the morrison",
+          "morrison dorm",
+          "north morrison",
+          "the Morrison Tower",
+          "i think Morrison Tower",
+          "i think Morrison"
+        ]
       },
       {
         "names": [
@@ -1165,7 +2205,17 @@
         ],
         "points": 60,
         "sharePct": 1.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "mack hall",
+          "mack",
+          "the mack",
+          "mack dorm",
+          "old mack hall",
+          "the Mack Hall",
+          "i think Mack Hall",
+          "i think Mack"
+        ]
       },
       {
         "names": [
@@ -1176,7 +2226,22 @@
         ],
         "points": 60,
         "sharePct": 1.1,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "baker hall",
+          "baker",
+          "baker east",
+          "baker west",
+          "baker dorm",
+          "the Baker Hall",
+          "i think Baker Hall",
+          "the Baker East",
+          "i think Baker East",
+          "the Baker West",
+          "i think Baker West",
+          "the Baker",
+          "i think Baker"
+        ]
       },
       {
         "names": [
@@ -1185,7 +2250,17 @@
         ],
         "points": 60,
         "sharePct": 1.0,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "siebert",
+          "siebert hall",
+          "the siebert",
+          "siebert dorm",
+          "west siebert",
+          "the Siebert Hall",
+          "i think Siebert Hall",
+          "i think Siebert"
+        ]
       },
       {
         "names": [
@@ -1194,7 +2269,17 @@
         ],
         "points": 60,
         "sharePct": 0.9,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "torres",
+          "torres house",
+          "the torres",
+          "torres dorm",
+          "live in torres",
+          "the Torres House",
+          "i think Torres House",
+          "i think Torres"
+        ]
       },
       {
         "names": [
@@ -1203,7 +2288,17 @@
         ],
         "points": 85,
         "sharePct": 0.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "canfield",
+          "canfield hall",
+          "the canfield",
+          "canfield dorm",
+          "south canfield",
+          "the Canfield Hall",
+          "i think Canfield Hall",
+          "i think Canfield"
+        ]
       },
       {
         "names": [
@@ -1212,7 +2307,17 @@
         ],
         "points": 85,
         "sharePct": 0.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "barrett",
+          "barrett house",
+          "the barrett",
+          "barrett dorm",
+          "live in barrett",
+          "the Barrett House",
+          "i think Barrett House",
+          "i think Barrett"
+        ]
       },
       {
         "names": [
@@ -1221,7 +2326,17 @@
         ],
         "points": 85,
         "sharePct": 0.45,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "nosker",
+          "nosker house",
+          "the nosker",
+          "nosker dorm",
+          "nosker hall",
+          "the Nosker House",
+          "i think Nosker House",
+          "i think Nosker"
+        ]
       },
       {
         "names": [
@@ -1230,7 +2345,17 @@
         ],
         "points": 85,
         "sharePct": 0.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "raney",
+          "raney house",
+          "the raney",
+          "raney dorm",
+          "live in raney",
+          "the Raney House",
+          "i think Raney House",
+          "i think Raney"
+        ]
       },
       {
         "names": [
@@ -1239,7 +2364,17 @@
         ],
         "points": 85,
         "sharePct": 0.35,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "worthington",
+          "worthington building",
+          "the worthington",
+          "worthington dorm",
+          "worthington hall",
+          "the Worthington Building",
+          "i think Worthington Building",
+          "i think Worthington"
+        ]
       },
       {
         "names": [
@@ -1248,7 +2383,17 @@
         ],
         "points": 85,
         "sharePct": 0.32,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "paterson",
+          "paterson hall",
+          "the paterson",
+          "paterson dorm",
+          "west paterson",
+          "the Paterson Hall",
+          "i think Paterson Hall",
+          "i think Paterson"
+        ]
       },
       {
         "names": [
@@ -1257,7 +2402,17 @@
         ],
         "points": 100,
         "sharePct": 0.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "lawrence tower",
+          "lawrence",
+          "the lawrence",
+          "old holiday inn",
+          "lawrence dorm",
+          "the Lawrence Tower",
+          "i think Lawrence Tower",
+          "i think Lawrence"
+        ]
       }
     ]
   },
@@ -1301,7 +2456,18 @@
         ],
         "points": 10,
         "sharePct": 14,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "jesse owens",
+          "owens",
+          "jesse",
+          "olympic jesse owens",
+          "track star owens",
+          "the Jesse Owens",
+          "i think Jesse Owens",
+          "the Owens",
+          "i think Owens"
+        ]
       },
       {
         "names": [
@@ -1310,7 +2476,18 @@
         ],
         "points": 10,
         "sharePct": 11,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "jack nicklaus",
+          "nicklaus",
+          "the golden bear",
+          "golden bear",
+          "nicklaus golf",
+          "the Jack Nicklaus",
+          "i think Jack Nicklaus",
+          "the Nicklaus",
+          "i think Nicklaus"
+        ]
       },
       {
         "names": [
@@ -1319,7 +2496,18 @@
         ],
         "points": 10,
         "sharePct": 9,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "kirk herbstreit",
+          "herbstreit",
+          "herbie",
+          "lee corso herbstreit",
+          "herbstreit gameday",
+          "the Kirk Herbstreit",
+          "i think Kirk Herbstreit",
+          "the Herbstreit",
+          "i think Herbstreit"
+        ]
       },
       {
         "names": [
@@ -1328,7 +2516,18 @@
         ],
         "points": 30,
         "sharePct": 4.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "patricia heaton",
+          "heaton",
+          "everybody loves raymond heaton",
+          "patricia heaton actress",
+          "heaton from raymond",
+          "the Patricia Heaton",
+          "i think Patricia Heaton",
+          "the Heaton",
+          "i think Heaton"
+        ]
       },
       {
         "names": [
@@ -1339,7 +2538,17 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "r l stine",
+          "stine",
+          "goosebumps",
+          "goosebumps author",
+          "the R. L. Stine",
+          "i think R. L. Stine",
+          "the Stine",
+          "i think Stine"
+        ]
       },
       {
         "names": [
@@ -1348,7 +2557,18 @@
         ],
         "points": 30,
         "sharePct": 3.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "john kasich",
+          "kasich",
+          "governor kasich",
+          "kasich governor",
+          "ohio governor kasich",
+          "the John Kasich",
+          "i think John Kasich",
+          "the Kasich",
+          "i think Kasich"
+        ]
       },
       {
         "names": [
@@ -1358,7 +2578,17 @@
         ],
         "points": 30,
         "sharePct": 3.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "jd vance",
+          "vance",
+          "hillbilly elegy",
+          "senator vance",
+          "the JD Vance",
+          "i think JD Vance",
+          "the Vance",
+          "i think Vance"
+        ]
       },
       {
         "names": [
@@ -1366,7 +2596,16 @@
         ],
         "points": 30,
         "sharePct": 2.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "archie griffin",
+          "archie",
+          "griffin the alum",
+          "two time heisman archie",
+          "archie griffin alum",
+          "the Archie Griffin",
+          "i think Archie Griffin"
+        ]
       },
       {
         "names": [
@@ -1375,7 +2614,18 @@
         ],
         "points": 60,
         "sharePct": 1.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "roy lichtenstein",
+          "lichtenstein",
+          "pop art lichtenstein",
+          "lichtenstein artist",
+          "comic artist lichtenstein",
+          "the Roy Lichtenstein",
+          "i think Roy Lichtenstein",
+          "the Lichtenstein",
+          "i think Lichtenstein"
+        ]
       },
       {
         "names": [
@@ -1385,7 +2635,18 @@
         ],
         "points": 60,
         "sharePct": 1.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "tyler joseph",
+          "twenty one pilots",
+          "twenty \u00f8ne pil\u00f8ts",
+          "t\u00f8p",
+          "tyler from twenty one pilots",
+          "the Tyler Joseph",
+          "i think Tyler Joseph",
+          "the twenty one pilots",
+          "i think twenty one pilots"
+        ]
       },
       {
         "names": [
@@ -1394,7 +2655,18 @@
         ],
         "points": 60,
         "sharePct": 1.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "larry sanger",
+          "sanger",
+          "wikipedia sanger",
+          "cofounder of wikipedia",
+          "sanger wikipedia",
+          "the Larry Sanger",
+          "i think Larry Sanger",
+          "the Sanger",
+          "i think Sanger"
+        ]
       },
       {
         "names": [
@@ -1402,7 +2674,16 @@
         ],
         "points": 60,
         "sharePct": 1.1,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "jack buck",
+          "buck the announcer",
+          "cardinals announcer jack buck",
+          "broadcaster jack buck",
+          "jack buck alum",
+          "the Jack Buck",
+          "i think Jack Buck"
+        ]
       },
       {
         "names": [
@@ -1412,7 +2693,20 @@
         ],
         "points": 60,
         "sharePct": 1.0,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "jim jinkins",
+          "jinkins",
+          "doug",
+          "doug funnie",
+          "creator of doug",
+          "the Jim Jinkins",
+          "i think Jim Jinkins",
+          "the Jinkins",
+          "i think Jinkins",
+          "the Doug",
+          "i think Doug"
+        ]
       },
       {
         "names": [
@@ -1421,7 +2715,18 @@
         ],
         "points": 85,
         "sharePct": 0.7,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "roy plunkett",
+          "plunkett",
+          "teflon inventor",
+          "plunkett teflon",
+          "inventor plunkett",
+          "the Roy Plunkett",
+          "i think Roy Plunkett",
+          "the Plunkett",
+          "i think Plunkett"
+        ]
       },
       {
         "names": [
@@ -1430,7 +2735,18 @@
         ],
         "points": 85,
         "sharePct": 0.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "charles kettering",
+          "kettering",
+          "boss ket",
+          "kettering inventor",
+          "charles f kettering",
+          "the Charles Kettering",
+          "i think Charles Kettering",
+          "the Kettering",
+          "i think Kettering"
+        ]
       },
       {
         "names": [
@@ -1438,7 +2754,16 @@
         ],
         "points": 85,
         "sharePct": 0.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "mary oliver",
+          "oliver the poet",
+          "poet mary oliver",
+          "mary oliver poetry",
+          "wild geese mary oliver",
+          "the Mary Oliver",
+          "i think Mary Oliver"
+        ]
       },
       {
         "names": [
@@ -1447,7 +2772,18 @@
         ],
         "points": 85,
         "sharePct": 0.42,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "paul flory",
+          "flory",
+          "nobel flory",
+          "chemist paul flory",
+          "flory nobel",
+          "the Paul Flory",
+          "i think Paul Flory",
+          "the Flory",
+          "i think Flory"
+        ]
       },
       {
         "names": [
@@ -1457,7 +2793,16 @@
         ],
         "points": 85,
         "sharePct": 0.36,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "melvin de groote",
+          "de groote",
+          "de groote inventor",
+          "the Melvin De Groote",
+          "i think Melvin De Groote",
+          "the De Groote",
+          "i think De Groote"
+        ]
       },
       {
         "names": [
@@ -1467,7 +2812,20 @@
         ],
         "points": 100,
         "sharePct": 0.18,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "david huffman",
+          "huffman",
+          "huffman coding guy",
+          "david a huffman",
+          "compression huffman",
+          "the David Huffman",
+          "i think David Huffman",
+          "the Huffman",
+          "i think Huffman",
+          "the David A. Huffman",
+          "i think David A. Huffman"
+        ]
       }
     ]
   },
@@ -1499,7 +2857,20 @@
         ],
         "points": 10,
         "sharePct": 22,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "thompson library",
+          "thompson",
+          "main library",
+          "the main library",
+          "thompson lib",
+          "the Thompson Library",
+          "i think Thompson Library",
+          "the Thompson",
+          "i think Thompson",
+          "i think the Main Library",
+          "i think Main Library"
+        ]
       },
       {
         "names": [
@@ -1511,7 +2882,24 @@
         ],
         "points": 15,
         "sharePct": 9,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "18th avenue library",
+          "18th ave library",
+          "sel",
+          "science and engineering library",
+          "eighteenth avenue library",
+          "the 18th Avenue Library",
+          "i think 18th Avenue Library",
+          "the 18th Ave Library",
+          "i think 18th Ave Library",
+          "the SEL",
+          "i think SEL",
+          "the Science and Engineering Library",
+          "i think Science and Engineering Library",
+          "the eighteenth avenue library",
+          "i think eighteenth avenue library"
+        ]
       },
       {
         "names": [
@@ -1522,7 +2910,22 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "billy ireland",
+          "cartoon library",
+          "biclm",
+          "the cartoon library",
+          "billy ireland library",
+          "Billy Ireland Cartoon Library",
+          "the Billy Ireland Cartoon Library",
+          "i think Billy Ireland Cartoon Library",
+          "the Billy Ireland",
+          "i think Billy Ireland",
+          "i think Cartoon Library",
+          "the BICLM",
+          "i think BICLM"
+        ]
       },
       {
         "names": [
@@ -1532,7 +2935,19 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "geology library",
+          "orton library",
+          "orton hall library",
+          "the geology library",
+          "library in orton",
+          "i think Geology Library",
+          "the Orton Library",
+          "i think Orton Library",
+          "the Orton Hall Library",
+          "i think Orton Hall Library"
+        ]
       },
       {
         "names": [
@@ -1542,7 +2957,20 @@
         ],
         "points": 60,
         "sharePct": 2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "health sciences library",
+          "health sciences",
+          "prior hall",
+          "the medical library",
+          "prior health library",
+          "the Health Sciences Library",
+          "i think Health Sciences Library",
+          "the Health Sciences",
+          "i think Health Sciences",
+          "the Prior Hall",
+          "i think Prior Hall"
+        ]
       },
       {
         "names": [
@@ -1553,7 +2981,20 @@
         ],
         "points": 60,
         "sharePct": 1.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "law library",
+          "moritz law library",
+          "the law library",
+          "drinko",
+          "moritz library",
+          "the Moritz Law Library",
+          "i think Moritz Law Library",
+          "i think Law Library",
+          "i think the Law Library",
+          "the Drinko",
+          "i think Drinko"
+        ]
       },
       {
         "names": [
@@ -1562,7 +3003,17 @@
         ],
         "points": 60,
         "sharePct": 1.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "architecture library",
+          "knowlton library",
+          "the architecture library",
+          "knowlton lib",
+          "design library",
+          "i think Architecture Library",
+          "the Knowlton Library",
+          "i think Knowlton Library"
+        ]
       },
       {
         "names": [
@@ -1570,7 +3021,15 @@
         ],
         "points": 85,
         "sharePct": 0.7,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "fine arts library",
+          "the fine arts library",
+          "art library",
+          "fine arts lib",
+          "library for art",
+          "i think Fine Arts Library"
+        ]
       },
       {
         "names": [
@@ -1579,7 +3038,17 @@
         ],
         "points": 85,
         "sharePct": 0.55,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "music library",
+          "music and dance library",
+          "the music library",
+          "dance library",
+          "18th ave music library",
+          "the Music and Dance Library",
+          "i think Music and Dance Library",
+          "i think Music Library"
+        ]
       },
       {
         "names": [
@@ -1588,7 +3057,18 @@
         ],
         "points": 85,
         "sharePct": 0.45,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "vet med library",
+          "veterinary medicine library",
+          "the vet library",
+          "vet library",
+          "library at vet med",
+          "the Veterinary Medicine Library",
+          "i think Veterinary Medicine Library",
+          "the Vet Med Library",
+          "i think Vet Med Library"
+        ]
       },
       {
         "names": [
@@ -1598,7 +3078,21 @@
         ],
         "points": 85,
         "sharePct": 0.38,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "faes library",
+          "agriculture library",
+          "ag library",
+          "food ag library",
+          "faes lib",
+          "the FAES Library",
+          "i think FAES Library",
+          "the Agriculture Library",
+          "i think Agriculture Library",
+          "Food Agricultural and Environmental Sciences Library",
+          "the Food Agricultural and Environmental Sciences Library",
+          "i think Food Agricultural and Environmental Sciences Library"
+        ]
       },
       {
         "names": [
@@ -1608,7 +3102,19 @@
         ],
         "points": 100,
         "sharePct": 0.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "hilandar",
+          "hilandar library",
+          "hilandar research library",
+          "slavic library",
+          "the hilandar",
+          "the Hilandar Research Library",
+          "i think Hilandar Research Library",
+          "i think Hilandar",
+          "the Hilandar Library",
+          "i think Hilandar Library"
+        ]
       }
     ]
   },
@@ -1645,7 +3151,32 @@
         ],
         "points": 10,
         "sharePct": 20,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "cross out ms",
+          "crossing out the ms",
+          "cross out the m's",
+          "x out the m",
+          "letter m",
+          "crossing out ms",
+          "sharpie the ms",
+          "tape over the m",
+          "black out the ms",
+          "Crossing out the M",
+          "the Crossing out the M",
+          "i think Crossing out the M",
+          "the crossing out the Ms",
+          "i think crossing out the Ms",
+          "the Ms",
+          "Ms",
+          "i think the Ms",
+          "red tape",
+          "the red tape",
+          "i think red tape",
+          "taping the M",
+          "the taping the M",
+          "i think taping the M"
+        ]
       },
       {
         "names": [
@@ -1653,7 +3184,15 @@
         ],
         "points": 10,
         "sharePct": 12,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "gold pants",
+          "the gold pants",
+          "gold pants charm",
+          "pants for beating michigan",
+          "gold pant",
+          "i think Gold Pants"
+        ]
       },
       {
         "names": [
@@ -1661,7 +3200,16 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "scarlet letter saturday",
+          "wear scarlet",
+          "scarlet saturday",
+          "all scarlet saturday",
+          "scarlet out",
+          "the Scarlet Letter Saturday",
+          "i think Scarlet Letter Saturday"
+        ]
       },
       {
         "names": [
@@ -1669,7 +3217,15 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "rivalry run",
+          "the rivalry run",
+          "rivalry 5k",
+          "the 5k",
+          "michigan week run",
+          "i think Rivalry Run"
+        ]
       },
       {
         "names": [
@@ -1677,7 +3233,16 @@
         ],
         "points": 60,
         "sharePct": 2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "tunnel of pride",
+          "the tunnel",
+          "pride tunnel",
+          "run through the tunnel",
+          "michigan week tunnel",
+          "the Tunnel of Pride",
+          "i think Tunnel of Pride"
+        ]
       },
       {
         "names": [
@@ -1686,7 +3251,16 @@
         ],
         "points": 100,
         "sharePct": 0.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "blood battle",
+          "the blood battle",
+          "blood drive",
+          "rivalry blood drive",
+          "versiti blood battle",
+          "i think Blood Battle",
+          "i think the Blood Battle"
+        ]
       }
     ]
   },
@@ -1710,7 +3284,20 @@
         ],
         "points": 10,
         "sharePct": 18,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "ohio stadium",
+          "the shoe",
+          "the horseshoe",
+          "football stadium",
+          "at the shoe",
+          "the Ohio Stadium",
+          "i think Ohio Stadium",
+          "Shoe",
+          "i think the Shoe",
+          "Horseshoe",
+          "i think the Horseshoe"
+        ]
       },
       {
         "names": [
@@ -1720,7 +3307,17 @@
         ],
         "points": 10,
         "sharePct": 12,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "schottenstein center",
+          "the schott",
+          "schott",
+          "value city arena",
+          "at the schott",
+          "the Schottenstein Center",
+          "i think Schottenstein Center",
+          "i think the Schott"
+        ]
       },
       {
         "names": [
@@ -1730,7 +3327,18 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "st john arena",
+          "saint john",
+          "st john",
+          "old basketball arena",
+          "saint john arena",
+          "the St. John Arena",
+          "i think St. John Arena",
+          "the Saint John Arena",
+          "i think Saint John Arena"
+        ]
       },
       {
         "names": [
@@ -1738,7 +3346,15 @@
         ],
         "points": 30,
         "sharePct": 4.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "rpac",
+          "the rpac",
+          "rec center",
+          "the gym",
+          "recreation and physical activity center",
+          "i think RPAC"
+        ]
       },
       {
         "names": [
@@ -1747,7 +3363,18 @@
         ],
         "points": 30,
         "sharePct": 3.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "jesse owens stadium",
+          "jesse owens memorial stadium",
+          "track stadium",
+          "owens stadium",
+          "the track stadium",
+          "the Jesse Owens Memorial Stadium",
+          "i think Jesse Owens Memorial Stadium",
+          "the Jesse Owens Stadium",
+          "i think Jesse Owens Stadium"
+        ]
       },
       {
         "names": [
@@ -1756,7 +3383,17 @@
         ],
         "points": 60,
         "sharePct": 2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "covelli",
+          "the covelli",
+          "covelli center",
+          "volleyball arena",
+          "at the covelli",
+          "the Covelli Center",
+          "i think Covelli Center",
+          "i think the Covelli"
+        ]
       },
       {
         "names": [
@@ -1764,7 +3401,16 @@
         ],
         "points": 60,
         "sharePct": 1.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "bill davis stadium",
+          "bill davis",
+          "baseball stadium",
+          "the baseball field",
+          "davis stadium",
+          "the Bill Davis Stadium",
+          "i think Bill Davis Stadium"
+        ]
       },
       {
         "names": [
@@ -1774,7 +3420,20 @@
         ],
         "points": 60,
         "sharePct": 1.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "woody hayes athletic center",
+          "whac",
+          "the woody",
+          "woody facility",
+          "practice facility",
+          "the Woody Hayes Athletic Center",
+          "i think Woody Hayes Athletic Center",
+          "the WHAC",
+          "i think WHAC",
+          "Woody",
+          "i think the Woody"
+        ]
       },
       {
         "names": [
@@ -1784,7 +3443,18 @@
         ],
         "points": 85,
         "sharePct": 0.7,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "scarlet course",
+          "the scarlet course",
+          "ohio state golf club",
+          "golf course",
+          "the scarlet",
+          "the Ohio State Golf Club",
+          "i think Ohio State Golf Club",
+          "i think the Scarlet course",
+          "i think Scarlet course"
+        ]
       },
       {
         "names": [
@@ -1794,7 +3464,20 @@
         ],
         "points": 100,
         "sharePct": 0.25,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "mccorkle",
+          "the aquatic pavilion",
+          "mccorkle pool",
+          "the pool",
+          "aquatic pavilion",
+          "McCorkle Aquatic Pavilion",
+          "the McCorkle Aquatic Pavilion",
+          "i think McCorkle Aquatic Pavilion",
+          "the McCorkle",
+          "i think McCorkle",
+          "i think the Aquatic Pavilion"
+        ]
       }
     ]
   },
@@ -1817,7 +3500,14 @@
         ],
         "points": 10,
         "sharePct": 16,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "buckid",
+          "my buckid",
+          "student id",
+          "the buck id",
+          "i think BuckID"
+        ]
       },
       {
         "names": [
@@ -1827,7 +3517,16 @@
         ],
         "points": 10,
         "sharePct": 14,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "o h i o",
+          "ohio chant",
+          "the ohio chant",
+          "spell ohio",
+          "the O-H-I-O",
+          "i think O-H-I-O",
+          "i think OHIO chant"
+        ]
       },
       {
         "names": [
@@ -1835,7 +3534,16 @@
         ],
         "points": 10,
         "sharePct": 10,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "go bucks",
+          "bucks",
+          "go buck",
+          "lets go bucks",
+          "yeah go bucks",
+          "the Go Bucks",
+          "i think Go Bucks"
+        ]
       },
       {
         "names": [
@@ -1843,7 +3551,15 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "oval beach",
+          "the oval beach",
+          "tanning on the oval",
+          "beach",
+          "oval tanning",
+          "i think Oval Beach"
+        ]
       },
       {
         "names": [
@@ -1853,7 +3569,19 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "34 chitt",
+          "34 chittenden",
+          "thirty four chitt",
+          "chitt house",
+          "the 34 chitt",
+          "i think 34 Chitt",
+          "the 34 Chittenden",
+          "i think 34 Chittenden",
+          "the thirty four chitt",
+          "i think thirty four chitt"
+        ]
       },
       {
         "names": [
@@ -1862,7 +3590,18 @@
         ],
         "points": 30,
         "sharePct": 3.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "tbdbitl",
+          "best damn band",
+          "the best damn band in the land",
+          "the band",
+          "damn band",
+          "the TBDBITL",
+          "i think TBDBITL",
+          "Best Damn Band in the Land",
+          "i think The Best Damn Band in the Land"
+        ]
       },
       {
         "names": [
@@ -1871,7 +3610,16 @@
         ],
         "points": 60,
         "sharePct": 1.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the lantern",
+          "lantern",
+          "student paper",
+          "the lantern paper",
+          "read the lantern",
+          "i think the Lantern",
+          "i think Lantern"
+        ]
       },
       {
         "names": [
@@ -1879,7 +3627,15 @@
         ],
         "points": 85,
         "sharePct": 0.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "buckeye nuthouse",
+          "nuthouse",
+          "the nut house",
+          "student section nuthouse",
+          "the Buckeye Nuthouse",
+          "i think Buckeye Nuthouse"
+        ]
       },
       {
         "names": [
@@ -1888,7 +3644,16 @@
         ],
         "points": 100,
         "sharePct": 0.22,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "afro duck",
+          "the afro duck",
+          "mirror lake duck",
+          "the duck",
+          "crested duck",
+          "i think Afro Duck",
+          "i think the Afro Duck"
+        ]
       }
     ]
   },
@@ -1923,7 +3688,16 @@
         ],
         "points": 10,
         "sharePct": 18,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "2014",
+          "twenty fourteen",
+          "2014 season",
+          "the 2014 title",
+          "cardale year",
+          "the 2014",
+          "i think 2014"
+        ]
       },
       {
         "names": [
@@ -1932,7 +3706,18 @@
         ],
         "points": 10,
         "sharePct": 14,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "2024",
+          "2025",
+          "twenty twenty four",
+          "the 2024 title",
+          "last title 2024",
+          "the 2024",
+          "i think 2024",
+          "the 2025",
+          "i think 2025"
+        ]
       },
       {
         "names": [
@@ -1940,7 +3725,16 @@
         ],
         "points": 10,
         "sharePct": 11,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "2002",
+          "twenty oh two",
+          "the 2002 title",
+          "tressel 2002",
+          "2002 national title",
+          "the 2002",
+          "i think 2002"
+        ]
       },
       {
         "names": [
@@ -1948,7 +3742,16 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "1968",
+          "nineteen sixty eight",
+          "the 1968 title",
+          "68 title",
+          "woody 1968",
+          "the 1968",
+          "i think 1968"
+        ]
       },
       {
         "names": [
@@ -1956,7 +3759,16 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "1970",
+          "nineteen seventy",
+          "the 1970 title",
+          "70 title",
+          "woody 1970",
+          "the 1970",
+          "i think 1970"
+        ]
       },
       {
         "names": [
@@ -1964,7 +3776,16 @@
         ],
         "points": 60,
         "sharePct": 2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "1954",
+          "nineteen fifty four",
+          "the 1954 title",
+          "54 title",
+          "woody 1954",
+          "the 1954",
+          "i think 1954"
+        ]
       },
       {
         "names": [
@@ -1972,7 +3793,16 @@
         ],
         "points": 60,
         "sharePct": 1.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "1957",
+          "nineteen fifty seven",
+          "the 1957 title",
+          "57 title",
+          "woody 1957",
+          "the 1957",
+          "i think 1957"
+        ]
       },
       {
         "names": [
@@ -1980,7 +3810,16 @@
         ],
         "points": 85,
         "sharePct": 0.7,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "1961",
+          "nineteen sixty one",
+          "the 1961 title",
+          "61 title",
+          "woody 1961",
+          "the 1961",
+          "i think 1961"
+        ]
       },
       {
         "names": [
@@ -1988,7 +3827,16 @@
         ],
         "points": 100,
         "sharePct": 0.25,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "1942",
+          "nineteen forty two",
+          "the 1942 title",
+          "paul brown year",
+          "42 title",
+          "the 1942",
+          "i think 1942"
+        ]
       }
     ]
   },
@@ -2027,7 +3875,18 @@
         ],
         "points": 10,
         "sharePct": 14,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "engineering",
+          "college of engineering",
+          "the engineering college",
+          "osu engineering",
+          "engineers",
+          "the College of Engineering",
+          "i think College of Engineering",
+          "the Engineering",
+          "i think Engineering"
+        ]
       },
       {
         "names": [
@@ -2038,7 +3897,21 @@
         ],
         "points": 10,
         "sharePct": 11,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "arts and sciences",
+          "asc",
+          "arts & sciences",
+          "college of arts and sciences",
+          "the asc",
+          "the College of Arts and Sciences",
+          "i think College of Arts and Sciences",
+          "the Arts and Sciences",
+          "i think Arts and Sciences",
+          "the Arts & Sciences",
+          "i think Arts & Sciences",
+          "i think ASC"
+        ]
       },
       {
         "names": [
@@ -2049,7 +3922,22 @@
         ],
         "points": 10,
         "sharePct": 9,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "fisher",
+          "college of business",
+          "business school",
+          "fisher college",
+          "the business school",
+          "Fisher College of Business",
+          "the Fisher College of Business",
+          "i think Fisher College of Business",
+          "the Fisher",
+          "i think Fisher",
+          "the College of Business",
+          "i think College of Business",
+          "i think Business School"
+        ]
       },
       {
         "names": [
@@ -2059,7 +3947,19 @@
         ],
         "points": 30,
         "sharePct": 4.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "medicine",
+          "med school",
+          "college of medicine",
+          "the med school",
+          "osu med",
+          "the College of Medicine",
+          "i think College of Medicine",
+          "the Medicine",
+          "i think Medicine",
+          "i think Med School"
+        ]
       },
       {
         "names": [
@@ -2068,7 +3968,18 @@
         ],
         "points": 30,
         "sharePct": 3.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "nursing",
+          "college of nursing",
+          "the nursing school",
+          "nursing college",
+          "osu nursing",
+          "the College of Nursing",
+          "i think College of Nursing",
+          "the Nursing",
+          "i think Nursing"
+        ]
       },
       {
         "names": [
@@ -2079,7 +3990,23 @@
         ],
         "points": 30,
         "sharePct": 3.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "faes",
+          "college of ag",
+          "agriculture",
+          "ag school",
+          "food ag and environmental",
+          "College of Food, Agricultural, and Environmental Sciences",
+          "the College of Food, Agricultural, and Environmental Sciences",
+          "i think College of Food, Agricultural, and Environmental Sciences",
+          "the FAES",
+          "i think FAES",
+          "the College of Ag",
+          "i think College of Ag",
+          "the Agriculture",
+          "i think Agriculture"
+        ]
       },
       {
         "names": [
@@ -2089,7 +4016,21 @@
         ],
         "points": 30,
         "sharePct": 2.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "glenn college",
+          "public affairs",
+          "john glenn college",
+          "glenn school",
+          "public policy glenn",
+          "John Glenn College of Public Affairs",
+          "the John Glenn College of Public Affairs",
+          "i think John Glenn College of Public Affairs",
+          "the Glenn College",
+          "i think Glenn College",
+          "the Public Affairs",
+          "i think Public Affairs"
+        ]
       },
       {
         "names": [
@@ -2100,7 +4041,22 @@
         ],
         "points": 60,
         "sharePct": 1.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "moritz",
+          "law school",
+          "college of law",
+          "moritz law",
+          "the law school",
+          "Moritz College of Law",
+          "the Moritz College of Law",
+          "i think Moritz College of Law",
+          "the Moritz",
+          "i think Moritz",
+          "the College of Law",
+          "i think College of Law",
+          "i think Law School"
+        ]
       },
       {
         "names": [
@@ -2111,7 +4067,22 @@
         ],
         "points": 60,
         "sharePct": 1.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "ehe",
+          "college of education",
+          "education",
+          "human ecology",
+          "the ehe",
+          "College of Education and Human Ecology",
+          "the College of Education and Human Ecology",
+          "i think College of Education and Human Ecology",
+          "i think EHE",
+          "the College of Education",
+          "i think College of Education",
+          "the Education",
+          "i think Education"
+        ]
       },
       {
         "names": [
@@ -2120,7 +4091,18 @@
         ],
         "points": 60,
         "sharePct": 1.1,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "pharmacy",
+          "college of pharmacy",
+          "the pharmacy school",
+          "pharm school",
+          "osu pharmacy",
+          "the College of Pharmacy",
+          "i think College of Pharmacy",
+          "the Pharmacy",
+          "i think Pharmacy"
+        ]
       },
       {
         "names": [
@@ -2129,7 +4111,18 @@
         ],
         "points": 60,
         "sharePct": 1.0,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "public health",
+          "college of public health",
+          "the public health college",
+          "cph",
+          "osu public health",
+          "the College of Public Health",
+          "i think College of Public Health",
+          "the Public Health",
+          "i think Public Health"
+        ]
       },
       {
         "names": [
@@ -2138,7 +4131,18 @@
         ],
         "points": 85,
         "sharePct": 0.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "dentistry",
+          "college of dentistry",
+          "dental school",
+          "the dental school",
+          "osu dentistry",
+          "the College of Dentistry",
+          "i think College of Dentistry",
+          "the Dentistry",
+          "i think Dentistry"
+        ]
       },
       {
         "names": [
@@ -2147,7 +4151,18 @@
         ],
         "points": 85,
         "sharePct": 0.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "social work",
+          "college of social work",
+          "the social work college",
+          "social work school",
+          "osu social work",
+          "the College of Social Work",
+          "i think College of Social Work",
+          "the Social Work",
+          "i think Social Work"
+        ]
       },
       {
         "names": [
@@ -2155,7 +4170,15 @@
         ],
         "points": 85,
         "sharePct": 0.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "graduate school",
+          "the graduate school",
+          "grad school",
+          "the grad school",
+          "osu graduate school",
+          "i think Graduate School"
+        ]
       },
       {
         "names": [
@@ -2164,7 +4187,18 @@
         ],
         "points": 85,
         "sharePct": 0.35,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "optometry",
+          "college of optometry",
+          "the optometry school",
+          "eye school",
+          "osu optometry",
+          "the College of Optometry",
+          "i think College of Optometry",
+          "the Optometry",
+          "i think Optometry"
+        ]
       },
       {
         "names": [
@@ -2175,7 +4209,22 @@
         ],
         "points": 100,
         "sharePct": 0.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "vet med",
+          "veterinary medicine",
+          "cvm",
+          "the vet school",
+          "college of veterinary medicine",
+          "the College of Veterinary Medicine",
+          "i think College of Veterinary Medicine",
+          "the Vet Med",
+          "i think Vet Med",
+          "the Veterinary Medicine",
+          "i think Veterinary Medicine",
+          "the CVM",
+          "i think CVM"
+        ]
       }
     ]
   },
@@ -2198,7 +4247,14 @@
         ],
         "points": 10,
         "sharePct": 16,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "block o",
+          "the block o",
+          "student section block o",
+          "i think Block O",
+          "yeah Block O"
+        ]
       },
       {
         "names": [
@@ -2209,7 +4265,22 @@
         ],
         "points": 10,
         "sharePct": 12,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "tbdbitl",
+          "the marching band",
+          "ohio state marching band",
+          "the band",
+          "best damn band",
+          "the TBDBITL",
+          "i think TBDBITL",
+          "marching band",
+          "i think the marching band",
+          "the Ohio State Marching Band",
+          "i think Ohio State Marching Band",
+          "band",
+          "i think the band"
+        ]
       },
       {
         "names": [
@@ -2219,7 +4290,17 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "ohio staters",
+          "ohio staters inc",
+          "staters",
+          "osi",
+          "the ohio staters",
+          "i think Ohio Staters",
+          "the Ohio Staters Inc",
+          "i think Ohio Staters Inc"
+        ]
       },
       {
         "names": [
@@ -2228,7 +4309,17 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "usg",
+          "undergraduate student government",
+          "student government",
+          "the usg",
+          "undergrad student gov",
+          "the Undergraduate Student Government",
+          "i think Undergraduate Student Government",
+          "i think USG"
+        ]
       },
       {
         "names": [
@@ -2237,7 +4328,17 @@
         ],
         "points": 30,
         "sharePct": 3.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "ouab",
+          "ohio union activities board",
+          "activities board",
+          "the ouab",
+          "union activities board",
+          "i think OUAB",
+          "the Ohio Union Activities Board",
+          "i think Ohio Union Activities Board"
+        ]
       },
       {
         "names": [
@@ -2246,7 +4347,17 @@
         ],
         "points": 60,
         "sharePct": 1.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "alpha phi omega",
+          "apo",
+          "the apo",
+          "service fraternity apo",
+          "alpha phi o",
+          "the Alpha Phi Omega",
+          "i think Alpha Phi Omega",
+          "i think APO"
+        ]
       },
       {
         "names": [
@@ -2256,7 +4367,18 @@
         ],
         "points": 60,
         "sharePct": 1.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "glee club",
+          "the glee club",
+          "mens glee club",
+          "men's glee",
+          "ohio state glee club",
+          "the Men's Glee Club",
+          "i think Men's Glee Club",
+          "i think Glee Club",
+          "i think the Glee Club"
+        ]
       },
       {
         "names": [
@@ -2265,7 +4387,14 @@
         ],
         "points": 60,
         "sharePct": 1.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "nuthouse",
+          "the nuthouse",
+          "student section nuthouse",
+          "i think the NutHouse",
+          "i think NutHouse"
+        ]
       },
       {
         "names": [
@@ -2273,7 +4402,16 @@
         ],
         "points": 60,
         "sharePct": 1.0,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "buckeye sluggers",
+          "the sluggers",
+          "baseball student section",
+          "sluggers",
+          "sluggers section",
+          "the Buckeye Sluggers",
+          "i think Buckeye Sluggers"
+        ]
       },
       {
         "names": [
@@ -2282,7 +4420,18 @@
         ],
         "points": 85,
         "sharePct": 0.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "bucket and dipper",
+          "bucket & dipper",
+          "the bucket",
+          "bucket honorary",
+          "dipper",
+          "the Bucket and Dipper",
+          "i think Bucket and Dipper",
+          "the Bucket & Dipper",
+          "i think Bucket & Dipper"
+        ]
       },
       {
         "names": [
@@ -2291,7 +4440,17 @@
         ],
         "points": 85,
         "sharePct": 0.45,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "sphinx",
+          "sphinx senior honorary",
+          "the sphinx",
+          "sphinx honorary",
+          "senior sphinx",
+          "i think Sphinx",
+          "the Sphinx Senior Honorary",
+          "i think Sphinx Senior Honorary"
+        ]
       },
       {
         "names": [
@@ -2299,7 +4458,15 @@
         ],
         "points": 85,
         "sharePct": 0.35,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "romophos",
+          "the romophos",
+          "romophos honorary",
+          "junior honorary romophos",
+          "romophos society",
+          "i think Romophos"
+        ]
       },
       {
         "names": [
@@ -2308,7 +4475,17 @@
         ],
         "points": 100,
         "sharePct": 0.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "scarlet mask",
+          "scarlet mask club",
+          "the scarlet mask",
+          "comedy club scarlet mask",
+          "thurber scarlet mask",
+          "i think Scarlet Mask",
+          "the Scarlet Mask Club",
+          "i think Scarlet Mask Club"
+        ]
       }
     ]
   },
@@ -2331,7 +4508,18 @@
         ],
         "points": 10,
         "sharePct": 16,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "orton hall",
+          "orton",
+          "haunted orton",
+          "orton ghost",
+          "the orton building",
+          "the Orton Hall",
+          "i think Orton Hall",
+          "the Orton",
+          "i think Orton"
+        ]
       },
       {
         "names": [
@@ -2340,7 +4528,18 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "ohio union",
+          "the union",
+          "haunted union",
+          "union ghost",
+          "the student union",
+          "the Ohio Union",
+          "i think Ohio Union",
+          "Union",
+          "i think the Union"
+        ]
       },
       {
         "names": [
@@ -2349,7 +4548,18 @@
         ],
         "points": 30,
         "sharePct": 4.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "thompson",
+          "thompson library",
+          "haunted thompson",
+          "library ghost",
+          "main library ghost",
+          "the Thompson Library",
+          "i think Thompson Library",
+          "the Thompson",
+          "i think Thompson"
+        ]
       },
       {
         "names": [
@@ -2358,7 +4568,18 @@
         ],
         "points": 30,
         "sharePct": 3.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "hayes hall",
+          "hayes",
+          "whispering hayes",
+          "haunted hayes",
+          "the hayes building",
+          "the Hayes Hall",
+          "i think Hayes Hall",
+          "the Hayes",
+          "i think Hayes"
+        ]
       },
       {
         "names": [
@@ -2367,7 +4588,17 @@
         ],
         "points": 30,
         "sharePct": 3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "pomerene",
+          "pomerene hall",
+          "haunted pomerene",
+          "the pomerene",
+          "pomerene ghost",
+          "the Pomerene Hall",
+          "i think Pomerene Hall",
+          "i think Pomerene"
+        ]
       },
       {
         "names": [
@@ -2376,7 +4607,17 @@
         ],
         "points": 60,
         "sharePct": 1.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "denney",
+          "denney hall",
+          "haunted denney",
+          "the denney",
+          "english denney",
+          "the Denney Hall",
+          "i think Denney Hall",
+          "i think Denney"
+        ]
       },
       {
         "names": [
@@ -2385,7 +4626,17 @@
         ],
         "points": 60,
         "sharePct": 1.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "derby",
+          "derby hall",
+          "haunted derby",
+          "the derby",
+          "derby ghost",
+          "the Derby Hall",
+          "i think Derby Hall",
+          "i think Derby"
+        ]
       },
       {
         "names": [
@@ -2394,7 +4645,17 @@
         ],
         "points": 60,
         "sharePct": 1.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "hopkins",
+          "hopkins hall",
+          "haunted hopkins",
+          "the hopkins",
+          "art hopkins",
+          "the Hopkins Hall",
+          "i think Hopkins Hall",
+          "i think Hopkins"
+        ]
       },
       {
         "names": [
@@ -2403,7 +4664,17 @@
         ],
         "points": 60,
         "sharePct": 1.1,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "oxley",
+          "oxley hall",
+          "haunted oxley",
+          "the oxley",
+          "oxley ghost",
+          "the Oxley Hall",
+          "i think Oxley Hall",
+          "i think Oxley"
+        ]
       },
       {
         "names": [
@@ -2412,7 +4683,17 @@
         ],
         "points": 60,
         "sharePct": 0.9,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "morrill",
+          "morrill tower",
+          "haunted morrill",
+          "the morrill tower",
+          "morrill ghost",
+          "i think Morrill Tower",
+          "the Morrill",
+          "i think Morrill"
+        ]
       },
       {
         "names": [
@@ -2422,7 +4703,19 @@
         ],
         "points": 85,
         "sharePct": 0.55,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "mendenhall",
+          "mendenhall lab",
+          "mendenhall laboratory",
+          "haunted mendenhall",
+          "the mendenhall",
+          "the Mendenhall Laboratory",
+          "i think Mendenhall Laboratory",
+          "i think Mendenhall",
+          "the Mendenhall Lab",
+          "i think Mendenhall Lab"
+        ]
       },
       {
         "names": [
@@ -2431,7 +4724,17 @@
         ],
         "points": 85,
         "sharePct": 0.42,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "mack",
+          "mack hall",
+          "haunted mack",
+          "the mack",
+          "mack ghost",
+          "the Mack Hall",
+          "i think Mack Hall",
+          "i think Mack"
+        ]
       },
       {
         "names": [
@@ -2440,7 +4743,17 @@
         ],
         "points": 85,
         "sharePct": 0.34,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "rhodes",
+          "rhodes hall",
+          "haunted rhodes",
+          "the rhodes",
+          "rhodes ghost",
+          "the Rhodes Hall",
+          "i think Rhodes Hall",
+          "i think Rhodes"
+        ]
       },
       {
         "names": [
@@ -2449,7 +4762,17 @@
         ],
         "points": 100,
         "sharePct": 0.18,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "bricker",
+          "bricker hall",
+          "the bricker",
+          "trustee ghost",
+          "bricker ghost",
+          "the Bricker Hall",
+          "i think Bricker Hall",
+          "i think Bricker"
+        ]
       }
     ]
   },
@@ -2471,7 +4794,15 @@
         ],
         "points": 10,
         "sharePct": 14,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "teflon",
+          "the teflon",
+          "nonstick coating",
+          "plunkett teflon",
+          "invented teflon",
+          "i think Teflon"
+        ]
       },
       {
         "names": [
@@ -2479,7 +4810,15 @@
         ],
         "points": 10,
         "sharePct": 10,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "windex",
+          "the windex",
+          "glass cleaner",
+          "invented windex",
+          "blue glass cleaner",
+          "i think Windex"
+        ]
       },
       {
         "names": [
@@ -2488,7 +4827,16 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the jeep",
+          "jeep",
+          "a jeep",
+          "the military jeep",
+          "invented the jeep",
+          "i think the Jeep",
+          "i think Jeep"
+        ]
       },
       {
         "names": [
@@ -2498,7 +4846,18 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "drumstick",
+          "the drumstick",
+          "ice cream drumstick",
+          "the ice cream cone",
+          "chocolate drumstick",
+          "i think the Drumstick",
+          "i think Drumstick",
+          "the ice cream drumstick",
+          "i think ice cream drumstick"
+        ]
       },
       {
         "names": [
@@ -2506,7 +4865,15 @@
         ],
         "points": 60,
         "sharePct": 2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "buckeye bullet",
+          "the buckeye bullet",
+          "electric car bullet",
+          "land speed buckeye",
+          "bullet car",
+          "i think Buckeye Bullet"
+        ]
       },
       {
         "names": [
@@ -2516,7 +4883,20 @@
         ],
         "points": 100,
         "sharePct": 0.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "huffman coding",
+          "huffman code",
+          "huffman",
+          "the compression algorithm",
+          "huffman algorithm",
+          "the Huffman coding",
+          "i think Huffman coding",
+          "the Huffman code",
+          "i think Huffman code",
+          "the Huffman",
+          "i think Huffman"
+        ]
       }
     ]
   },
@@ -2539,7 +4919,18 @@
         ],
         "points": 10,
         "sharePct": 16,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "math 1151",
+          "1151",
+          "calc 1",
+          "calculus 1151",
+          "the calc class",
+          "the Math 1151",
+          "i think Math 1151",
+          "the 1151",
+          "i think 1151"
+        ]
       },
       {
         "names": [
@@ -2548,7 +4939,18 @@
         ],
         "points": 10,
         "sharePct": 13,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "math 1172",
+          "1172",
+          "calc 2",
+          "engineering calc",
+          "1172 calc",
+          "the Math 1172",
+          "i think Math 1172",
+          "the 1172",
+          "i think 1172"
+        ]
       },
       {
         "names": [
@@ -2557,7 +4959,18 @@
         ],
         "points": 10,
         "sharePct": 10,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "physics 1250",
+          "1250",
+          "physics 1",
+          "mechanics 1250",
+          "the physics weedout",
+          "the Physics 1250",
+          "i think Physics 1250",
+          "the 1250",
+          "i think 1250"
+        ]
       },
       {
         "names": [
@@ -2567,7 +4980,19 @@
         ],
         "points": 15,
         "sharePct": 7,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "engr 1181",
+          "engineering 1181",
+          "1181",
+          "fundamentals of engineering",
+          "the 1181",
+          "the ENGR 1181",
+          "i think ENGR 1181",
+          "the Engineering 1181",
+          "i think Engineering 1181",
+          "i think 1181"
+        ]
       },
       {
         "names": [
@@ -2576,7 +5001,18 @@
         ],
         "points": 30,
         "sharePct": 4.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "chem 1210",
+          "chemistry 1210",
+          "1210",
+          "gen chem",
+          "general chemistry 1210",
+          "the Chem 1210",
+          "i think Chem 1210",
+          "the Chemistry 1210",
+          "i think Chemistry 1210"
+        ]
       },
       {
         "names": [
@@ -2585,7 +5021,18 @@
         ],
         "points": 30,
         "sharePct": 3.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "physics 1251",
+          "1251",
+          "physics 2",
+          "e and m 1251",
+          "the second physics",
+          "the Physics 1251",
+          "i think Physics 1251",
+          "the 1251",
+          "i think 1251"
+        ]
       },
       {
         "names": [
@@ -2595,7 +5042,20 @@
         ],
         "points": 30,
         "sharePct": 3.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "cse 2221",
+          "software 1",
+          "software i",
+          "2221",
+          "the java class",
+          "the CSE 2221",
+          "i think CSE 2221",
+          "the Software I",
+          "i think Software I",
+          "the Software 1",
+          "i think Software 1"
+        ]
       },
       {
         "names": [
@@ -2604,7 +5064,18 @@
         ],
         "points": 60,
         "sharePct": 1.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "chem 1220",
+          "chemistry 1220",
+          "1220",
+          "gen chem 2",
+          "second chemistry",
+          "the Chem 1220",
+          "i think Chem 1220",
+          "the Chemistry 1220",
+          "i think Chemistry 1220"
+        ]
       },
       {
         "names": [
@@ -2614,7 +5085,20 @@
         ],
         "points": 60,
         "sharePct": 1.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "cse 2231",
+          "software 2",
+          "software ii",
+          "2231",
+          "software sequence 2",
+          "the CSE 2231",
+          "i think CSE 2231",
+          "the Software II",
+          "i think Software II",
+          "the Software 2",
+          "i think Software 2"
+        ]
       },
       {
         "names": [
@@ -2624,7 +5108,20 @@
         ],
         "points": 60,
         "sharePct": 1.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "cse 2321",
+          "foundations 1",
+          "foundations i",
+          "2321",
+          "discrete math cse",
+          "the CSE 2321",
+          "i think CSE 2321",
+          "the Foundations I",
+          "i think Foundations I",
+          "the Foundations 1",
+          "i think Foundations 1"
+        ]
       },
       {
         "names": [
@@ -2634,7 +5131,20 @@
         ],
         "points": 85,
         "sharePct": 0.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "cse 2421",
+          "systems 1",
+          "systems i",
+          "2421",
+          "the c class",
+          "the CSE 2421",
+          "i think CSE 2421",
+          "the Systems I",
+          "i think Systems I",
+          "the Systems 1",
+          "i think Systems 1"
+        ]
       },
       {
         "names": [
@@ -2644,7 +5154,20 @@
         ],
         "points": 85,
         "sharePct": 0.45,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "cse 2331",
+          "foundations 2",
+          "foundations ii",
+          "2331",
+          "foundations sequence",
+          "the CSE 2331",
+          "i think CSE 2331",
+          "the Foundations II",
+          "i think Foundations II",
+          "the Foundations 2",
+          "i think Foundations 2"
+        ]
       },
       {
         "names": [
@@ -2653,7 +5176,18 @@
         ],
         "points": 100,
         "sharePct": 0.22,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "chem 1250",
+          "chemistry 1250",
+          "1250 chem",
+          "the compressed chem",
+          "engineering chemistry",
+          "the Chem 1250",
+          "i think Chem 1250",
+          "the Chemistry 1250",
+          "i think Chemistry 1250"
+        ]
       }
     ]
   },
@@ -2683,7 +5217,18 @@
         ],
         "points": 10,
         "sharePct": 28,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "brutus",
+          "brutus buckeye",
+          "the buckeye mascot",
+          "brutus the buckeye",
+          "our mascot brutus",
+          "the Brutus",
+          "i think Brutus",
+          "the Brutus Buckeye",
+          "i think Brutus Buckeye"
+        ]
       },
       {
         "names": [
@@ -2694,7 +5239,22 @@
         ],
         "points": 30,
         "sharePct": 6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "a buck",
+          "a deer",
+          "buck deer",
+          "a buck deer",
+          "the deer idea",
+          "the a buck",
+          "i think a buck",
+          "the a deer",
+          "i think a deer",
+          "the buck deer",
+          "i think buck deer",
+          "the a buck deer",
+          "i think a buck deer"
+        ]
       },
       {
         "names": [
@@ -2703,7 +5263,17 @@
         ],
         "points": 60,
         "sharePct": 2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "a ram",
+          "ram",
+          "the ram",
+          "ram mascot",
+          "they considered a ram",
+          "the a ram",
+          "i think a ram",
+          "i think ram"
+        ]
       },
       {
         "names": [
@@ -2712,7 +5282,17 @@
         ],
         "points": 60,
         "sharePct": 1.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "an elk",
+          "elk",
+          "the elk",
+          "elk mascot",
+          "they considered an elk",
+          "the an elk",
+          "i think an elk",
+          "i think elk"
+        ]
       },
       {
         "names": [
@@ -2721,7 +5301,17 @@
         ],
         "points": 60,
         "sharePct": 1.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "a moose",
+          "moose",
+          "the moose",
+          "moose mascot",
+          "they considered a moose",
+          "the a moose",
+          "i think a moose",
+          "i think moose"
+        ]
       },
       {
         "names": [
@@ -2731,7 +5321,20 @@
         ],
         "points": 100,
         "sharePct": 0.25,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "chris",
+          "chris the dog",
+          "the police dog",
+          "the german shepherd",
+          "cheerleader dog chris",
+          "the Chris",
+          "i think Chris",
+          "the Chris the dog",
+          "i think Chris the dog",
+          "police dog",
+          "i think the police dog"
+        ]
       }
     ]
   },
@@ -2771,7 +5374,23 @@
         ],
         "points": 10,
         "sharePct": 16,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "gordon gee",
+          "gee",
+          "e gordon gee",
+          "bow tie gee",
+          "president gee",
+          "the Gordon Gee",
+          "i think Gordon Gee",
+          "the E. Gordon Gee",
+          "i think E. Gordon Gee",
+          "the Gee",
+          "i think Gee",
+          "Elwood Gordon Gee",
+          "the Elwood Gordon Gee",
+          "i think Elwood Gordon Gee"
+        ]
       },
       {
         "names": [
@@ -2781,7 +5400,20 @@
         ],
         "points": 10,
         "sharePct": 11,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "michael drake",
+          "drake",
+          "michael v drake",
+          "president drake",
+          "drake the president",
+          "the Michael Drake",
+          "i think Michael Drake",
+          "the Drake",
+          "i think Drake",
+          "the Michael V. Drake",
+          "i think Michael V. Drake"
+        ]
       },
       {
         "names": [
@@ -2791,7 +5423,20 @@
         ],
         "points": 15,
         "sharePct": 7,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "kristina johnson",
+          "johnson",
+          "president johnson",
+          "kristina m johnson",
+          "dr johnson",
+          "the Kristina Johnson",
+          "i think Kristina Johnson",
+          "the Kristina M. Johnson",
+          "i think Kristina M. Johnson",
+          "the Johnson",
+          "i think Johnson"
+        ]
       },
       {
         "names": [
@@ -2801,7 +5446,20 @@
         ],
         "points": 30,
         "sharePct": 4.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "ted carter",
+          "carter",
+          "walter ted carter",
+          "president carter",
+          "admiral carter",
+          "the Ted Carter",
+          "i think Ted Carter",
+          "the Walter Ted Carter",
+          "i think Walter Ted Carter",
+          "the Carter",
+          "i think Carter"
+        ]
       },
       {
         "names": [
@@ -2811,7 +5469,20 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "oxley thompson",
+          "william oxley thompson",
+          "thompson",
+          "president thompson",
+          "oxley",
+          "the William Oxley Thompson",
+          "i think William Oxley Thompson",
+          "the Oxley Thompson",
+          "i think Oxley Thompson",
+          "the Thompson",
+          "i think Thompson"
+        ]
       },
       {
         "names": [
@@ -2821,7 +5492,20 @@
         ],
         "points": 30,
         "sharePct": 3.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "ravi bellamkonda",
+          "bellamkonda",
+          "president bellamkonda",
+          "ravi v bellamkonda",
+          "interim ravi",
+          "the Ravi Bellamkonda",
+          "i think Ravi Bellamkonda",
+          "the Bellamkonda",
+          "i think Bellamkonda",
+          "the Ravi V. Bellamkonda",
+          "i think Ravi V. Bellamkonda"
+        ]
       },
       {
         "names": [
@@ -2831,7 +5515,20 @@
         ],
         "points": 60,
         "sharePct": 1.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "karen holbrook",
+          "holbrook",
+          "president holbrook",
+          "karen a holbrook",
+          "dr holbrook",
+          "the Karen Holbrook",
+          "i think Karen Holbrook",
+          "the Holbrook",
+          "i think Holbrook",
+          "the Karen A. Holbrook",
+          "i think Karen A. Holbrook"
+        ]
       },
       {
         "names": [
@@ -2841,7 +5538,20 @@
         ],
         "points": 60,
         "sharePct": 1.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "harold enarson",
+          "enarson",
+          "president enarson",
+          "harold l enarson",
+          "dr enarson",
+          "the Harold Enarson",
+          "i think Harold Enarson",
+          "the Enarson",
+          "i think Enarson",
+          "the Harold L. Enarson",
+          "i think Harold L. Enarson"
+        ]
       },
       {
         "names": [
@@ -2851,7 +5561,20 @@
         ],
         "points": 60,
         "sharePct": 1.1,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "edward jennings",
+          "jennings",
+          "ed jennings",
+          "president jennings",
+          "dr jennings",
+          "the Edward Jennings",
+          "i think Edward Jennings",
+          "the Jennings",
+          "i think Jennings",
+          "the Ed Jennings",
+          "i think Ed Jennings"
+        ]
       },
       {
         "names": [
@@ -2861,7 +5584,20 @@
         ],
         "points": 60,
         "sharePct": 0.9,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "novice fawcett",
+          "fawcett",
+          "president fawcett",
+          "novice g fawcett",
+          "fawcett hall guy",
+          "the Novice Fawcett",
+          "i think Novice Fawcett",
+          "the Fawcett",
+          "i think Fawcett",
+          "the Novice G. Fawcett",
+          "i think Novice G. Fawcett"
+        ]
       },
       {
         "names": [
@@ -2871,7 +5607,20 @@
         ],
         "points": 85,
         "sharePct": 0.55,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "howard bevis",
+          "bevis",
+          "president bevis",
+          "howard l bevis",
+          "dr bevis",
+          "the Howard Bevis",
+          "i think Howard Bevis",
+          "the Bevis",
+          "i think Bevis",
+          "the Howard L. Bevis",
+          "i think Howard L. Bevis"
+        ]
       },
       {
         "names": [
@@ -2882,7 +5631,22 @@
         ],
         "points": 85,
         "sharePct": 0.45,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "william kirwan",
+          "kirwan",
+          "brit kirwan",
+          "president kirwan",
+          "william english kirwan",
+          "the William Kirwan",
+          "i think William Kirwan",
+          "the Kirwan",
+          "i think Kirwan",
+          "the Brit Kirwan",
+          "i think Brit Kirwan",
+          "the William English Kirwan",
+          "i think William English Kirwan"
+        ]
       },
       {
         "names": [
@@ -2892,7 +5656,20 @@
         ],
         "points": 85,
         "sharePct": 0.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "edward orton",
+          "orton",
+          "edward orton sr",
+          "president orton",
+          "orton the president",
+          "the Edward Orton",
+          "i think Edward Orton",
+          "the Orton",
+          "i think Orton",
+          "the Edward Orton Sr",
+          "i think Edward Orton Sr"
+        ]
       },
       {
         "names": [
@@ -2901,7 +5678,18 @@
         ],
         "points": 85,
         "sharePct": 0.34,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "george rightmire",
+          "rightmire",
+          "president rightmire",
+          "dr rightmire",
+          "rightmire the president",
+          "the George Rightmire",
+          "i think George Rightmire",
+          "the Rightmire",
+          "i think Rightmire"
+        ]
       },
       {
         "names": [
@@ -2910,7 +5698,18 @@
         ],
         "points": 85,
         "sharePct": 0.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "james canfield",
+          "canfield",
+          "president canfield",
+          "dr canfield",
+          "canfield the president",
+          "the James Canfield",
+          "i think James Canfield",
+          "the Canfield",
+          "i think Canfield"
+        ]
       },
       {
         "names": [
@@ -2919,7 +5718,18 @@
         ],
         "points": 85,
         "sharePct": 0.26,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "joseph alutto",
+          "alutto",
+          "president alutto",
+          "interim alutto",
+          "dr alutto",
+          "the Joseph Alutto",
+          "i think Joseph Alutto",
+          "the Alutto",
+          "i think Alutto"
+        ]
       },
       {
         "names": [
@@ -2928,7 +5738,18 @@
         ],
         "points": 85,
         "sharePct": 0.22,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "william mcpherson",
+          "mcpherson",
+          "president mcpherson",
+          "dr mcpherson",
+          "mcpherson the president",
+          "the William McPherson",
+          "i think William McPherson",
+          "the McPherson",
+          "i think McPherson"
+        ]
       },
       {
         "names": [
@@ -2937,7 +5758,18 @@
         ],
         "points": 85,
         "sharePct": 0.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "peter mohler",
+          "mohler",
+          "president mohler",
+          "interim mohler",
+          "dr mohler",
+          "the Peter Mohler",
+          "i think Peter Mohler",
+          "the Mohler",
+          "i think Mohler"
+        ]
       },
       {
         "names": [
@@ -2946,7 +5778,18 @@
         ],
         "points": 85,
         "sharePct": 0.18,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "william henry scott",
+          "william h scott",
+          "the third president scott",
+          "henry scott",
+          "william henry",
+          "the William Henry Scott",
+          "i think William Henry Scott",
+          "the William H. Scott",
+          "i think William H. Scott"
+        ]
       },
       {
         "names": [
@@ -2956,7 +5799,20 @@
         ],
         "points": 85,
         "sharePct": 0.16,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "john sisson",
+          "sisson",
+          "john richard sisson",
+          "interim sisson",
+          "president sisson",
+          "the John Sisson",
+          "i think John Sisson",
+          "the John Richard Sisson",
+          "i think John Richard Sisson",
+          "the Sisson",
+          "i think Sisson"
+        ]
       },
       {
         "names": [
@@ -2967,7 +5823,22 @@
         ],
         "points": 100,
         "sharePct": 0.15,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "walter quincy scott",
+          "walter q scott",
+          "walter scott",
+          "w q scott",
+          "the second president",
+          "the Walter Quincy Scott",
+          "i think Walter Quincy Scott",
+          "the Walter Q. Scott",
+          "i think Walter Q. Scott",
+          "the Walter Scott",
+          "i think Walter Scott",
+          "the W. Q. Scott",
+          "i think W. Q. Scott"
+        ]
       }
     ]
   },
@@ -3000,7 +5871,21 @@
         ],
         "points": 10,
         "sharePct": 16,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "dreese",
+          "dreese lab",
+          "dreese laboratories",
+          "dl",
+          "the dreese",
+          "the Dreese Lab",
+          "i think Dreese Lab",
+          "i think Dreese",
+          "the Dreese Laboratories",
+          "i think Dreese Laboratories",
+          "the DL",
+          "i think DL"
+        ]
       },
       {
         "names": [
@@ -3010,7 +5895,19 @@
         ],
         "points": 10,
         "sharePct": 11,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "caldwell",
+          "caldwell lab",
+          "caldwell laboratory",
+          "the caldwell",
+          "cse caldwell",
+          "the Caldwell Lab",
+          "i think Caldwell Lab",
+          "i think Caldwell",
+          "the Caldwell Laboratory",
+          "i think Caldwell Laboratory"
+        ]
       },
       {
         "names": [
@@ -3019,7 +5916,17 @@
         ],
         "points": 10,
         "sharePct": 8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "smith lab",
+          "smith laboratory",
+          "the smith lab",
+          "physics smith",
+          "smith laboratory building",
+          "i think Smith Lab",
+          "the Smith Laboratory",
+          "i think Smith Laboratory"
+        ]
       },
       {
         "names": [
@@ -3029,7 +5936,19 @@
         ],
         "points": 30,
         "sharePct": 4.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "baker systems",
+          "bse",
+          "baker systems engineering",
+          "the bse",
+          "baker systems hall",
+          "the Baker Systems",
+          "i think Baker Systems",
+          "the Baker Systems Engineering",
+          "i think Baker Systems Engineering",
+          "i think BSE"
+        ]
       },
       {
         "names": [
@@ -3038,7 +5957,17 @@
         ],
         "points": 30,
         "sharePct": 3.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "scott lab",
+          "scott laboratory",
+          "the scott lab",
+          "mechanical scott",
+          "scott lab building",
+          "i think Scott Lab",
+          "the Scott Laboratory",
+          "i think Scott Laboratory"
+        ]
       },
       {
         "names": [
@@ -3047,7 +5976,17 @@
         ],
         "points": 30,
         "sharePct": 3.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "bolz hall",
+          "bolz",
+          "the bolz",
+          "civil bolz",
+          "bolz building",
+          "the Bolz Hall",
+          "i think Bolz Hall",
+          "i think Bolz"
+        ]
       },
       {
         "names": [
@@ -3057,7 +5996,19 @@
         ],
         "points": 30,
         "sharePct": 2.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "18th ave",
+          "sel",
+          "18th avenue library",
+          "the sel",
+          "science library",
+          "the 18th Avenue Library",
+          "i think 18th Avenue Library",
+          "the 18th Ave",
+          "i think 18th Ave",
+          "i think SEL"
+        ]
       },
       {
         "names": [
@@ -3066,7 +6017,17 @@
         ],
         "points": 60,
         "sharePct": 1.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "cbec",
+          "chemical and biomolecular engineering",
+          "the cbec",
+          "chem e building",
+          "biomolecular building",
+          "i think CBEC",
+          "the Chemical and Biomolecular Engineering",
+          "i think Chemical and Biomolecular Engineering"
+        ]
       },
       {
         "names": [
@@ -3076,7 +6037,19 @@
         ],
         "points": 60,
         "sharePct": 1.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "fontana",
+          "fontana lab",
+          "fontana laboratories",
+          "the fontana",
+          "materials fontana",
+          "the Fontana Lab",
+          "i think Fontana Lab",
+          "i think Fontana",
+          "the Fontana Laboratories",
+          "i think Fontana Laboratories"
+        ]
       },
       {
         "names": [
@@ -3085,7 +6058,17 @@
         ],
         "points": 60,
         "sharePct": 1.1,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "mcpherson",
+          "mcpherson lab",
+          "the mcpherson",
+          "chem mcpherson",
+          "mcpherson laboratory",
+          "the McPherson Lab",
+          "i think McPherson Lab",
+          "i think McPherson"
+        ]
       },
       {
         "names": [
@@ -3095,7 +6078,19 @@
         ],
         "points": 85,
         "sharePct": 0.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "koffolt",
+          "koffolt lab",
+          "koffolt laboratories",
+          "the koffolt",
+          "chem e koffolt",
+          "the Koffolt Lab",
+          "i think Koffolt Lab",
+          "i think Koffolt",
+          "the Koffolt Laboratories",
+          "i think Koffolt Laboratories"
+        ]
       },
       {
         "names": [
@@ -3104,7 +6099,17 @@
         ],
         "points": 85,
         "sharePct": 0.45,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "watts",
+          "watts hall",
+          "the watts",
+          "electrical watts",
+          "watts building",
+          "the Watts Hall",
+          "i think Watts Hall",
+          "i think Watts"
+        ]
       },
       {
         "names": [
@@ -3113,7 +6118,17 @@
         ],
         "points": 85,
         "sharePct": 0.35,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "evans lab",
+          "evans laboratory",
+          "the evans lab",
+          "evans chemistry",
+          "evans building",
+          "i think Evans Lab",
+          "the Evans Laboratory",
+          "i think Evans Laboratory"
+        ]
       },
       {
         "names": [
@@ -3122,7 +6137,17 @@
         ],
         "points": 100,
         "sharePct": 0.22,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "hitchcock",
+          "hitchcock hall",
+          "the hitchcock",
+          "jet engine building",
+          "hitchcock lobby",
+          "the Hitchcock Hall",
+          "i think Hitchcock Hall",
+          "i think Hitchcock"
+        ]
       }
     ]
   },
@@ -3144,7 +6169,16 @@
         ],
         "points": 10,
         "sharePct": 18,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "script ohio",
+          "the script",
+          "script formation",
+          "do script ohio",
+          "band script",
+          "the Script Ohio",
+          "i think Script Ohio"
+        ]
       },
       {
         "names": [
@@ -3155,7 +6189,21 @@
         ],
         "points": 10,
         "sharePct": 12,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "dot the i",
+          "dotting the i",
+          "the i dot",
+          "i-dotter",
+          "dotting i",
+          "the dotting the i",
+          "i think dotting the i",
+          "i-dot",
+          "i think the i-dot",
+          "i think i dot",
+          "the i-dotter",
+          "i think i-dotter"
+        ]
       },
       {
         "names": [
@@ -3163,7 +6211,15 @@
         ],
         "points": 10,
         "sharePct": 9,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "skull session",
+          "the skull session",
+          "friday skull",
+          "skull session in st john",
+          "going to skull",
+          "i think Skull Session"
+        ]
       },
       {
         "names": [
@@ -3172,7 +6228,17 @@
         ],
         "points": 30,
         "sharePct": 4.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "hang on sloopy",
+          "sloopy",
+          "sloopy song",
+          "band plays sloopy",
+          "the sloopy",
+          "the Hang On Sloopy",
+          "i think Hang On Sloopy",
+          "i think Sloopy"
+        ]
       },
       {
         "names": [
@@ -3181,7 +6247,18 @@
         ],
         "points": 30,
         "sharePct": 3.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "ramp entrance",
+          "the ramp",
+          "band up the ramp",
+          "ramp into the stadium",
+          "the ramp walk",
+          "the Ramp Entrance",
+          "i think Ramp Entrance",
+          "Ramp",
+          "i think the Ramp"
+        ]
       },
       {
         "names": [
@@ -3189,7 +6266,16 @@
         ],
         "points": 30,
         "sharePct": 3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "carmen ohio",
+          "carmen",
+          "alma mater",
+          "sing carmen ohio",
+          "hats off carmen",
+          "the Carmen Ohio",
+          "i think Carmen Ohio"
+        ]
       },
       {
         "names": [
@@ -3198,7 +6284,16 @@
         ],
         "points": 60,
         "sharePct": 1.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "sousaphone",
+          "the sousaphone",
+          "sousaphone dot",
+          "the tuba dot",
+          "sousaphone player",
+          "i think the sousaphone",
+          "i think sousaphone"
+        ]
       },
       {
         "names": [
@@ -3207,7 +6302,18 @@
         ],
         "points": 85,
         "sharePct": 0.7,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "le regiment",
+          "sambre et meuse",
+          "the regiment song",
+          "script ohio march",
+          "le regiment march",
+          "the Le Regiment",
+          "i think Le Regiment",
+          "the Sambre et Meuse",
+          "i think Sambre et Meuse"
+        ]
       },
       {
         "names": [
@@ -3217,7 +6323,20 @@
         ],
         "points": 100,
         "sharePct": 0.25,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the bow",
+          "i dotters bow",
+          "johnsons bow",
+          "the sousaphone bow",
+          "bow at the top of the i",
+          "bow",
+          "i think The bow",
+          "the i-dotter's bow",
+          "i think the i-dotter's bow",
+          "the Johnson's bow",
+          "i think Johnson's bow"
+        ]
       }
     ]
   },
@@ -3253,7 +6372,18 @@
         ],
         "points": 10,
         "sharePct": 18,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "traditions at scott",
+          "scott traditions",
+          "scott dining",
+          "eat at scott",
+          "traditions scott house",
+          "the Traditions at Scott",
+          "i think Traditions at Scott",
+          "the Scott Traditions",
+          "i think Scott Traditions"
+        ]
       },
       {
         "names": [
@@ -3263,7 +6393,16 @@
         ],
         "points": 10,
         "sharePct": 11,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "sloopys",
+          "sloopys diner",
+          "diner sloopys",
+          "the Sloopy's",
+          "i think Sloopy's",
+          "the Sloopys Diner",
+          "i think Sloopys Diner"
+        ]
       },
       {
         "names": [
@@ -3272,7 +6411,18 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "oxleys",
+          "oxley's by the numbers",
+          "the numbers",
+          "oxley dining",
+          "eat at oxleys",
+          "the Oxley's by the Numbers",
+          "i think Oxley's by the Numbers",
+          "the Oxleys",
+          "i think Oxleys"
+        ]
       },
       {
         "names": [
@@ -3280,7 +6430,15 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "union market",
+          "the union market",
+          "market at the union",
+          "ohio union food",
+          "eat at union market",
+          "i think Union Market"
+        ]
       },
       {
         "names": [
@@ -3288,7 +6446,16 @@
         ],
         "points": 30,
         "sharePct": 3.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "marketplace on neil",
+          "neil marketplace",
+          "the neil marketplace",
+          "marketplace neil",
+          "eat on neil",
+          "the Marketplace on Neil",
+          "i think Marketplace on Neil"
+        ]
       },
       {
         "names": [
@@ -3297,7 +6464,18 @@
         ],
         "points": 60,
         "sharePct": 1.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "traditions at morrill",
+          "morrill traditions",
+          "morrill dining",
+          "eat at morrill",
+          "traditions morrill tower",
+          "the Traditions at Morrill",
+          "i think Traditions at Morrill",
+          "the Morrill Traditions",
+          "i think Morrill Traditions"
+        ]
       },
       {
         "names": [
@@ -3305,7 +6483,16 @@
         ],
         "points": 60,
         "sharePct": 1.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "mirror lake eatery",
+          "the eatery",
+          "lake eatery",
+          "dining by the lake",
+          "mirror lake dining",
+          "the Mirror Lake Eatery",
+          "i think Mirror Lake Eatery"
+        ]
       },
       {
         "names": [
@@ -3313,7 +6500,15 @@
         ],
         "points": 85,
         "sharePct": 0.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "connecting grounds",
+          "the connecting grounds",
+          "coffee connecting grounds",
+          "grounds coffee",
+          "kenney hall coffee",
+          "i think Connecting Grounds"
+        ]
       },
       {
         "names": [
@@ -3323,7 +6518,20 @@
         ],
         "points": 100,
         "sharePct": 0.28,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "curl market",
+          "curl hall",
+          "curl",
+          "eat at curl",
+          "curl dining",
+          "the Curl Market",
+          "i think Curl Market",
+          "the Curl Hall",
+          "i think Curl Hall",
+          "the Curl",
+          "i think Curl"
+        ]
       }
     ]
   },
@@ -3356,7 +6564,20 @@
         ],
         "points": 10,
         "sharePct": 18,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "woody hayes",
+          "woody",
+          "hayes",
+          "coach hayes",
+          "woody the coach",
+          "the Woody Hayes",
+          "i think Woody Hayes",
+          "the Woody",
+          "i think Woody",
+          "the Hayes",
+          "i think Hayes"
+        ]
       },
       {
         "names": [
@@ -3366,7 +6587,20 @@
         ],
         "points": 10,
         "sharePct": 12,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "urban meyer",
+          "meyer",
+          "urban",
+          "coach meyer",
+          "urban the coach",
+          "the Urban Meyer",
+          "i think Urban Meyer",
+          "the Meyer",
+          "i think Meyer",
+          "the Urban",
+          "i think Urban"
+        ]
       },
       {
         "names": [
@@ -3375,7 +6609,18 @@
         ],
         "points": 10,
         "sharePct": 9,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "ryan day",
+          "day",
+          "coach day",
+          "ry day",
+          "coach ryan day",
+          "the Ryan Day",
+          "i think Ryan Day",
+          "the Day",
+          "i think Day"
+        ]
       },
       {
         "names": [
@@ -3384,7 +6629,18 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "jim tressel",
+          "tressel",
+          "the senator",
+          "coach tressel",
+          "sweater vest",
+          "the Jim Tressel",
+          "i think Jim Tressel",
+          "the Tressel",
+          "i think Tressel"
+        ]
       },
       {
         "names": [
@@ -3393,7 +6649,18 @@
         ],
         "points": 30,
         "sharePct": 3.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "earle bruce",
+          "bruce",
+          "coach bruce",
+          "earle",
+          "bruce after woody",
+          "the Earle Bruce",
+          "i think Earle Bruce",
+          "the Bruce",
+          "i think Bruce"
+        ]
       },
       {
         "names": [
@@ -3402,7 +6669,18 @@
         ],
         "points": 60,
         "sharePct": 1.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "john cooper",
+          "cooper",
+          "coach cooper",
+          "cooper the coach",
+          "coach john cooper",
+          "the John Cooper",
+          "i think John Cooper",
+          "the Cooper",
+          "i think Cooper"
+        ]
       },
       {
         "names": [
@@ -3410,7 +6688,16 @@
         ],
         "points": 60,
         "sharePct": 1.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "paul brown",
+          "coach paul brown",
+          "brown the coach",
+          "paul brown coach",
+          "1942 coach brown",
+          "the Paul Brown",
+          "i think Paul Brown"
+        ]
       },
       {
         "names": [
@@ -3419,7 +6706,18 @@
         ],
         "points": 60,
         "sharePct": 1.1,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "luke fickell",
+          "fickell",
+          "coach fickell",
+          "interim fickell",
+          "luke the coach",
+          "the Luke Fickell",
+          "i think Luke Fickell",
+          "the Fickell",
+          "i think Fickell"
+        ]
       },
       {
         "names": [
@@ -3428,7 +6726,18 @@
         ],
         "points": 100,
         "sharePct": 0.25,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "francis schmidt",
+          "schmidt",
+          "coach schmidt",
+          "gold pants coach",
+          "pants on one leg schmidt",
+          "the Francis Schmidt",
+          "i think Francis Schmidt",
+          "the Schmidt",
+          "i think Schmidt"
+        ]
       }
     ]
   },
@@ -3460,7 +6769,16 @@
         ],
         "points": 10,
         "sharePct": 18,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "light up the lake",
+          "lighting the lake",
+          "lights on the lake",
+          "the light up",
+          "lake lights",
+          "the Light Up the Lake",
+          "i think Light Up the Lake"
+        ]
       },
       {
         "names": [
@@ -3469,7 +6787,16 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "lady of the lake",
+          "the lady of the lake",
+          "the lady",
+          "lake ghost",
+          "lady in the lake",
+          "i think the Lady of the Lake",
+          "i think Lady of the Lake"
+        ]
       },
       {
         "names": [
@@ -3477,7 +6804,16 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "carmen ohio",
+          "carmen",
+          "singing carmen at the lake",
+          "alma mater at the lake",
+          "carmen by the water",
+          "the Carmen Ohio",
+          "i think Carmen Ohio"
+        ]
       },
       {
         "names": [
@@ -3486,7 +6822,18 @@
         ],
         "points": 60,
         "sharePct": 1.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the spring",
+          "mirror lake spring",
+          "natural spring",
+          "the lake spring",
+          "spring that feeds the lake",
+          "spring",
+          "i think the spring",
+          "the Mirror Lake spring",
+          "i think Mirror Lake spring"
+        ]
       },
       {
         "names": [
@@ -3495,7 +6842,15 @@
         ],
         "points": 85,
         "sharePct": 0.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "quick drain",
+          "the quick drain",
+          "lake drains fast",
+          "the drain system",
+          "i think the quick drain",
+          "i think quick-drain"
+        ]
       },
       {
         "names": [
@@ -3504,7 +6859,16 @@
         ],
         "points": 100,
         "sharePct": 0.25,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "afro duck",
+          "the afro duck",
+          "the duck",
+          "crested duck",
+          "mirror lake duck",
+          "i think Afro Duck",
+          "i think the Afro Duck"
+        ]
       }
     ]
   },
@@ -3528,7 +6892,20 @@
         ],
         "points": 10,
         "sharePct": 14,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "thompson 11th floor",
+          "the 11th floor",
+          "thompson view",
+          "eleventh floor",
+          "view from thompson",
+          "the Thompson 11th floor",
+          "i think Thompson 11th floor",
+          "11th floor",
+          "i think the 11th floor",
+          "the Thompson view",
+          "i think Thompson view"
+        ]
       },
       {
         "names": [
@@ -3538,7 +6915,20 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "knowlton rooftop",
+          "knowlton roof",
+          "the rooftop garden",
+          "knowlton garden",
+          "architecture roof",
+          "the Knowlton rooftop",
+          "i think Knowlton rooftop",
+          "the Knowlton roof",
+          "i think Knowlton roof",
+          "rooftop garden",
+          "i think the rooftop garden"
+        ]
       },
       {
         "names": [
@@ -3547,7 +6937,18 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "orton bell tower",
+          "the bell tower",
+          "orton tower",
+          "climb the bell tower",
+          "orton chime tower",
+          "the Orton bell tower",
+          "i think Orton bell tower",
+          "bell tower",
+          "i think the bell tower"
+        ]
       },
       {
         "names": [
@@ -3557,7 +6958,20 @@
         ],
         "points": 60,
         "sharePct": 1.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the jet engine",
+          "hitchcock jet engine",
+          "jet engine in hitchcock",
+          "the engine in the lobby",
+          "hitchcock engine",
+          "jet engine",
+          "i think the jet engine",
+          "the Hitchcock jet engine",
+          "i think Hitchcock jet engine",
+          "the jet engine in Hitchcock",
+          "i think jet engine in Hitchcock"
+        ]
       },
       {
         "names": [
@@ -3567,7 +6981,20 @@
         ],
         "points": 60,
         "sharePct": 1.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the planetarium",
+          "smith lab planetarium",
+          "ohio state planetarium",
+          "planetarium in smith",
+          "the stars room",
+          "the Smith Lab planetarium",
+          "i think Smith Lab planetarium",
+          "planetarium",
+          "i think the planetarium",
+          "the Ohio State Planetarium",
+          "i think Ohio State Planetarium"
+        ]
       },
       {
         "names": [
@@ -3575,7 +7002,16 @@
         ],
         "points": 60,
         "sharePct": 1.1,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "chadwick arboretum",
+          "the arboretum",
+          "chadwick",
+          "the arb",
+          "arboretum trails",
+          "the Chadwick Arboretum",
+          "i think Chadwick Arboretum"
+        ]
       },
       {
         "names": [
@@ -3584,7 +7020,17 @@
         ],
         "points": 85,
         "sharePct": 0.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the secret desk",
+          "orton secret desk",
+          "secret desk",
+          "hidden desk",
+          "desk in orton",
+          "i think the secret desk",
+          "the Orton secret desk",
+          "i think Orton secret desk"
+        ]
       },
       {
         "names": [
@@ -3593,7 +7039,17 @@
         ],
         "points": 85,
         "sharePct": 0.45,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "aronoff jungle room",
+          "the jungle room",
+          "jungle room",
+          "aronoff plants",
+          "the plant room",
+          "the Aronoff jungle room",
+          "i think Aronoff jungle room",
+          "i think the jungle room"
+        ]
       },
       {
         "names": [
@@ -3603,7 +7059,18 @@
         ],
         "points": 100,
         "sharePct": 0.22,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the moon rock",
+          "moon rock",
+          "glenn moon rock",
+          "the rock from the moon",
+          "page hall moon rock",
+          "i think the moon rock",
+          "i think moon rock",
+          "the Glenn moon rock",
+          "i think Glenn moon rock"
+        ]
       }
     ]
   },
@@ -3626,7 +7093,18 @@
         ],
         "points": 10,
         "sharePct": 18,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "woody hayes",
+          "woody",
+          "coach woody dotted",
+          "hayes dotted the i",
+          "woody the i dot",
+          "the Woody Hayes",
+          "i think Woody Hayes",
+          "the Woody",
+          "i think Woody"
+        ]
       },
       {
         "names": [
@@ -3635,7 +7113,18 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "jack nicklaus",
+          "nicklaus",
+          "the golden bear dotted",
+          "nicklaus i dot",
+          "jack dotted the i",
+          "the Jack Nicklaus",
+          "i think Jack Nicklaus",
+          "the Nicklaus",
+          "i think Nicklaus"
+        ]
       },
       {
         "names": [
@@ -3643,7 +7132,16 @@
         ],
         "points": 30,
         "sharePct": 4.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "bob hope",
+          "hope",
+          "bob hope dotted the i",
+          "comedian bob hope",
+          "hope the i dot",
+          "the Bob Hope",
+          "i think Bob Hope"
+        ]
       },
       {
         "names": [
@@ -3652,7 +7150,18 @@
         ],
         "points": 30,
         "sharePct": 3.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "john glenn",
+          "glenn",
+          "senator glenn",
+          "astronaut glenn",
+          "glenn dotted the i",
+          "the John Glenn",
+          "i think John Glenn",
+          "the Glenn",
+          "i think Glenn"
+        ]
       },
       {
         "names": [
@@ -3661,7 +7170,18 @@
         ],
         "points": 30,
         "sharePct": 3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "archie griffin",
+          "archie",
+          "archie dotted the i",
+          "griffin i dot",
+          "archie the dotter",
+          "the Archie Griffin",
+          "i think Archie Griffin",
+          "the Archie",
+          "i think Archie"
+        ]
       },
       {
         "names": [
@@ -3669,7 +7189,16 @@
         ],
         "points": 30,
         "sharePct": 2.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "earle bruce",
+          "bruce",
+          "coach bruce dotted",
+          "earle dotted the i",
+          "bruce the i dot",
+          "the Earle Bruce",
+          "i think Earle Bruce"
+        ]
       },
       {
         "names": [
@@ -3678,7 +7207,18 @@
         ],
         "points": 60,
         "sharePct": 1.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "annie glenn",
+          "anne glenn",
+          "mrs glenn",
+          "annie dotted the i",
+          "glenn's wife annie",
+          "the Annie Glenn",
+          "i think Annie Glenn",
+          "the Anne Glenn",
+          "i think Anne Glenn"
+        ]
       },
       {
         "names": [
@@ -3686,7 +7226,16 @@
         ],
         "points": 85,
         "sharePct": 0.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "jon woods",
+          "woods",
+          "jon woods dotted",
+          "woods the i dot",
+          "honorary jon woods",
+          "the Jon Woods",
+          "i think Jon Woods"
+        ]
       },
       {
         "names": [
@@ -3696,7 +7245,20 @@
         ],
         "points": 100,
         "sharePct": 0.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "anthony violi",
+          "tony violi",
+          "violi",
+          "the 100 year old dotter",
+          "violi dotted the i",
+          "the Anthony Violi",
+          "i think Anthony Violi",
+          "the Tony Violi",
+          "i think Tony Violi",
+          "the Violi",
+          "i think Violi"
+        ]
       }
     ]
   },
@@ -3729,7 +7291,18 @@
         ],
         "points": 10,
         "sharePct": 16,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the bell tower",
+          "bell tower",
+          "the chimes",
+          "chimes",
+          "orton chimes",
+          "i think the bell tower",
+          "i think bell tower",
+          "i think the chimes",
+          "i think chimes"
+        ]
       },
       {
         "names": [
@@ -3739,7 +7312,20 @@
         ],
         "points": 10,
         "sharePct": 11,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "fossils",
+          "fossil steps",
+          "fossils in the steps",
+          "the fossil stairs",
+          "steps with fossils",
+          "the fossils",
+          "i think fossils",
+          "the fossil steps",
+          "i think fossil steps",
+          "the fossils in the steps",
+          "i think fossils in the steps"
+        ]
       },
       {
         "names": [
@@ -3749,7 +7335,20 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "ground sloth",
+          "the sloth",
+          "giant ground sloth",
+          "the skeleton sloth",
+          "sloth fossil",
+          "the giant ground sloth",
+          "i think the giant ground sloth",
+          "the ground sloth",
+          "i think ground sloth",
+          "sloth",
+          "i think the sloth"
+        ]
       },
       {
         "names": [
@@ -3758,7 +7357,17 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "gargoyles",
+          "grotesques",
+          "the gargoyles",
+          "orton gargoyles",
+          "stone faces",
+          "i think gargoyles",
+          "the grotesques",
+          "i think grotesques"
+        ]
       },
       {
         "names": [
@@ -3767,7 +7376,17 @@
         ],
         "points": 30,
         "sharePct": 3.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the geology museum",
+          "orton geological museum",
+          "geology museum",
+          "museum in orton",
+          "orton museum",
+          "i think the geology museum",
+          "the Orton Geological Museum",
+          "i think Orton Geological Museum"
+        ]
       },
       {
         "names": [
@@ -3777,7 +7396,20 @@
         ],
         "points": 60,
         "sharePct": 1.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "geologic stone",
+          "stone in geologic order",
+          "ohio stone",
+          "the stone columns",
+          "rocks in order",
+          "the geologic stone",
+          "i think geologic stone",
+          "the stone in geologic order",
+          "i think stone in geologic order",
+          "the Ohio stone",
+          "i think Ohio stone"
+        ]
       },
       {
         "names": [
@@ -3786,7 +7418,17 @@
         ],
         "points": 85,
         "sharePct": 0.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "scorch marks",
+          "lamp scorch marks",
+          "the scorch marks",
+          "gas lamp marks",
+          "burn marks on the stone",
+          "the lamp scorch marks",
+          "i think lamp scorch marks",
+          "i think scorch marks"
+        ]
       },
       {
         "names": [
@@ -3795,7 +7437,16 @@
         ],
         "points": 100,
         "sharePct": 0.22,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the secret desk",
+          "secret desk",
+          "hidden desk",
+          "the desk in the library",
+          "orton desk",
+          "i think the secret desk",
+          "i think secret desk"
+        ]
       }
     ]
   },
@@ -3818,7 +7469,18 @@
         ],
         "points": 10,
         "sharePct": 16,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "jerry lucas",
+          "lucas",
+          "lucas the player",
+          "buckeye lucas",
+          "national player lucas",
+          "the Jerry Lucas",
+          "i think Jerry Lucas",
+          "the Lucas",
+          "i think Lucas"
+        ]
       },
       {
         "names": [
@@ -3828,7 +7490,20 @@
         ],
         "points": 10,
         "sharePct": 12,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "john havlicek",
+          "havlicek",
+          "hondo",
+          "hondo havlicek",
+          "havlicek the player",
+          "the John Havlicek",
+          "i think John Havlicek",
+          "the Havlicek",
+          "i think Havlicek",
+          "the Hondo",
+          "i think Hondo"
+        ]
       },
       {
         "names": [
@@ -3837,7 +7512,18 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "clark kellogg",
+          "kellogg",
+          "kellogg the analyst",
+          "clark the player",
+          "buckeye kellogg",
+          "the Clark Kellogg",
+          "i think Clark Kellogg",
+          "the Kellogg",
+          "i think Kellogg"
+        ]
       },
       {
         "names": [
@@ -3847,7 +7533,20 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "bobby knight",
+          "knight",
+          "bob knight",
+          "coach knight the player",
+          "bobby knight played here",
+          "the Bobby Knight",
+          "i think Bobby Knight",
+          "the Knight",
+          "i think Knight",
+          "the Bob Knight",
+          "i think Bob Knight"
+        ]
       },
       {
         "names": [
@@ -3857,7 +7556,20 @@
         ],
         "points": 100,
         "sharePct": 0.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "1960",
+          "nineteen sixty",
+          "1960 title",
+          "the basketball title",
+          "only basketball championship",
+          "the 1960",
+          "i think 1960",
+          "the 1960 title",
+          "i think 1960 title",
+          "the nineteen sixty",
+          "i think nineteen sixty"
+        ]
       }
     ]
   },
@@ -3888,7 +7600,17 @@
         ],
         "points": 10,
         "sharePct": 22,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "scarlet",
+          "red",
+          "the scarlet",
+          "our red",
+          "scarlet color",
+          "i think Scarlet",
+          "the red",
+          "i think red"
+        ]
       },
       {
         "names": [
@@ -3897,7 +7619,17 @@
         ],
         "points": 10,
         "sharePct": 14,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "gray",
+          "grey",
+          "the gray",
+          "our gray",
+          "grey color",
+          "i think Gray",
+          "the Grey",
+          "i think Grey"
+        ]
       },
       {
         "names": [
@@ -3907,7 +7639,20 @@
         ],
         "points": 15,
         "sharePct": 8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "scarlet and gray",
+          "scarlet and grey",
+          "scarlet & gray",
+          "red and gray",
+          "the school colors",
+          "the Scarlet and gray",
+          "i think Scarlet and gray",
+          "the Scarlet and grey",
+          "i think Scarlet and grey",
+          "the scarlet & gray",
+          "i think scarlet & gray"
+        ]
       },
       {
         "names": [
@@ -3917,7 +7662,19 @@
         ],
         "points": 100,
         "sharePct": 0.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "orange and black",
+          "orange & black",
+          "princeton colors",
+          "the first colors",
+          "the Orange and black",
+          "i think Orange and black",
+          "the orange & black",
+          "i think orange & black",
+          "the Princeton colors",
+          "i think Princeton colors"
+        ]
       }
     ]
   },
@@ -3940,7 +7697,16 @@
         ],
         "points": 10,
         "sharePct": 16,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the long walk",
+          "long walk",
+          "mirror lake long walk",
+          "walking the long way",
+          "the long way around",
+          "i think the Long Walk",
+          "i think Long Walk"
+        ]
       },
       {
         "names": [
@@ -3950,7 +7716,20 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "rub the bust",
+          "thompson bust",
+          "rub thompsons bust",
+          "the bust",
+          "rub the head",
+          "the rub Thompson's bust",
+          "i think rub Thompson's bust",
+          "the Thompson bust",
+          "i think Thompson bust",
+          "the rub the bust",
+          "i think rub the bust"
+        ]
       },
       {
         "names": [
@@ -3960,7 +7739,20 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the oval seal",
+          "bronze seal",
+          "dont step on the seal",
+          "the seal",
+          "seal on the oval",
+          "Oval seal",
+          "i think the Oval seal",
+          "the bronze seal",
+          "i think bronze seal",
+          "the don't step on the seal",
+          "i think don't step on the seal"
+        ]
       },
       {
         "names": [
@@ -3968,7 +7760,16 @@
         ],
         "points": 30,
         "sharePct": 3.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "light up the lake",
+          "lighting the lake",
+          "lake lights",
+          "the light up",
+          "lights around the lake",
+          "the Light Up the Lake",
+          "i think Light Up the Lake"
+        ]
       },
       {
         "names": [
@@ -3976,7 +7777,15 @@
         ],
         "points": 60,
         "sharePct": 1.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "buckeye grove",
+          "the grove",
+          "captain trees",
+          "the buckeye grove",
+          "trees behind the stadium",
+          "i think Buckeye Grove"
+        ]
       },
       {
         "names": [
@@ -3986,7 +7795,20 @@
         ],
         "points": 85,
         "sharePct": 0.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "ring the chimes",
+          "orton chimes",
+          "ring the orton chimes",
+          "the chimes",
+          "play the bells",
+          "the ring the Orton chimes",
+          "i think ring the Orton chimes",
+          "the Orton chimes",
+          "i think Orton chimes",
+          "the ring the chimes",
+          "i think ring the chimes"
+        ]
       },
       {
         "names": [
@@ -3996,7 +7818,18 @@
         ],
         "points": 100,
         "sharePct": 0.22,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "whispering arch",
+          "the whispering arch",
+          "hayes hall whispering arch",
+          "the arch",
+          "proposal arch",
+          "the Hayes Hall whispering arch",
+          "i think Hayes Hall whispering arch",
+          "i think whispering arch",
+          "i think the whispering arch"
+        ]
       }
     ]
   },
@@ -4027,7 +7860,20 @@
         ],
         "points": 10,
         "sharePct": 16,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "basketball",
+          "mens basketball",
+          "womens basketball",
+          "hoops",
+          "the basketball team",
+          "the Basketball",
+          "i think Basketball",
+          "the men's basketball",
+          "i think men's basketball",
+          "the women's basketball",
+          "i think women's basketball"
+        ]
       },
       {
         "names": [
@@ -4037,7 +7883,20 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "hockey",
+          "ice hockey",
+          "mens hockey",
+          "the hockey team",
+          "buckeye hockey",
+          "the Hockey",
+          "i think Hockey",
+          "the ice hockey",
+          "i think ice hockey",
+          "the men's hockey",
+          "i think men's hockey"
+        ]
       },
       {
         "names": [
@@ -4045,7 +7904,16 @@
         ],
         "points": 30,
         "sharePct": 4.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "baseball",
+          "the baseball team",
+          "buckeye baseball",
+          "college baseball",
+          "osubaseball",
+          "the Baseball",
+          "i think Baseball"
+        ]
       },
       {
         "names": [
@@ -4053,7 +7921,16 @@
         ],
         "points": 30,
         "sharePct": 3.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "soccer",
+          "the soccer team",
+          "buckeye soccer",
+          "mens soccer",
+          "womens soccer",
+          "the Soccer",
+          "i think Soccer"
+        ]
       },
       {
         "names": [
@@ -4061,7 +7938,16 @@
         ],
         "points": 30,
         "sharePct": 3.1,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "volleyball",
+          "the volleyball team",
+          "buckeye volleyball",
+          "womens volleyball",
+          "vb",
+          "the Volleyball",
+          "i think Volleyball"
+        ]
       },
       {
         "names": [
@@ -4069,7 +7955,16 @@
         ],
         "points": 30,
         "sharePct": 2.7,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "wrestling",
+          "the wrestling team",
+          "buckeye wrestling",
+          "college wrestling",
+          "mat team",
+          "the Wrestling",
+          "i think Wrestling"
+        ]
       },
       {
         "names": [
@@ -4077,7 +7972,16 @@
         ],
         "points": 60,
         "sharePct": 1.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "gymnastics",
+          "the gymnastics team",
+          "buckeye gymnastics",
+          "womens gymnastics",
+          "gym team",
+          "the Gymnastics",
+          "i think Gymnastics"
+        ]
       },
       {
         "names": [
@@ -4086,7 +7990,18 @@
         ],
         "points": 60,
         "sharePct": 1.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "swimming",
+          "swimming and diving",
+          "the swim team",
+          "buckeye swimming",
+          "swim and dive",
+          "the Swimming",
+          "i think Swimming",
+          "the swimming and diving",
+          "i think swimming and diving"
+        ]
       },
       {
         "names": [
@@ -4094,7 +8009,16 @@
         ],
         "points": 60,
         "sharePct": 1.1,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "softball",
+          "the softball team",
+          "buckeye softball",
+          "womens softball",
+          "softball team",
+          "the Softball",
+          "i think Softball"
+        ]
       },
       {
         "names": [
@@ -4102,7 +8026,16 @@
         ],
         "points": 60,
         "sharePct": 1.0,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "lacrosse",
+          "the lacrosse team",
+          "buckeye lacrosse",
+          "lax",
+          "lax team",
+          "the Lacrosse",
+          "i think Lacrosse"
+        ]
       },
       {
         "names": [
@@ -4111,7 +8044,18 @@
         ],
         "points": 60,
         "sharePct": 0.9,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "track",
+          "track and field",
+          "the track team",
+          "buckeye track",
+          "track team",
+          "the Track and field",
+          "i think Track and field",
+          "the track",
+          "i think track"
+        ]
       },
       {
         "names": [
@@ -4119,7 +8063,16 @@
         ],
         "points": 85,
         "sharePct": 0.55,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "tennis",
+          "the tennis team",
+          "buckeye tennis",
+          "college tennis",
+          "tennis team",
+          "the Tennis",
+          "i think Tennis"
+        ]
       },
       {
         "names": [
@@ -4127,7 +8080,16 @@
         ],
         "points": 85,
         "sharePct": 0.42,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "golf",
+          "the golf team",
+          "buckeye golf",
+          "college golf",
+          "golf team",
+          "the Golf",
+          "i think Golf"
+        ]
       },
       {
         "names": [
@@ -4135,7 +8097,16 @@
         ],
         "points": 85,
         "sharePct": 0.34,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "cross country",
+          "the cross country team",
+          "xc",
+          "buckeye cross country",
+          "harriers",
+          "the Cross country",
+          "i think Cross country"
+        ]
       },
       {
         "names": [
@@ -4143,7 +8114,16 @@
         ],
         "points": 100,
         "sharePct": 0.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "fencing",
+          "the fencing team",
+          "buckeye fencing",
+          "the fencers",
+          "foil team",
+          "the Fencing",
+          "i think Fencing"
+        ]
       }
     ]
   },
@@ -4174,7 +8154,16 @@
         ],
         "points": 10,
         "sharePct": 18,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "short north",
+          "the short north",
+          "high street short north",
+          "short north arts",
+          "live in the short north",
+          "i think Short North",
+          "i think the Short North"
+        ]
       },
       {
         "names": [
@@ -4184,7 +8173,18 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the gateway",
+          "south campus gateway",
+          "gateway",
+          "campus gateway",
+          "the gateway apartments",
+          "i think the Gateway",
+          "the South Campus Gateway",
+          "i think South Campus Gateway",
+          "i think Gateway"
+        ]
       },
       {
         "names": [
@@ -4193,7 +8193,17 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "university district",
+          "campus area",
+          "the university district",
+          "off campus houses",
+          "the ud",
+          "i think University District",
+          "the campus area",
+          "i think campus area"
+        ]
       },
       {
         "names": [
@@ -4201,7 +8211,16 @@
         ],
         "points": 30,
         "sharePct": 3.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "clintonville",
+          "north in clintonville",
+          "live in clintonville",
+          "clintonville columbus",
+          "up in clintonville",
+          "the Clintonville",
+          "i think Clintonville"
+        ]
       },
       {
         "names": [
@@ -4209,7 +8228,15 @@
         ],
         "points": 60,
         "sharePct": 1.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "victorian village",
+          "the victorian village",
+          "vic village",
+          "live in victorian village",
+          "victorian village columbus",
+          "i think Victorian Village"
+        ]
       },
       {
         "names": [
@@ -4218,7 +8245,17 @@
         ],
         "points": 60,
         "sharePct": 1.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "grandview",
+          "grandview heights",
+          "live in grandview",
+          "grandview yards side",
+          "the grandview",
+          "i think Grandview",
+          "the Grandview Heights",
+          "i think Grandview Heights"
+        ]
       },
       {
         "names": [
@@ -4226,7 +8263,15 @@
         ],
         "points": 60,
         "sharePct": 1.1,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "german village",
+          "the german village",
+          "live in german village",
+          "south german village",
+          "brick street village",
+          "i think German Village"
+        ]
       },
       {
         "names": [
@@ -4234,7 +8279,15 @@
         ],
         "points": 85,
         "sharePct": 0.55,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "italian village",
+          "the italian village",
+          "live in italian village",
+          "near short north italian",
+          "italian village columbus",
+          "i think Italian Village"
+        ]
       },
       {
         "names": [
@@ -4242,7 +8295,16 @@
         ],
         "points": 100,
         "sharePct": 0.22,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "weinland park",
+          "weinland",
+          "north of lane",
+          "live in weinland",
+          "weinland park columbus",
+          "the Weinland Park",
+          "i think Weinland Park"
+        ]
       }
     ]
   },
@@ -4271,7 +8333,16 @@
         ],
         "points": 10,
         "sharePct": 16,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "newark",
+          "osu newark",
+          "newark campus",
+          "the newark campus",
+          "licking newark",
+          "the Newark",
+          "i think Newark"
+        ]
       },
       {
         "names": [
@@ -4279,7 +8350,16 @@
         ],
         "points": 30,
         "sharePct": 6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "marion",
+          "osu marion",
+          "marion campus",
+          "the marion campus",
+          "marion regional",
+          "the Marion",
+          "i think Marion"
+        ]
       },
       {
         "names": [
@@ -4287,7 +8367,16 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "mansfield",
+          "osu mansfield",
+          "mansfield campus",
+          "the mansfield campus",
+          "mansfield regional",
+          "the Mansfield",
+          "i think Mansfield"
+        ]
       },
       {
         "names": [
@@ -4295,7 +8384,16 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "lima",
+          "osu lima",
+          "lima campus",
+          "the lima campus",
+          "lima regional",
+          "the Lima",
+          "i think Lima"
+        ]
       },
       {
         "names": [
@@ -4305,7 +8403,20 @@
         ],
         "points": 100,
         "sharePct": 0.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "wooster",
+          "ati",
+          "agricultural technical institute",
+          "the wooster campus",
+          "ati wooster",
+          "the Wooster",
+          "i think Wooster",
+          "the ATI",
+          "i think ATI",
+          "the Agricultural Technical Institute",
+          "i think Agricultural Technical Institute"
+        ]
       }
     ]
   },
@@ -4328,7 +8439,16 @@
         ],
         "points": 10,
         "sharePct": 22,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the lantern",
+          "lantern",
+          "student newspaper",
+          "the campus paper",
+          "read the lantern",
+          "i think The Lantern",
+          "i think Lantern"
+        ]
       },
       {
         "names": [
@@ -4338,7 +8458,18 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the makio",
+          "makio",
+          "the yearbook",
+          "osu yearbook",
+          "makio yearbook",
+          "i think The Makio",
+          "i think Makio",
+          "yearbook",
+          "i think the yearbook"
+        ]
       },
       {
         "names": [
@@ -4346,7 +8477,15 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "arouse",
+          "student radio arouse",
+          "the student station",
+          "arouse radio",
+          "the AROUSE",
+          "i think AROUSE"
+        ]
       },
       {
         "names": [
@@ -4354,7 +8493,16 @@
         ],
         "points": 60,
         "sharePct": 1.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "buckeye tv",
+          "student tv",
+          "the tv station",
+          "buckeye television",
+          "campus tv",
+          "the Buckeye TV",
+          "i think Buckeye TV"
+        ]
       },
       {
         "names": [
@@ -4362,7 +8510,16 @@
         ],
         "points": 60,
         "sharePct": 1.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "scarlet and gray sports radio",
+          "sports radio",
+          "scarlet gray radio",
+          "the sports station",
+          "student sports radio",
+          "the Scarlet and Gray Sports Radio",
+          "i think Scarlet and Gray Sports Radio"
+        ]
       },
       {
         "names": [
@@ -4371,7 +8528,18 @@
         ],
         "points": 85,
         "sharePct": 0.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "wosu",
+          "wosu fm",
+          "public radio wosu",
+          "the npr station",
+          "wosu radio",
+          "the WOSU",
+          "i think WOSU",
+          "the WOSU-FM",
+          "i think WOSU-FM"
+        ]
       },
       {
         "names": [
@@ -4380,7 +8548,16 @@
         ],
         "points": 100,
         "sharePct": 0.22,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "the sundial",
+          "sundial",
+          "humor magazine",
+          "the sundial magazine",
+          "student humor magazine",
+          "i think The Sundial",
+          "i think Sundial"
+        ]
       }
     ]
   },
@@ -4403,7 +8580,18 @@
         ],
         "points": 10,
         "sharePct": 18,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "taylor swift",
+          "taylor",
+          "taylor at the shoe",
+          "swift concert",
+          "eras tour taylor",
+          "the Taylor Swift",
+          "i think Taylor Swift",
+          "the Taylor",
+          "i think Taylor"
+        ]
       },
       {
         "names": [
@@ -4411,7 +8599,16 @@
         ],
         "points": 10,
         "sharePct": 12,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "u2",
+          "u2 concert",
+          "the u2 show",
+          "u2 at the shoe",
+          "bono at the shoe",
+          "the U2",
+          "i think U2"
+        ]
       },
       {
         "names": [
@@ -4421,7 +8618,18 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "rolling stones",
+          "the stones",
+          "the rolling stones",
+          "stones concert",
+          "mick at the shoe",
+          "i think The Rolling Stones",
+          "i think Rolling Stones",
+          "Stones",
+          "i think the Stones"
+        ]
       },
       {
         "names": [
@@ -4429,7 +8637,16 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "metallica",
+          "metallica concert",
+          "the metallica show",
+          "metallica at the stadium",
+          "metal show",
+          "the Metallica",
+          "i think Metallica"
+        ]
       },
       {
         "names": [
@@ -4437,7 +8654,16 @@
         ],
         "points": 60,
         "sharePct": 1.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "genesis",
+          "genesis concert",
+          "the genesis show",
+          "genesis at the shoe",
+          "phil collins genesis",
+          "the Genesis",
+          "i think Genesis"
+        ]
       },
       {
         "names": [
@@ -4445,7 +8671,16 @@
         ],
         "points": 100,
         "sharePct": 0.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "pink floyd",
+          "floyd",
+          "the pink floyd show",
+          "floyd at the stadium",
+          "pink floyd concert",
+          "the Pink Floyd",
+          "i think Pink Floyd"
+        ]
       }
     ]
   },
@@ -4477,7 +8712,16 @@
         ],
         "points": 10,
         "sharePct": 14,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "ohio union",
+          "the union stop",
+          "union bus stop",
+          "get off at the union",
+          "cabs ohio union",
+          "the Ohio Union",
+          "i think Ohio Union"
+        ]
       },
       {
         "names": [
@@ -4485,7 +8729,15 @@
         ],
         "points": 10,
         "sharePct": 11,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "buckeye lot",
+          "the buckeye lot",
+          "buckeye lot stop",
+          "west buckeye lot",
+          "parking buckeye lot",
+          "i think Buckeye Lot"
+        ]
       },
       {
         "names": [
@@ -4495,7 +8747,20 @@
         ],
         "points": 10,
         "sharePct": 8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "herrick",
+          "herrick drive",
+          "herrick transit hub",
+          "the herrick stop",
+          "herrick hub",
+          "the Herrick Drive",
+          "i think Herrick Drive",
+          "the Herrick",
+          "i think Herrick",
+          "the Herrick Transit Hub",
+          "i think Herrick Transit Hub"
+        ]
       },
       {
         "names": [
@@ -4503,7 +8768,16 @@
         ],
         "points": 30,
         "sharePct": 4.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "st john arena",
+          "st john stop",
+          "saint john stop",
+          "arena stop",
+          "bus to st john",
+          "the St. John Arena",
+          "i think St. John Arena"
+        ]
       },
       {
         "names": [
@@ -4512,7 +8786,18 @@
         ],
         "points": 30,
         "sharePct": 3.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "arps",
+          "arps hall",
+          "the arps stop",
+          "arps garage side",
+          "bus at arps",
+          "the Arps Hall",
+          "i think Arps Hall",
+          "the Arps",
+          "i think Arps"
+        ]
       },
       {
         "names": [
@@ -4521,7 +8806,18 @@
         ],
         "points": 30,
         "sharePct": 3.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "carmack",
+          "carmack lot",
+          "the carmack stop",
+          "carmack road",
+          "west carmack",
+          "the Carmack",
+          "i think Carmack",
+          "the Carmack lot",
+          "i think Carmack lot"
+        ]
       },
       {
         "names": [
@@ -4530,7 +8826,18 @@
         ],
         "points": 30,
         "sharePct": 2.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "lane",
+          "lane avenue",
+          "the lane stop",
+          "lane and high side",
+          "bus on lane",
+          "the Lane Avenue",
+          "i think Lane Avenue",
+          "the Lane",
+          "i think Lane"
+        ]
       },
       {
         "names": [
@@ -4540,7 +8847,20 @@
         ],
         "points": 30,
         "sharePct": 2.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "high and 15th",
+          "15th and high",
+          "high street and 15th",
+          "the 15th stop",
+          "high street stop",
+          "the High and 15th",
+          "i think High and 15th",
+          "the 15th and High",
+          "i think 15th and High",
+          "the High Street and 15th",
+          "i think High Street and 15th"
+        ]
       },
       {
         "names": [
@@ -4549,7 +8869,18 @@
         ],
         "points": 60,
         "sharePct": 1.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "doan",
+          "doan hall",
+          "the doan stop",
+          "hospital doan",
+          "med center doan",
+          "the Doan Hall",
+          "i think Doan Hall",
+          "the Doan",
+          "i think Doan"
+        ]
       },
       {
         "names": [
@@ -4557,7 +8888,16 @@
         ],
         "points": 60,
         "sharePct": 1.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "university hall",
+          "uh stop",
+          "the university hall stop",
+          "bus at uh",
+          "uhall stop",
+          "the University Hall",
+          "i think University Hall"
+        ]
       },
       {
         "names": [
@@ -4565,7 +8905,16 @@
         ],
         "points": 60,
         "sharePct": 1.0,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "mack hall",
+          "mack stop",
+          "the mack stop",
+          "bus at mack",
+          "mack hall stop",
+          "the Mack Hall",
+          "i think Mack Hall"
+        ]
       },
       {
         "names": [
@@ -4574,7 +8923,18 @@
         ],
         "points": 60,
         "sharePct": 0.9,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "blackburn",
+          "blackburn house",
+          "the blackburn stop",
+          "bus at blackburn",
+          "south blackburn stop",
+          "the Blackburn House",
+          "i think Blackburn House",
+          "the Blackburn",
+          "i think Blackburn"
+        ]
       },
       {
         "names": [
@@ -4583,7 +8943,18 @@
         ],
         "points": 60,
         "sharePct": 0.8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "fontana",
+          "fontana lab",
+          "the fontana stop",
+          "bus at fontana",
+          "fontana laboratories",
+          "the Fontana Lab",
+          "i think Fontana Lab",
+          "the Fontana",
+          "i think Fontana"
+        ]
       },
       {
         "names": [
@@ -4592,7 +8963,18 @@
         ],
         "points": 85,
         "sharePct": 0.5,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "stillman",
+          "stillman hall",
+          "the stillman stop",
+          "bus at stillman",
+          "ag stillman",
+          "the Stillman Hall",
+          "i think Stillman Hall",
+          "the Stillman",
+          "i think Stillman"
+        ]
       },
       {
         "names": [
@@ -4601,7 +8983,18 @@
         ],
         "points": 85,
         "sharePct": 0.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "blankenship",
+          "blankenship hall",
+          "the blankenship stop",
+          "bus at blankenship",
+          "blankenship stop",
+          "the Blankenship Hall",
+          "i think Blankenship Hall",
+          "the Blankenship",
+          "i think Blankenship"
+        ]
       },
       {
         "names": [
@@ -4610,7 +9003,18 @@
         ],
         "points": 85,
         "sharePct": 0.32,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "kinnear",
+          "kinnear road",
+          "the kinnear stop",
+          "west kinnear",
+          "bus on kinnear",
+          "the Kinnear Road",
+          "i think Kinnear Road",
+          "the Kinnear",
+          "i think Kinnear"
+        ]
       },
       {
         "names": [
@@ -4618,7 +9022,16 @@
         ],
         "points": 85,
         "sharePct": 0.28,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "siebert hall",
+          "siebert stop",
+          "the siebert stop",
+          "bus at siebert",
+          "west siebert stop",
+          "the Siebert Hall",
+          "i think Siebert Hall"
+        ]
       },
       {
         "names": [
@@ -4626,7 +9039,16 @@
         ],
         "points": 85,
         "sharePct": 0.24,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "mount hall",
+          "the mount hall stop",
+          "bus at mount",
+          "mount hall stop",
+          "ag mount hall",
+          "the Mount Hall",
+          "i think Mount Hall"
+        ]
       },
       {
         "names": [
@@ -4636,7 +9058,20 @@
         ],
         "points": 100,
         "sharePct": 0.18,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "fred taylor",
+          "fred taylor drive",
+          "fred taylor and irving schottenstein",
+          "the fred taylor stop",
+          "south loop fred taylor",
+          "the Fred Taylor Drive",
+          "i think Fred Taylor Drive",
+          "the Fred Taylor",
+          "i think Fred Taylor",
+          "the Fred Taylor and Irving Schottenstein",
+          "i think Fred Taylor and Irving Schottenstein"
+        ]
       }
     ]
   },
@@ -4658,7 +9093,14 @@
         ],
         "points": 10,
         "sharePct": 22,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "block o",
+          "the block o",
+          "football student section",
+          "block o section",
+          "i think Block O"
+        ]
       },
       {
         "names": [
@@ -4668,7 +9110,17 @@
         ],
         "points": 30,
         "sharePct": 6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "nuthouse",
+          "the nuthouse",
+          "buckeye nuthouse",
+          "basketball nuthouse",
+          "i think the NutHouse",
+          "i think NutHouse",
+          "the Buckeye NutHouse",
+          "i think Buckeye NutHouse"
+        ]
       },
       {
         "names": [
@@ -4677,7 +9129,17 @@
         ],
         "points": 60,
         "sharePct": 2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "buckeye sluggers",
+          "the sluggers",
+          "baseball section",
+          "sluggers",
+          "sluggers student section",
+          "the Buckeye Sluggers",
+          "i think Buckeye Sluggers",
+          "i think the Sluggers"
+        ]
       },
       {
         "names": [
@@ -4685,7 +9147,14 @@
         ],
         "points": 85,
         "sharePct": 0.7,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "knucklebucks",
+          "the knucklebucks",
+          "hockey section",
+          "hockey student section",
+          "i think Knucklebucks"
+        ]
       },
       {
         "names": [
@@ -4694,7 +9163,15 @@
         ],
         "points": 100,
         "sharePct": 0.25,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "connors crew",
+          "the crew",
+          "soccer student section",
+          "mens soccer section",
+          "the Connor's Crew",
+          "i think Connor's Crew"
+        ]
       }
     ]
   },
@@ -4725,7 +9202,16 @@
         ],
         "points": 10,
         "sharePct": 18,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "ohio stadium",
+          "the stadium",
+          "horseshoe on the register",
+          "historic stadium",
+          "registered stadium",
+          "the Ohio Stadium",
+          "i think Ohio Stadium"
+        ]
       },
       {
         "names": [
@@ -4733,7 +9219,16 @@
         ],
         "points": 10,
         "sharePct": 12,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "orton hall",
+          "orton",
+          "historic orton",
+          "orton on the register",
+          "the orton building",
+          "the Orton Hall",
+          "i think Orton Hall"
+        ]
       },
       {
         "names": [
@@ -4741,7 +9236,16 @@
         ],
         "points": 30,
         "sharePct": 6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "hayes hall",
+          "hayes",
+          "oldest hayes",
+          "hayes on the register",
+          "historic hayes",
+          "the Hayes Hall",
+          "i think Hayes Hall"
+        ]
       },
       {
         "names": [
@@ -4749,7 +9253,16 @@
         ],
         "points": 100,
         "sharePct": 0.3,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "hale hall",
+          "hale",
+          "old union",
+          "the first union",
+          "historic hale",
+          "the Hale Hall",
+          "i think Hale Hall"
+        ]
       }
     ]
   },
@@ -4779,7 +9292,18 @@
         ],
         "points": 10,
         "sharePct": 14,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "archie griffin",
+          "archie",
+          "maxwell archie",
+          "archie the trophy",
+          "griffin maxwell",
+          "the Archie Griffin",
+          "i think Archie Griffin",
+          "the Archie",
+          "i think Archie"
+        ]
       },
       {
         "names": [
@@ -4787,7 +9311,16 @@
         ],
         "points": 10,
         "sharePct": 11,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "eddie george",
+          "eddie",
+          "doak walker eddie",
+          "george the back",
+          "eddie george maxwell",
+          "the Eddie George",
+          "i think Eddie George"
+        ]
       },
       {
         "names": [
@@ -4796,7 +9329,18 @@
         ],
         "points": 10,
         "sharePct": 9,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "orlando pace",
+          "pace",
+          "pancake",
+          "the pancake",
+          "two lombardis pace",
+          "the Orlando Pace",
+          "i think Orlando Pace",
+          "the Pace",
+          "i think Pace"
+        ]
       },
       {
         "names": [
@@ -4804,7 +9348,16 @@
         ],
         "points": 10,
         "sharePct": 8,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "jeremiah smith",
+          "jeremiah",
+          "j smith",
+          "maxwell jeremiah",
+          "2026 maxwell",
+          "the Jeremiah Smith",
+          "i think Jeremiah Smith"
+        ]
       },
       {
         "names": [
@@ -4813,7 +9366,18 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "chris spielman",
+          "spielman",
+          "lombardi spielman",
+          "spielman the linebacker",
+          "chris the lombardi",
+          "the Chris Spielman",
+          "i think Chris Spielman",
+          "the Spielman",
+          "i think Spielman"
+        ]
       },
       {
         "names": [
@@ -4823,7 +9387,17 @@
         ],
         "points": 30,
         "sharePct": 3.2,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "aj hawk",
+          "hawk",
+          "lombardi hawk",
+          "aj the linebacker",
+          "the A.J. Hawk",
+          "i think A.J. Hawk",
+          "the Hawk",
+          "i think Hawk"
+        ]
       },
       {
         "names": [
@@ -4833,7 +9407,20 @@
         ],
         "points": 30,
         "sharePct": 2.6,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "howard cassady",
+          "hopalong",
+          "cassady",
+          "maxwell cassady",
+          "hopalong maxwell",
+          "the Howard Cassady",
+          "i think Howard Cassady",
+          "the Hopalong",
+          "i think Hopalong",
+          "the Cassady",
+          "i think Cassady"
+        ]
       },
       {
         "names": [
@@ -4842,7 +9429,18 @@
         ],
         "points": 60,
         "sharePct": 1.4,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "john hicks",
+          "hicks",
+          "lombardi hicks",
+          "hicks the lineman",
+          "two trophies hicks",
+          "the John Hicks",
+          "i think John Hicks",
+          "the Hicks",
+          "i think Hicks"
+        ]
       },
       {
         "names": [
@@ -4851,7 +9449,18 @@
         ],
         "points": 60,
         "sharePct": 1.1,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "bob ferguson",
+          "ferguson",
+          "maxwell ferguson",
+          "ferguson the back",
+          "bob the maxwell",
+          "the Bob Ferguson",
+          "i think Bob Ferguson",
+          "the Ferguson",
+          "i think Ferguson"
+        ]
       },
       {
         "names": [
@@ -4860,7 +9469,18 @@
         ],
         "points": 100,
         "sharePct": 0.22,
-        "note": ""
+        "note": "",
+        "keywords": [
+          "jim stillwagon",
+          "stillwagon",
+          "first lombardi",
+          "stillwagon the nose",
+          "1970 stillwagon",
+          "the Jim Stillwagon",
+          "i think Jim Stillwagon",
+          "the Stillwagon",
+          "i think Stillwagon"
+        ]
       }
     ]
   }
