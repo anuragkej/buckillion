@@ -1,5 +1,4 @@
 import type { SavedAnswer } from "@/lib/storage";
-import { tierMeta } from "@/lib/tiers";
 
 const LADDER = [100, 85, 60, 30, 15, 10] as const;
 
@@ -9,7 +8,6 @@ export function Plunge({ answer }: { answer: SavedAnswer }) {
   const hit = answer.points > 0;
   const great = answer.points >= 85;
   const label = answer.canonical || answer.guess || "Whiff";
-  const meta = tierMeta(answer.tier);
   return (
     <div className={`plunge ${hit ? "is-hit" : "is-miss"} ${great ? "is-great" : ""}`} data-plunge="1" aria-hidden="true">
       <div className="plunge-flash" />
@@ -34,9 +32,6 @@ export function Plunge({ answer }: { answer: SavedAnswer }) {
             }}
           />
         ))}
-      <p className="plunge-tier" style={{ color: meta.color }}>
-        {meta.emoji} {meta.label}
-      </p>
     </div>
   );
 }
