@@ -7,7 +7,31 @@ export type MatchResult =
   | { kind: "decoy"; why: string }
   | { kind: "none" };
 
-const FILLERS = new Set(["a", "an", "do", "of", "on", "out", "the", "we"]);
+const FILLERS = new Set([
+  "a",
+  "an",
+  "answer",
+  "definitely",
+  "do",
+  "going",
+  "i",
+  "is",
+  "its",
+  "just",
+  "like",
+  "maybe",
+  "my",
+  "of",
+  "on",
+  "out",
+  "the",
+  "think",
+  "wanna",
+  "we",
+  "yeah",
+]);
+
+const ABBREV: Record<string, string> = { st: "state", univ: "university" };
 
 export function normalize(raw: string): string {
   const folded = raw.normalize("NFKD").replace(/[\u0300-\u036f]/g, "");
@@ -25,7 +49,7 @@ export function squeeze(value: string): string {
 }
 
 export function maxFuzzyDistance(length: number): number {
-  if (length < 4) return 0;
+  if (length < 5) return 0;
   if (length <= 9) return 1;
   return 2;
 }
@@ -96,13 +120,14 @@ export function damerauLevenshtein(a: string, b: string): number {
 
 type Alias = { answer: Answer; norm: string; squeezed: string };
 
-function aliasesFor(prompt: Prompt): Alias[] {
-  return prompt.answers.flatMap((answer) =>
-    answer.names.map((name) => {
+function entriesFor(prompt: Prompt, includeAliases: boolean): Alias[] {
+  return prompt.answers.flatMap((answer) => {
+    const phrases = includeAliases ? [...answer.names, ...(answer.aliases ?? [])] : answer.names;
+    return phrases.map((name) => {
       const norm = normalize(name);
       return { answer, norm, squeezed: squeeze(norm) };
-    }),
-  );
+    });
+  });
 }
 
 function uniqueAnswers(rows: Alias[]): Answer[] {
@@ -129,14 +154,10 @@ function uniqueTokenHits(aliases: Alias[], norm: string): Answer[] {
   return hits;
 }
 
-function phrasesFor(answer: Answer): string[] {
-  return [...answer.names, ...(answer.keywords ?? [])];
-}
-
-function groupsFor(answer: Answer): string[][] {
+function groupsFrom(phrases: string[]): string[][] {
   const seen = new Set<string>();
   const groups: string[][] = [];
-  for (const phrase of phrasesFor(answer)) {
+  for (const phrase of phrases) {
     const tokens = contentTokens(phrase);
     if (!tokens.length) continue;
     const key = tokens.join("\0");
@@ -145,6 +166,32 @@ function groupsFor(answer: Answer): string[][] {
     groups.push(tokens);
   }
   return groups;
+}
+
+function nameGroupsFor(answer: Answer): string[][] {
+  return groupsFrom(answer.names);
+}
+
+function groupsFor(answer: Answer): string[][] {
+  return groupsFrom([...answer.names, ...(answer.aliases ?? [])]);
+}
+
+function abbrevBlocks(prompt: Prompt, answer: Answer, guess: string[], group: string[]): boolean {
+  const expanded: string[] = [];
+  for (const token of guess) {
+    if (group.includes(token)) continue;
+    const full = ABBREV[token];
+    if (full) expanded.push(full);
+  }
+  if (!expanded.length) return false;
+  for (const other of prompt.answers) {
+    if (other === answer) continue;
+    for (const otherGroup of nameGroupsFor(other)) {
+      if (!group.every((token) => otherGroup.includes(token))) continue;
+      if (expanded.some((token) => otherGroup.includes(token) && !group.includes(token))) return true;
+    }
+  }
+  return false;
 }
 
 function universeFor(answer: Answer): Set<string> {
@@ -179,6 +226,7 @@ function keywordHit(prompt: Prompt, guess: string[], strict: boolean): Answer | 
     let local = 0;
     for (const group of groupsFor(answer)) {
       if (!covers(guess, group)) continue;
+      if (abbrevBlocks(prompt, answer, guess, group)) continue;
       if (strict) {
         const used = new Set(group);
         const dirty = guess.some((token) => !used.has(token) && leftoverIsTypo(answer, token));
@@ -209,10 +257,12 @@ function subsetHit(prompt: Prompt, guess: string[]): Answer | null {
   return hits.length === 1 ? hits[0] : null;
 }
 
-function vocabFor(prompt: Prompt): string[] {
+function nameVocab(prompt: Prompt): string[] {
   const vocab = new Set<string>();
   for (const answer of prompt.answers) {
-    for (const token of universeFor(answer)) vocab.add(token);
+    for (const group of nameGroupsFor(answer)) {
+      for (const token of group) vocab.add(token);
+    }
   }
   return [...vocab];
 }
@@ -268,25 +318,25 @@ function looseDecoy(decoys: Decoy[], guess: string[]): Decoy | null {
   return loose.length === 1 ? loose[0] : null;
 }
 
-export function matchAnswer(prompt: Prompt, raw: string): MatchResult {
-  const norm = normalize(raw);
-  if (!norm) return { kind: "none" };
+function matchPrepared(prompt: Prompt, norm: string, guess: string[], allowFuzzy: boolean): MatchResult {
   const squeezed = squeeze(norm);
-  const aliases = aliasesFor(prompt);
-  const guess = contentTokens(raw);
+  const labeled = entriesFor(prompt, true);
+  const names = entriesFor(prompt, false);
 
-  const exact = aliases.find((alias) => alias.norm === norm);
+  const exact = labeled.find((alias) => alias.norm === norm);
   if (exact) return { kind: "hit", answer: exact.answer, via: "exact" };
 
-  const squeezedHits = uniqueAnswers(aliases.filter((alias) => alias.squeezed === squeezed));
+  const squeezedHits = uniqueAnswers(labeled.filter((alias) => alias.squeezed === squeezed));
   if (squeezedHits.length === 1) return { kind: "hit", answer: squeezedHits[0], via: "exact" };
   if (squeezedHits.length > 1) return { kind: "none" };
 
-  const tokenHits = uniqueTokenHits(aliases, norm);
+  const tokenHits = uniqueTokenHits(names, norm);
   if (tokenHits.length === 1) return { kind: "hit", answer: tokenHits[0], via: "exact" };
 
   const decoy = exactDecoy(prompt.decoys, norm, squeezed);
   if (decoy) return { kind: "decoy", why: decoy.why };
+
+  if (!guess.length) return { kind: "none" };
 
   const covered = keywordHit(prompt, guess, true);
   if (covered) return { kind: "hit", answer: covered, via: "exact" };
@@ -297,10 +347,12 @@ export function matchAnswer(prompt: Prompt, raw: string): MatchResult {
   const broaderDecoy = looseDecoy(prompt.decoys, guess);
   if (broaderDecoy) return { kind: "decoy", why: broaderDecoy.why };
 
+  if (!allowFuzzy) return { kind: "none" };
+
   const limit = maxFuzzyDistance(norm.length);
   if (limit > 0) {
     const best = new Map<Answer, number>();
-    for (const alias of aliases) {
+    for (const alias of names) {
       if (Math.abs(alias.norm.length - norm.length) > limit) continue;
       const dist = damerauLevenshtein(norm, alias.norm);
       if (dist < 1 || dist > limit) continue;
@@ -315,12 +367,39 @@ export function matchAnswer(prompt: Prompt, raw: string): MatchResult {
     }
   }
 
-  const fuzzed = fuzzTokens(guess, vocabFor(prompt));
+  const fuzzed = fuzzTokens(guess, nameVocab(prompt));
   if (fuzzed) {
     const fuzzyCover = keywordHit(prompt, fuzzed, false);
     if (fuzzyCover) return { kind: "hit", answer: fuzzyCover, via: "fuzzy" };
     const fuzzySubset = subsetHit(prompt, fuzzed);
     if (fuzzySubset) return { kind: "hit", answer: fuzzySubset, via: "fuzzy" };
+  }
+
+  return { kind: "none" };
+}
+
+function exactHit(result: MatchResult): MatchResult {
+  if (result.kind === "hit") return { kind: "hit", answer: result.answer, via: "exact" };
+  return result;
+}
+
+export function matchAnswer(prompt: Prompt, raw: string): MatchResult {
+  const norm = normalize(raw);
+  if (!norm) return { kind: "none" };
+  const guess = contentTokens(raw);
+  const direct = matchPrepared(prompt, norm, guess, true);
+  if (direct.kind !== "none") return direct;
+
+  if (guess.includes("x") && guess.includes("m")) {
+    const rewritten = guess.map((token) => (token === "x" ? "cross" : token)).join(" ");
+    const next = matchPrepared(prompt, normalize(rewritten), contentTokens(rewritten), false);
+    if (next.kind !== "none") return exactHit(next);
+  }
+
+  if (guess.includes("st")) {
+    const rewritten = guess.map((token) => (token === "st" ? "state" : token)).join(" ");
+    const next = matchPrepared(prompt, normalize(rewritten), contentTokens(rewritten), false);
+    if (next.kind !== "none") return exactHit(next);
   }
 
   return { kind: "none" };

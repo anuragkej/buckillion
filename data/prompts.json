@@ -36,12 +36,8 @@
         "points": 10,
         "sharePct": 20,
         "note": "",
-        "keywords": [
-          "the shoe",
-          "shoe",
-          "at the shoe",
-          "i think The Shoe",
-          "i think Shoe"
+        "aliases": [
+          "at the shoe"
         ]
       },
       {
@@ -52,14 +48,9 @@
         "points": 10,
         "sharePct": 14,
         "note": "",
-        "keywords": [
-          "the oval",
-          "oval",
-          "on the oval",
+        "aliases": [
           "oval lawn",
-          "hanging out on the oval",
-          "i think The Oval",
-          "i think Oval"
+          "hanging out on the oval"
         ]
       },
       {
@@ -70,14 +61,10 @@
         "points": 15,
         "sharePct": 9,
         "note": "",
-        "keywords": [
-          "horseshoe",
-          "the horseshoe",
+        "aliases": [
           "the shoe horseshoe",
           "horseshoe stadium",
-          "in the horseshoe",
-          "i think The Horseshoe",
-          "i think Horseshoe"
+          "in the horseshoe"
         ]
       },
       {
@@ -89,16 +76,9 @@
         "points": 30,
         "sharePct": 6,
         "note": "",
-        "keywords": [
-          "the schott",
-          "schott",
-          "schottenstein",
+        "aliases": [
           "at the schott",
-          "the schott center",
-          "i think The Schott",
-          "i think Schott",
-          "the Schottenstein",
-          "i think Schottenstein"
+          "the schott center"
         ]
       },
       {
@@ -108,13 +88,9 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "oval beach",
-          "the oval beach",
-          "beach on the oval",
+        "aliases": [
           "oval tanning",
-          "tanning on the oval",
-          "i think Oval Beach"
+          "tanning on the oval"
         ]
       },
       {
@@ -126,16 +102,7 @@
         ],
         "points": 60,
         "sharePct": 2.2,
-        "note": "",
-        "keywords": [
-          "nuthouse",
-          "the nuthouse",
-          "buckeye nuthouse",
-          "i think The NutHouse",
-          "i think NutHouse",
-          "the Buckeye NutHouse",
-          "i think Buckeye NutHouse"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -146,12 +113,8 @@
         "points": 85,
         "sharePct": 0.8,
         "note": "",
-        "keywords": [
-          "c deck",
-          "on c deck",
-          "the c deck",
-          "i think C-Deck",
-          "yeah C-Deck"
+        "aliases": [
+          "cdeck"
         ]
       },
       {
@@ -163,17 +126,8 @@
         "points": 100,
         "sharePct": 0.25,
         "note": "",
-        "keywords": [
-          "house that harley built",
-          "harley built",
-          "the house harley built",
-          "chic harleys house",
-          "house harley built",
-          "The House That Harley Built",
-          "i think The House That Harley Built",
-          "i think House That Harley Built",
-          "the Harley Built",
-          "i think Harley Built"
+        "aliases": [
+          "chic harleys house"
         ]
       }
     ]
@@ -206,15 +160,9 @@
         "points": 10,
         "sharePct": 16,
         "note": "",
-        "keywords": [
-          "buckeye donuts",
-          "buckeye donut",
+        "aliases": [
           "bds",
-          "donuts on high",
-          "the Buckeye Donuts",
-          "i think Buckeye Donuts",
-          "the Buckeye Donut",
-          "i think Buckeye Donut"
+          "donuts on high"
         ]
       },
       {
@@ -226,18 +174,9 @@
         "points": 10,
         "sharePct": 12,
         "note": "",
-        "keywords": [
-          "traditions at scott",
-          "scott traditions",
-          "traditions scott",
+        "aliases": [
           "scott dining",
-          "eat at scott",
-          "the Traditions at Scott",
-          "i think Traditions at Scott",
-          "the Scott Traditions",
-          "i think Scott Traditions",
-          "the Traditions Scott",
-          "i think Traditions Scott"
+          "eat at scott"
         ]
       },
       {
@@ -250,14 +189,8 @@
         "points": 10,
         "sharePct": 10,
         "note": "",
-        "keywords": [
-          "raising canes",
-          "canes",
-          "canes on high",
-          "the Raising Cane's",
-          "i think Raising Cane's",
-          "the Canes",
-          "i think Canes"
+        "aliases": [
+          "canes on high"
         ]
       },
       {
@@ -270,14 +203,8 @@
         "points": 15,
         "sharePct": 8,
         "note": "",
-        "keywords": [
-          "sloopys",
-          "sloopys diner",
-          "eat at sloopys",
-          "the Sloopy's Diner",
-          "i think Sloopy's Diner",
-          "the Sloopys",
-          "i think Sloopys"
+        "aliases": [
+          "eat at sloopys"
         ]
       },
       {
@@ -289,14 +216,8 @@
         "points": 30,
         "sharePct": 5.5,
         "note": "",
-        "keywords": [
-          "woodys",
-          "woodys tavern",
-          "a beer at woodys",
-          "the Woody's Tavern",
-          "i think Woody's Tavern",
-          "the Woodys",
-          "i think Woodys"
+        "aliases": [
+          "a beer at woodys"
         ]
       },
       {
@@ -308,18 +229,8 @@
         "points": 30,
         "sharePct": 4.5,
         "note": "",
-        "keywords": [
-          "marketplace on neil",
-          "neil marketplace",
-          "the marketplace",
-          "marketplace neil",
-          "eat at the marketplace",
-          "the Marketplace on Neil",
-          "i think Marketplace on Neil",
-          "the Neil Marketplace",
-          "i think Neil Marketplace",
-          "Marketplace",
-          "i think the Marketplace"
+        "aliases": [
+          "eat at the marketplace"
         ]
       },
       {
@@ -332,12 +243,8 @@
         "points": 30,
         "sharePct": 3.8,
         "note": "",
-        "keywords": [
-          "out r inn",
-          "the out r inn",
-          "drinks at the out r inn",
-          "i think Out-R-Inn",
-          "i think the Out-R-Inn"
+        "aliases": [
+          "drinks at the out r inn"
         ]
       },
       {
@@ -347,13 +254,10 @@
         "points": 30,
         "sharePct": 3.2,
         "note": "",
-        "keywords": [
-          "union market",
-          "the union market",
+        "aliases": [
           "market in the union",
           "ohio union market",
-          "eat at union market",
-          "i think Union Market"
+          "eat at union market"
         ]
       },
       {
@@ -365,15 +269,8 @@
         "points": 60,
         "sharePct": 2.0,
         "note": "",
-        "keywords": [
-          "oxleys",
-          "oxleys by the numbers",
-          "the numbers",
-          "eat at oxleys",
-          "the Oxley's by the Numbers",
-          "i think Oxley's by the Numbers",
-          "the Oxleys",
-          "i think Oxleys"
+        "aliases": [
+          "eat at oxleys"
         ]
       },
       {
@@ -385,18 +282,9 @@
         "points": 60,
         "sharePct": 1.6,
         "note": "",
-        "keywords": [
-          "curl market",
-          "curl",
-          "curl hall",
+        "aliases": [
           "eat at curl",
-          "curl dining",
-          "the Curl Market",
-          "i think Curl Market",
-          "the Curl Hall",
-          "i think Curl Hall",
-          "the Curl",
-          "i think Curl"
+          "curl dining"
         ]
       },
       {
@@ -406,14 +294,10 @@
         "points": 60,
         "sharePct": 1.3,
         "note": "",
-        "keywords": [
-          "mirror lake eatery",
-          "the eatery",
+        "aliases": [
           "mirror lake dining",
           "eatery by the lake",
-          "eat at mirror lake",
-          "the Mirror Lake Eatery",
-          "i think Mirror Lake Eatery"
+          "eat at mirror lake"
         ]
       },
       {
@@ -423,13 +307,9 @@
         "points": 60,
         "sharePct": 1.1,
         "note": "",
-        "keywords": [
-          "varsity club",
-          "the varsity club",
-          "varsity",
+        "aliases": [
           "high street varsity",
-          "drinks at varsity club",
-          "i think Varsity Club"
+          "drinks at varsity club"
         ]
       },
       {
@@ -441,12 +321,9 @@
         "points": 85,
         "sharePct": 0.7,
         "note": "",
-        "keywords": [
-          "espress oh",
-          "coffee at espress oh",
-          "the Espress-OH",
-          "i think Espress-OH",
-          "yeah Espress-OH"
+        "aliases": [
+          "espresso h",
+          "coffee at espress oh"
         ]
       },
       {
@@ -457,17 +334,8 @@
         "points": 85,
         "sharePct": 0.55,
         "note": "",
-        "keywords": [
-          "dos hermanos",
-          "dos hermanos taco",
-          "the taco truck",
-          "hermanos tacos",
-          "tacos at dos hermanos",
-          "the Dos Hermanos",
-          "i think Dos Hermanos",
-          "Dos Hermanos Taco Truck",
-          "the Dos Hermanos Taco Truck",
-          "i think Dos Hermanos Taco Truck"
+        "aliases": [
+          "tacos at dos hermanos"
         ]
       },
       {
@@ -478,13 +346,10 @@
         "points": 85,
         "sharePct": 0.4,
         "note": "",
-        "keywords": [
-          "moys",
+        "aliases": [
           "moys chinese",
           "eat at moys",
-          "high street moys",
-          "the Moy's",
-          "i think Moy's"
+          "high street moys"
         ]
       },
       {
@@ -496,17 +361,8 @@
         "points": 100,
         "sharePct": 0.22,
         "note": "",
-        "keywords": [
-          "parker dairy",
-          "the dairy store",
-          "parker dairy store",
-          "drumstick at the dairy",
-          "dairy store",
-          "the Parker Dairy Store",
-          "i think Parker Dairy Store",
-          "the Parker Dairy",
-          "i think Parker Dairy",
-          "i think the Dairy Store"
+        "aliases": [
+          "drumstick at the dairy"
         ]
       }
     ]
@@ -562,17 +418,8 @@
         "points": 10,
         "sharePct": 20,
         "note": "",
-        "keywords": [
-          "jeremiah smith",
-          "jeremiah",
-          "j smith",
-          "jeremiah smith heisman",
-          "the Jeremiah Smith",
-          "i think Jeremiah Smith",
-          "the Jeremiah",
-          "i think Jeremiah",
-          "the J Smith",
-          "i think J Smith"
+        "aliases": [
+          "jeremiah smith heisman"
         ]
       },
       {
@@ -584,18 +431,9 @@
         "points": 10,
         "sharePct": 16,
         "note": "",
-        "keywords": [
-          "archie griffin",
-          "archie",
-          "griffin",
+        "aliases": [
           "archie two heismans",
-          "two time archie",
-          "the Archie Griffin",
-          "i think Archie Griffin",
-          "the Archie",
-          "i think Archie",
-          "the Griffin",
-          "i think Griffin"
+          "two time archie"
         ]
       },
       {
@@ -607,18 +445,9 @@
         "points": 10,
         "sharePct": 12,
         "note": "",
-        "keywords": [
-          "eddie george",
-          "eddie",
-          "george",
+        "aliases": [
           "eddie george heisman",
-          "number 27 eddie",
-          "the Eddie George",
-          "i think Eddie George",
-          "the Eddie",
-          "i think Eddie",
-          "the George",
-          "i think George"
+          "number 27 eddie"
         ]
       },
       {
@@ -629,16 +458,10 @@
         "points": 10,
         "sharePct": 9,
         "note": "",
-        "keywords": [
-          "troy smith",
-          "troy",
+        "aliases": [
           "troy smith heisman",
           "t smith",
-          "troy smith 2006",
-          "the Troy Smith",
-          "i think Troy Smith",
-          "the Troy",
-          "i think Troy"
+          "troy smith 2006"
         ]
       },
       {
@@ -651,20 +474,8 @@
         "points": 30,
         "sharePct": 6,
         "note": "",
-        "keywords": [
-          "howard cassady",
-          "hopalong",
-          "hopalong cassady",
-          "cassady",
-          "hop cassady",
-          "the Howard Cassady",
-          "i think Howard Cassady",
-          "the Hopalong Cassady",
-          "i think Hopalong Cassady",
-          "the Hopalong",
-          "i think Hopalong",
-          "the Cassady",
-          "i think Cassady"
+        "aliases": [
+          "hop cassady"
         ]
       },
       {
@@ -676,16 +487,9 @@
         "points": 60,
         "sharePct": 2.4,
         "note": "",
-        "keywords": [
-          "vic janowicz",
-          "janowicz",
-          "vic",
+        "aliases": [
           "janowicz heisman",
-          "1950 heisman vic",
-          "the Vic Janowicz",
-          "i think Vic Janowicz",
-          "the Janowicz",
-          "i think Janowicz"
+          "1950 heisman vic"
         ]
       },
       {
@@ -697,18 +501,9 @@
         "points": 100,
         "sharePct": 0.3,
         "note": "",
-        "keywords": [
-          "les horvath",
-          "horvath",
-          "les",
+        "aliases": [
           "first heisman les",
-          "1944 horvath",
-          "the Les Horvath",
-          "i think Les Horvath",
-          "the Horvath",
-          "i think Horvath",
-          "the Les",
-          "i think Les"
+          "1944 horvath"
         ]
       }
     ]
@@ -740,15 +535,9 @@
         "points": 10,
         "sharePct": 18,
         "note": "",
-        "keywords": [
-          "ohio stadium",
-          "the stadium",
-          "stadium",
+        "aliases": [
           "football stadium",
-          "the big stadium",
-          "the Ohio Stadium",
-          "i think Ohio Stadium",
-          "i think the Stadium"
+          "the big stadium"
         ]
       },
       {
@@ -758,13 +547,9 @@
         "points": 10,
         "sharePct": 14,
         "note": "",
-        "keywords": [
-          "the oval",
-          "oval",
-          "on the oval",
+        "aliases": [
           "oval lawn",
-          "center of campus oval",
-          "i think The Oval"
+          "center of campus oval"
         ]
       },
       {
@@ -774,14 +559,10 @@
         "points": 10,
         "sharePct": 11,
         "note": "",
-        "keywords": [
-          "ohio union",
-          "the union",
+        "aliases": [
           "the union building",
           "student union",
-          "at the union",
-          "the Ohio Union",
-          "i think Ohio Union"
+          "at the union"
         ]
       },
       {
@@ -793,16 +574,8 @@
         "points": 10,
         "sharePct": 9,
         "note": "",
-        "keywords": [
-          "thompson library",
-          "thompson",
-          "main library",
-          "the main library",
-          "thompson lib",
-          "the Thompson Library",
-          "i think Thompson Library",
-          "i think the Main Library",
-          "i think Main Library"
+        "aliases": [
+          "thompson lib"
         ]
       },
       {
@@ -812,13 +585,9 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "mirror lake",
-          "the lake",
-          "the mirror lake",
+        "aliases": [
           "lake on campus",
-          "by mirror lake",
-          "i think Mirror Lake"
+          "by mirror lake"
         ]
       },
       {
@@ -830,17 +599,9 @@
         "points": 30,
         "sharePct": 4.2,
         "note": "",
-        "keywords": [
-          "rpac",
-          "the rpac",
+        "aliases": [
           "rec center",
-          "recreation center",
-          "the gym rpac",
-          "i think RPAC",
-          "i think the RPAC",
-          "Recreation and Physical Activity Center",
-          "the Recreation and Physical Activity Center",
-          "i think Recreation and Physical Activity Center"
+          "the gym rpac"
         ]
       },
       {
@@ -850,14 +611,10 @@
         "points": 30,
         "sharePct": 3.6,
         "note": "",
-        "keywords": [
-          "orton hall",
-          "orton",
+        "aliases": [
           "orton geology",
           "the orton building",
-          "orton on the oval",
-          "the Orton Hall",
-          "i think Orton Hall"
+          "orton on the oval"
         ]
       },
       {
@@ -868,18 +625,7 @@
         ],
         "points": 30,
         "sharePct": 3.1,
-        "note": "",
-        "keywords": [
-          "wexner center",
-          "the wex",
-          "wex",
-          "wexner",
-          "the wexner",
-          "the Wexner Center",
-          "i think Wexner Center",
-          "i think the Wexner",
-          "i think Wex"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -888,14 +634,10 @@
         "points": 60,
         "sharePct": 2.0,
         "note": "",
-        "keywords": [
-          "hayes hall",
-          "hayes",
+        "aliases": [
           "the hayes building",
           "old hayes hall",
-          "hayes on the oval",
-          "the Hayes Hall",
-          "i think Hayes Hall"
+          "hayes on the oval"
         ]
       },
       {
@@ -907,16 +649,8 @@
         "points": 60,
         "sharePct": 1.6,
         "note": "",
-        "keywords": [
-          "st john arena",
-          "saint john arena",
-          "st john",
-          "saint john",
-          "the old arena",
-          "the St. John Arena",
-          "i think St. John Arena",
-          "the Saint John Arena",
-          "i think Saint John Arena"
+        "aliases": [
+          "the old arena"
         ]
       },
       {
@@ -928,18 +662,8 @@
         "points": 60,
         "sharePct": 1.3,
         "note": "",
-        "keywords": [
-          "browning",
-          "browning amphitheater",
-          "browning amphitheatre",
-          "the amphitheater",
-          "browning by the lake",
-          "the Browning Amphitheater",
-          "i think Browning Amphitheater",
-          "the Browning Amphitheatre",
-          "i think Browning Amphitheatre",
-          "the Browning",
-          "i think Browning"
+        "aliases": [
+          "browning by the lake"
         ]
       },
       {
@@ -951,17 +675,8 @@
         "points": 85,
         "sharePct": 0.8,
         "note": "",
-        "keywords": [
-          "chadwick",
-          "the arboretum",
-          "chadwick arboretum",
-          "the arb",
-          "arboretum",
-          "the Chadwick Arboretum",
-          "i think Chadwick Arboretum",
-          "the Chadwick",
-          "i think Chadwick",
-          "i think the Arboretum"
+        "aliases": [
+          "the arb"
         ]
       },
       {
@@ -972,15 +687,9 @@
         "points": 85,
         "sharePct": 0.55,
         "note": "",
-        "keywords": [
-          "nicklaus museum",
-          "jack nicklaus museum",
-          "the nicklaus museum",
+        "aliases": [
           "golf museum",
-          "nicklaus hall museum",
-          "the Jack Nicklaus Museum",
-          "i think Jack Nicklaus Museum",
-          "i think Nicklaus Museum"
+          "nicklaus hall museum"
         ]
       },
       {
@@ -990,14 +699,10 @@
         "points": 85,
         "sharePct": 0.4,
         "note": "",
-        "keywords": [
-          "hale hall",
-          "hale",
+        "aliases": [
           "old ohio union",
           "the old union",
-          "first union hale",
-          "the Hale Hall",
-          "i think Hale Hall"
+          "first union hale"
         ]
       },
       {
@@ -1010,18 +715,8 @@
         "points": 100,
         "sharePct": 0.2,
         "note": "",
-        "keywords": [
-          "40th parallel",
-          "the 40th parallel",
-          "parallel marker",
-          "40th parallel marker",
-          "latitude marker",
-          "the 40th Parallel Marker",
-          "i think 40th Parallel Marker",
-          "i think the 40th parallel",
-          "i think 40th parallel",
-          "the parallel marker",
-          "i think parallel marker"
+        "aliases": [
+          "latitude marker"
         ]
       }
     ]
@@ -1056,16 +751,9 @@
         "points": 10,
         "sharePct": 20,
         "note": "",
-        "keywords": [
-          "carmen ohio",
-          "carmen",
+        "aliases": [
           "the alma mater",
-          "alma mater",
-          "sing carmen",
-          "the Carmen Ohio",
-          "i think Carmen Ohio",
-          "the Carmen",
-          "i think Carmen"
+          "sing carmen"
         ]
       },
       {
@@ -1075,14 +763,10 @@
         "points": 10,
         "sharePct": 14,
         "note": "",
-        "keywords": [
-          "across the field",
+        "aliases": [
           "fight song",
-          "the fight song",
           "across the field fight song",
-          "band fight song",
-          "the Across the Field",
-          "i think Across the Field"
+          "band fight song"
         ]
       },
       {
@@ -1093,16 +777,10 @@
         "points": 10,
         "sharePct": 11,
         "note": "",
-        "keywords": [
-          "hang on sloopy",
-          "sloopy",
+        "aliases": [
           "hang on sloopy song",
           "sloopy at skull session",
-          "the sloopy song",
-          "the Hang On Sloopy",
-          "i think Hang On Sloopy",
-          "the Sloopy",
-          "i think Sloopy"
+          "the sloopy song"
         ]
       },
       {
@@ -1113,15 +791,9 @@
         "points": 15,
         "sharePct": 8,
         "note": "",
-        "keywords": [
-          "buckeye battle cry",
-          "battle cry",
-          "the battle cry",
+        "aliases": [
           "battle cry song",
-          "sing the battle cry",
-          "the Buckeye Battle Cry",
-          "i think Buckeye Battle Cry",
-          "i think Battle Cry"
+          "sing the battle cry"
         ]
       },
       {
@@ -1134,20 +806,8 @@
         "points": 60,
         "sharePct": 2.2,
         "note": "",
-        "keywords": [
-          "le regiment",
-          "sambre et meuse",
-          "script ohio song",
-          "the script ohio song",
-          "le regiment song",
-          "Le Regiment de Sambre et Meuse",
-          "the Le Regiment de Sambre et Meuse",
-          "i think Le Regiment de Sambre et Meuse",
-          "the Le Regiment",
-          "i think Le Regiment",
-          "the Sambre et Meuse",
-          "i think Sambre et Meuse",
-          "i think the Script Ohio song"
+        "aliases": [
+          "le regiment song"
         ]
       },
       {
@@ -1160,18 +820,8 @@
         "points": 100,
         "sharePct": 0.28,
         "note": "",
-        "keywords": [
-          "navy hymn",
-          "the navy hymn",
-          "eternal father",
-          "eternal father strong to save",
-          "skull session hymn",
-          "i think The Navy Hymn",
-          "i think Navy Hymn",
-          "the Eternal Father Strong to Save",
-          "i think Eternal Father Strong to Save",
-          "the Eternal Father",
-          "i think Eternal Father"
+        "aliases": [
+          "skull session hymn"
         ]
       }
     ]
@@ -1204,16 +854,13 @@
         "points": 10,
         "sharePct": 20,
         "note": "",
-        "keywords": [
-          "michigan",
+        "aliases": [
           "ttun",
           "that team up north",
           "the team up north",
           "beat michigan week",
           "um",
-          "michigan wolverines",
-          "the Michigan",
-          "i think Michigan"
+          "michigan wolverines"
         ]
       },
       {
@@ -1224,16 +871,10 @@
         "points": 10,
         "sharePct": 12,
         "note": "",
-        "keywords": [
-          "penn state",
+        "aliases": [
           "psu",
           "penn st",
-          "pennsylvania state",
-          "happy valley",
-          "the Penn State",
-          "i think Penn State",
-          "the Pennsylvania State",
-          "i think Pennsylvania State"
+          "happy valley"
         ]
       },
       {
@@ -1244,16 +885,9 @@
         "points": 15,
         "sharePct": 8,
         "note": "",
-        "keywords": [
-          "michigan state",
-          "msu",
+        "aliases": [
           "sparty",
-          "state",
-          "michigan state spartans",
-          "the Michigan State",
-          "i think Michigan State",
-          "the MSU",
-          "i think MSU"
+          "michigan state spartans"
         ]
       },
       {
@@ -1263,14 +897,11 @@
         "points": 30,
         "sharePct": 5.5,
         "note": "",
-        "keywords": [
-          "wisconsin",
+        "aliases": [
           "wisco",
           "the badgers",
           "wisconsin badgers",
-          "mad town",
-          "the Wisconsin",
-          "i think Wisconsin"
+          "mad town"
         ]
       },
       {
@@ -1282,18 +913,9 @@
         "points": 30,
         "sharePct": 4.8,
         "note": "",
-        "keywords": [
-          "usc",
-          "southern cal",
-          "southern california",
+        "aliases": [
           "sc",
-          "the trojans",
-          "the USC",
-          "i think USC",
-          "the Southern Cal",
-          "i think Southern Cal",
-          "the Southern California",
-          "i think Southern California"
+          "the trojans"
         ]
       },
       {
@@ -1303,14 +925,11 @@
         "points": 30,
         "sharePct": 4.2,
         "note": "",
-        "keywords": [
-          "oregon",
+        "aliases": [
           "the ducks",
           "oregon ducks",
           "eugene",
-          "oregon team",
-          "the Oregon",
-          "i think Oregon"
+          "oregon team"
         ]
       },
       {
@@ -1320,14 +939,10 @@
         "points": 30,
         "sharePct": 3.6,
         "note": "",
-        "keywords": [
-          "iowa",
+        "aliases": [
           "the hawkeyes",
           "iowa hawkeyes",
-          "hawkeyes",
-          "iowa city",
-          "the Iowa",
-          "i think Iowa"
+          "iowa city"
         ]
       },
       {
@@ -1337,14 +952,10 @@
         "points": 30,
         "sharePct": 3.2,
         "note": "",
-        "keywords": [
-          "indiana",
+        "aliases": [
           "iu",
           "the hoosiers",
-          "indiana hoosiers",
-          "hoosiers",
-          "the Indiana",
-          "i think Indiana"
+          "indiana hoosiers"
         ]
       },
       {
@@ -1354,14 +965,10 @@
         "points": 60,
         "sharePct": 2.0,
         "note": "",
-        "keywords": [
-          "nebraska",
+        "aliases": [
           "the huskers",
-          "huskers",
           "nebraska cornhuskers",
-          "lincoln nebraska",
-          "the Nebraska",
-          "i think Nebraska"
+          "lincoln nebraska"
         ]
       },
       {
@@ -1371,13 +978,11 @@
         "points": 60,
         "sharePct": 1.7,
         "note": "",
-        "keywords": [
-          "ucla",
+        "aliases": [
           "the bruins",
           "ucla bruins",
           "westwood",
-          "the UCLA",
-          "i think UCLA"
+          "u c l a"
         ]
       },
       {
@@ -1387,14 +992,11 @@
         "points": 60,
         "sharePct": 1.5,
         "note": "",
-        "keywords": [
-          "washington",
+        "aliases": [
           "uw",
           "the huskies",
           "washington huskies",
-          "udub",
-          "the Washington",
-          "i think Washington"
+          "udub"
         ]
       },
       {
@@ -1404,14 +1006,10 @@
         "points": 60,
         "sharePct": 1.3,
         "note": "",
-        "keywords": [
-          "minnesota",
+        "aliases": [
           "the gophers",
-          "gophers",
           "minnesota gophers",
-          "minny",
-          "the Minnesota",
-          "i think Minnesota"
+          "minny"
         ]
       },
       {
@@ -1421,14 +1019,11 @@
         "points": 60,
         "sharePct": 1.1,
         "note": "",
-        "keywords": [
-          "purdue",
+        "aliases": [
           "the boilermakers",
           "boilers",
           "purdue boilermakers",
-          "west lafayette",
-          "the Purdue",
-          "i think Purdue"
+          "west lafayette"
         ]
       },
       {
@@ -1438,14 +1033,10 @@
         "points": 60,
         "sharePct": 1.0,
         "note": "",
-        "keywords": [
-          "illinois",
+        "aliases": [
           "the illini",
-          "illini",
           "illinois fighting illini",
-          "champaign",
-          "the Illinois",
-          "i think Illinois"
+          "champaign"
         ]
       },
       {
@@ -1455,14 +1046,10 @@
         "points": 85,
         "sharePct": 0.7,
         "note": "",
-        "keywords": [
-          "rutgers",
+        "aliases": [
           "the scarlet knights",
-          "scarlet knights",
           "rutgers knights",
-          "new jersey rutgers",
-          "the Rutgers",
-          "i think Rutgers"
+          "new jersey rutgers"
         ]
       },
       {
@@ -1472,14 +1059,10 @@
         "points": 85,
         "sharePct": 0.55,
         "note": "",
-        "keywords": [
-          "maryland",
+        "aliases": [
           "the terps",
-          "terps",
           "maryland terrapins",
-          "umd",
-          "the Maryland",
-          "i think Maryland"
+          "umd"
         ]
       },
       {
@@ -1489,14 +1072,11 @@
         "points": 85,
         "sharePct": 0.45,
         "note": "",
-        "keywords": [
-          "northwestern",
+        "aliases": [
           "the wildcats",
           "nu wildcats",
           "northwestern wildcats",
-          "evanston",
-          "the Northwestern",
-          "i think Northwestern"
+          "evanston"
         ]
       },
       {
@@ -1507,16 +1087,10 @@
         "points": 100,
         "sharePct": 0.2,
         "note": "",
-        "keywords": [
-          "chicago",
-          "university of chicago",
+        "aliases": [
           "the maroons",
           "chicago maroons",
-          "old chicago school",
-          "the Chicago",
-          "i think Chicago",
-          "the University of Chicago",
-          "i think University of Chicago"
+          "old chicago school"
         ]
       }
     ]
@@ -1552,17 +1126,8 @@
         "points": 10,
         "sharePct": 28,
         "note": "",
-        "keywords": [
-          "campus connector",
-          "cc",
-          "the connector",
-          "connector bus",
-          "the cc",
-          "the Campus Connector",
-          "i think Campus Connector",
-          "i think CC",
-          "Connector",
-          "i think the Connector"
+        "aliases": [
+          "connector bus"
         ]
       },
       {
@@ -1574,21 +1139,7 @@
         ],
         "points": 30,
         "sharePct": 12,
-        "note": "",
-        "keywords": [
-          "campus loop south",
-          "cls",
-          "south loop",
-          "campus loop",
-          "the cls",
-          "the Campus Loop South",
-          "i think Campus Loop South",
-          "i think CLS",
-          "the South Loop",
-          "i think South Loop",
-          "the Campus Loop",
-          "i think Campus Loop"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -1598,15 +1149,9 @@
         "points": 60,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "east residential",
-          "er",
-          "the er",
+        "aliases": [
           "east res",
-          "er bus",
-          "the East Residential",
-          "i think East Residential",
-          "i think ER"
+          "er bus"
         ]
       },
       {
@@ -1619,20 +1164,8 @@
         "points": 100,
         "sharePct": 0.35,
         "note": "",
-        "keywords": [
-          "med center express",
-          "mc",
-          "medical center express",
-          "med center",
-          "the mc bus",
-          "the Med Center Express",
-          "i think Med Center Express",
-          "the MC",
-          "i think MC",
-          "the Medical Center Express",
-          "i think Medical Center Express",
-          "the Med Center",
-          "i think Med Center"
+        "aliases": [
+          "the mc bus"
         ]
       }
     ]
@@ -1658,20 +1191,7 @@
         ],
         "points": 10,
         "sharePct": 16,
-        "note": "",
-        "keywords": [
-          "script ohio",
-          "dot the i",
-          "dotting the i",
-          "script",
-          "i dot",
-          "the Script Ohio",
-          "i think Script Ohio",
-          "the dotting the i",
-          "i think dotting the i",
-          "the dot the i",
-          "i think dot the i"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -1681,15 +1201,9 @@
         "points": 10,
         "sharePct": 12,
         "note": "",
-        "keywords": [
-          "skull session",
-          "the skull session",
+        "aliases": [
           "friday skull session",
-          "skull sessions",
-          "going to skull session",
-          "i think Skull Session",
-          "the Skull Sessions",
-          "i think Skull Sessions"
+          "going to skull session"
         ]
       },
       {
@@ -1700,20 +1214,7 @@
         ],
         "points": 10,
         "sharePct": 10,
-        "note": "",
-        "keywords": [
-          "gold pants",
-          "the gold pants",
-          "gold pants charm",
-          "pants charm",
-          "gold pant",
-          "i think Gold Pants",
-          "the Gold Pants charm",
-          "i think Gold Pants charm",
-          "Gold Pants Club",
-          "the Gold Pants Club",
-          "i think Gold Pants Club"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -1725,27 +1226,13 @@
         "points": 15,
         "sharePct": 7.5,
         "note": "",
-        "keywords": [
-          "cross out ms",
-          "crossing out the ms",
-          "cross out the m's",
+        "aliases": [
           "x out the m",
           "letter m",
           "sharpie the m",
           "black out the m",
           "tape the m",
-          "red tape on the m",
-          "Crossing out the M",
-          "the Crossing out the M",
-          "i think Crossing out the M",
-          "the crossing out the Ms",
-          "i think crossing out the Ms",
-          "the Ms",
-          "Ms",
-          "i think the Ms",
-          "red tape",
-          "the red tape",
-          "i think red tape"
+          "red tape on the m"
         ]
       },
       {
@@ -1755,14 +1242,10 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "carmen ohio",
-          "carmen",
+        "aliases": [
           "sing carmen",
           "alma mater",
-          "carmen after the game",
-          "the Carmen Ohio",
-          "i think Carmen Ohio"
+          "carmen after the game"
         ]
       },
       {
@@ -1772,14 +1255,10 @@
         "points": 30,
         "sharePct": 4.2,
         "note": "",
-        "keywords": [
-          "buckeye grove",
-          "the grove",
+        "aliases": [
           "captains grove",
           "buckeye tree grove",
-          "trees for captains",
-          "the Buckeye Grove",
-          "i think Buckeye Grove"
+          "trees for captains"
         ]
       },
       {
@@ -1791,18 +1270,8 @@
         "points": 30,
         "sharePct": 3.6,
         "note": "",
-        "keywords": [
-          "buckeye leaves",
-          "helmet stickers",
-          "buckeye leaf",
-          "leaf stickers",
-          "stickers on the helmet",
-          "the Buckeye Leaves",
-          "i think Buckeye Leaves",
-          "the helmet stickers",
-          "i think helmet stickers",
-          "the buckeye leaf",
-          "i think buckeye leaf"
+        "aliases": [
+          "leaf stickers"
         ]
       },
       {
@@ -1812,14 +1281,10 @@
         "points": 30,
         "sharePct": 3.1,
         "note": "",
-        "keywords": [
-          "hang on sloopy",
-          "sloopy",
+        "aliases": [
           "sloopy in the fourth",
           "play sloopy",
-          "the sloopy chant",
-          "the Hang On Sloopy",
-          "i think Hang On Sloopy"
+          "the sloopy chant"
         ]
       },
       {
@@ -1829,13 +1294,10 @@
         "points": 30,
         "sharePct": 2.6,
         "note": "",
-        "keywords": [
-          "victory bell",
-          "the victory bell",
+        "aliases": [
           "ring the victory bell",
           "bell after a win",
-          "stadium victory bell",
-          "i think Victory Bell"
+          "stadium victory bell"
         ]
       },
       {
@@ -1845,14 +1307,9 @@
         "points": 60,
         "sharePct": 1.8,
         "note": "",
-        "keywords": [
-          "tunnel of pride",
-          "the tunnel",
+        "aliases": [
           "run out the tunnel",
-          "pride tunnel",
-          "player tunnel",
-          "the Tunnel of Pride",
-          "i think Tunnel of Pride"
+          "player tunnel"
         ]
       },
       {
@@ -1862,13 +1319,9 @@
         "points": 60,
         "sharePct": 1.4,
         "note": "",
-        "keywords": [
-          "senior tackle",
-          "the senior tackle",
-          "seniors tackle",
+        "aliases": [
           "last tackle tradition",
-          "senior day tackle",
-          "i think Senior Tackle"
+          "senior day tackle"
         ]
       },
       {
@@ -1879,16 +1332,10 @@
         "points": 60,
         "sharePct": 1.2,
         "note": "",
-        "keywords": [
-          "ramp entrance",
-          "the ramp",
+        "aliases": [
           "band ramp",
           "coming up the ramp",
-          "ramp into the shoe",
-          "the Ramp Entrance",
-          "i think Ramp Entrance",
-          "Ramp",
-          "i think the Ramp"
+          "ramp into the shoe"
         ]
       },
       {
@@ -1899,16 +1346,10 @@
         "points": 60,
         "sharePct": 1.0,
         "note": "",
-        "keywords": [
-          "card stunts",
-          "card stunt",
+        "aliases": [
           "the card section",
           "stadium cards",
-          "flash cards",
-          "the Card stunts",
-          "i think Card stunts",
-          "the card stunt",
-          "i think card stunt"
+          "flash cards"
         ]
       },
       {
@@ -1919,12 +1360,9 @@
         "points": 85,
         "sharePct": 0.6,
         "note": "",
-        "keywords": [
-          "captains breakfast",
-          "the captains breakfast",
+        "aliases": [
           "senior captains breakfast",
-          "breakfast for captains",
-          "i think Captain's Breakfast"
+          "breakfast for captains"
         ]
       },
       {
@@ -1936,16 +1374,9 @@
         "points": 100,
         "sharePct": 0.22,
         "note": "",
-        "keywords": [
-          "illibuck",
-          "the illibuck",
-          "illibuck trophy",
+        "aliases": [
           "the turtle",
-          "illinois turtle trophy",
-          "the Illibuck Trophy",
-          "i think Illibuck Trophy",
-          "i think Illibuck",
-          "i think the Illibuck"
+          "illinois turtle trophy"
         ]
       }
     ]
@@ -1992,15 +1423,9 @@
         "points": 10,
         "sharePct": 16,
         "note": "",
-        "keywords": [
-          "lincoln tower",
-          "lincoln",
-          "the lincoln tower",
+        "aliases": [
           "north campus lincoln",
-          "linc tower",
-          "i think Lincoln Tower",
-          "the Lincoln",
-          "i think Lincoln"
+          "linc tower"
         ]
       },
       {
@@ -2011,15 +1436,8 @@
         "points": 10,
         "sharePct": 12,
         "note": "",
-        "keywords": [
-          "morrill tower",
-          "morrill",
-          "the morrill tower",
-          "morrill north",
-          "morrill towers",
-          "i think Morrill Tower",
-          "the Morrill",
-          "i think Morrill"
+        "aliases": [
+          "morrill north"
         ]
       },
       {
@@ -2030,15 +1448,9 @@
         "points": 10,
         "sharePct": 9,
         "note": "",
-        "keywords": [
-          "taylor tower",
-          "taylor",
-          "the taylor tower",
+        "aliases": [
           "taylor north",
-          "taylor dorm",
-          "i think Taylor Tower",
-          "the Taylor",
-          "i think Taylor"
+          "taylor dorm"
         ]
       },
       {
@@ -2051,17 +1463,8 @@
         "points": 30,
         "sharePct": 5.5,
         "note": "",
-        "keywords": [
-          "park stradley",
-          "stradley",
-          "park",
-          "p s hall",
-          "the Park-Stradley",
-          "i think Park-Stradley",
-          "the Park",
-          "i think Park",
-          "the Stradley",
-          "i think Stradley"
+        "aliases": [
+          "p s hall"
         ]
       },
       {
@@ -2073,15 +1476,9 @@
         "points": 30,
         "sharePct": 4.8,
         "note": "",
-        "keywords": [
-          "smith steeb",
-          "steeb",
+        "aliases": [
           "smith and steeb",
-          "south campus steeb",
-          "the Smith-Steeb",
-          "i think Smith-Steeb",
-          "the Steeb",
-          "i think Steeb"
+          "south campus steeb"
         ]
       },
       {
@@ -2092,15 +1489,9 @@
         "points": 30,
         "sharePct": 4.2,
         "note": "",
-        "keywords": [
-          "jones tower",
-          "jones",
-          "the jones tower",
+        "aliases": [
           "jones dorm",
-          "jones on south",
-          "i think Jones Tower",
-          "the Jones",
-          "i think Jones"
+          "jones on south"
         ]
       },
       {
@@ -2111,15 +1502,9 @@
         "points": 30,
         "sharePct": 3.6,
         "note": "",
-        "keywords": [
-          "scott house",
-          "scott",
-          "the scott house",
+        "aliases": [
           "scott dorm",
-          "live in scott",
-          "i think Scott House",
-          "the Scott",
-          "i think Scott"
+          "live in scott"
         ]
       },
       {
@@ -2130,15 +1515,9 @@
         "points": 30,
         "sharePct": 3.2,
         "note": "",
-        "keywords": [
-          "blackburn",
-          "blackburn house",
-          "the blackburn",
+        "aliases": [
           "blackburn dorm",
-          "south blackburn",
-          "the Blackburn House",
-          "i think Blackburn House",
-          "i think Blackburn"
+          "south blackburn"
         ]
       },
       {
@@ -2149,15 +1528,9 @@
         "points": 30,
         "sharePct": 2.8,
         "note": "",
-        "keywords": [
-          "houston house",
-          "houston",
-          "the houston",
+        "aliases": [
           "houston dorm",
-          "live in houston",
-          "the Houston House",
-          "i think Houston House",
-          "i think Houston"
+          "live in houston"
         ]
       },
       {
@@ -2168,15 +1541,9 @@
         "points": 60,
         "sharePct": 1.8,
         "note": "",
-        "keywords": [
-          "drackett",
-          "drackett tower",
-          "the drackett",
+        "aliases": [
           "drackett dorm",
-          "north drackett",
-          "the Drackett Tower",
-          "i think Drackett Tower",
-          "i think Drackett"
+          "north drackett"
         ]
       },
       {
@@ -2187,15 +1554,9 @@
         "points": 60,
         "sharePct": 1.5,
         "note": "",
-        "keywords": [
-          "morrison tower",
-          "morrison",
-          "the morrison",
+        "aliases": [
           "morrison dorm",
-          "north morrison",
-          "the Morrison Tower",
-          "i think Morrison Tower",
-          "i think Morrison"
+          "north morrison"
         ]
       },
       {
@@ -2206,15 +1567,9 @@
         "points": 60,
         "sharePct": 1.3,
         "note": "",
-        "keywords": [
-          "mack hall",
-          "mack",
-          "the mack",
+        "aliases": [
           "mack dorm",
-          "old mack hall",
-          "the Mack Hall",
-          "i think Mack Hall",
-          "i think Mack"
+          "old mack hall"
         ]
       },
       {
@@ -2227,20 +1582,8 @@
         "points": 60,
         "sharePct": 1.1,
         "note": "",
-        "keywords": [
-          "baker hall",
-          "baker",
-          "baker east",
-          "baker west",
-          "baker dorm",
-          "the Baker Hall",
-          "i think Baker Hall",
-          "the Baker East",
-          "i think Baker East",
-          "the Baker West",
-          "i think Baker West",
-          "the Baker",
-          "i think Baker"
+        "aliases": [
+          "baker dorm"
         ]
       },
       {
@@ -2251,15 +1594,9 @@
         "points": 60,
         "sharePct": 1.0,
         "note": "",
-        "keywords": [
-          "siebert",
-          "siebert hall",
-          "the siebert",
+        "aliases": [
           "siebert dorm",
-          "west siebert",
-          "the Siebert Hall",
-          "i think Siebert Hall",
-          "i think Siebert"
+          "west siebert"
         ]
       },
       {
@@ -2270,15 +1607,9 @@
         "points": 60,
         "sharePct": 0.9,
         "note": "",
-        "keywords": [
-          "torres",
-          "torres house",
-          "the torres",
+        "aliases": [
           "torres dorm",
-          "live in torres",
-          "the Torres House",
-          "i think Torres House",
-          "i think Torres"
+          "live in torres"
         ]
       },
       {
@@ -2289,15 +1620,9 @@
         "points": 85,
         "sharePct": 0.6,
         "note": "",
-        "keywords": [
-          "canfield",
-          "canfield hall",
-          "the canfield",
+        "aliases": [
           "canfield dorm",
-          "south canfield",
-          "the Canfield Hall",
-          "i think Canfield Hall",
-          "i think Canfield"
+          "south canfield"
         ]
       },
       {
@@ -2308,15 +1633,9 @@
         "points": 85,
         "sharePct": 0.5,
         "note": "",
-        "keywords": [
-          "barrett",
-          "barrett house",
-          "the barrett",
+        "aliases": [
           "barrett dorm",
-          "live in barrett",
-          "the Barrett House",
-          "i think Barrett House",
-          "i think Barrett"
+          "live in barrett"
         ]
       },
       {
@@ -2327,15 +1646,9 @@
         "points": 85,
         "sharePct": 0.45,
         "note": "",
-        "keywords": [
-          "nosker",
-          "nosker house",
-          "the nosker",
+        "aliases": [
           "nosker dorm",
-          "nosker hall",
-          "the Nosker House",
-          "i think Nosker House",
-          "i think Nosker"
+          "nosker hall"
         ]
       },
       {
@@ -2346,15 +1659,9 @@
         "points": 85,
         "sharePct": 0.4,
         "note": "",
-        "keywords": [
-          "raney",
-          "raney house",
-          "the raney",
+        "aliases": [
           "raney dorm",
-          "live in raney",
-          "the Raney House",
-          "i think Raney House",
-          "i think Raney"
+          "live in raney"
         ]
       },
       {
@@ -2365,15 +1672,9 @@
         "points": 85,
         "sharePct": 0.35,
         "note": "",
-        "keywords": [
-          "worthington",
-          "worthington building",
-          "the worthington",
+        "aliases": [
           "worthington dorm",
-          "worthington hall",
-          "the Worthington Building",
-          "i think Worthington Building",
-          "i think Worthington"
+          "worthington hall"
         ]
       },
       {
@@ -2384,15 +1685,9 @@
         "points": 85,
         "sharePct": 0.32,
         "note": "",
-        "keywords": [
-          "paterson",
-          "paterson hall",
-          "the paterson",
+        "aliases": [
           "paterson dorm",
-          "west paterson",
-          "the Paterson Hall",
-          "i think Paterson Hall",
-          "i think Paterson"
+          "west paterson"
         ]
       },
       {
@@ -2403,15 +1698,9 @@
         "points": 100,
         "sharePct": 0.2,
         "note": "",
-        "keywords": [
-          "lawrence tower",
-          "lawrence",
-          "the lawrence",
+        "aliases": [
           "old holiday inn",
-          "lawrence dorm",
-          "the Lawrence Tower",
-          "i think Lawrence Tower",
-          "i think Lawrence"
+          "lawrence dorm"
         ]
       }
     ]
@@ -2457,16 +1746,9 @@
         "points": 10,
         "sharePct": 14,
         "note": "",
-        "keywords": [
-          "jesse owens",
-          "owens",
-          "jesse",
+        "aliases": [
           "olympic jesse owens",
-          "track star owens",
-          "the Jesse Owens",
-          "i think Jesse Owens",
-          "the Owens",
-          "i think Owens"
+          "track star owens"
         ]
       },
       {
@@ -2477,16 +1759,9 @@
         "points": 10,
         "sharePct": 11,
         "note": "",
-        "keywords": [
-          "jack nicklaus",
-          "nicklaus",
+        "aliases": [
           "the golden bear",
-          "golden bear",
-          "nicklaus golf",
-          "the Jack Nicklaus",
-          "i think Jack Nicklaus",
-          "the Nicklaus",
-          "i think Nicklaus"
+          "nicklaus golf"
         ]
       },
       {
@@ -2497,16 +1772,10 @@
         "points": 10,
         "sharePct": 9,
         "note": "",
-        "keywords": [
-          "kirk herbstreit",
-          "herbstreit",
+        "aliases": [
           "herbie",
           "lee corso herbstreit",
-          "herbstreit gameday",
-          "the Kirk Herbstreit",
-          "i think Kirk Herbstreit",
-          "the Herbstreit",
-          "i think Herbstreit"
+          "herbstreit gameday"
         ]
       },
       {
@@ -2517,16 +1786,10 @@
         "points": 30,
         "sharePct": 4.5,
         "note": "",
-        "keywords": [
-          "patricia heaton",
-          "heaton",
+        "aliases": [
           "everybody loves raymond heaton",
           "patricia heaton actress",
-          "heaton from raymond",
-          "the Patricia Heaton",
-          "i think Patricia Heaton",
-          "the Heaton",
-          "i think Heaton"
+          "heaton from raymond"
         ]
       },
       {
@@ -2539,15 +1802,9 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "r l stine",
-          "stine",
+        "aliases": [
           "goosebumps",
-          "goosebumps author",
-          "the R. L. Stine",
-          "i think R. L. Stine",
-          "the Stine",
-          "i think Stine"
+          "goosebumps author"
         ]
       },
       {
@@ -2558,16 +1815,10 @@
         "points": 30,
         "sharePct": 3.5,
         "note": "",
-        "keywords": [
-          "john kasich",
-          "kasich",
+        "aliases": [
           "governor kasich",
           "kasich governor",
-          "ohio governor kasich",
-          "the John Kasich",
-          "i think John Kasich",
-          "the Kasich",
-          "i think Kasich"
+          "ohio governor kasich"
         ]
       },
       {
@@ -2579,15 +1830,9 @@
         "points": 30,
         "sharePct": 3.2,
         "note": "",
-        "keywords": [
-          "jd vance",
-          "vance",
+        "aliases": [
           "hillbilly elegy",
-          "senator vance",
-          "the JD Vance",
-          "i think JD Vance",
-          "the Vance",
-          "i think Vance"
+          "senator vance"
         ]
       },
       {
@@ -2597,14 +1842,10 @@
         "points": 30,
         "sharePct": 2.8,
         "note": "",
-        "keywords": [
-          "archie griffin",
-          "archie",
+        "aliases": [
           "griffin the alum",
           "two time heisman archie",
-          "archie griffin alum",
-          "the Archie Griffin",
-          "i think Archie Griffin"
+          "archie griffin alum"
         ]
       },
       {
@@ -2615,16 +1856,10 @@
         "points": 60,
         "sharePct": 1.6,
         "note": "",
-        "keywords": [
-          "roy lichtenstein",
-          "lichtenstein",
+        "aliases": [
           "pop art lichtenstein",
           "lichtenstein artist",
-          "comic artist lichtenstein",
-          "the Roy Lichtenstein",
-          "i think Roy Lichtenstein",
-          "the Lichtenstein",
-          "i think Lichtenstein"
+          "comic artist lichtenstein"
         ]
       },
       {
@@ -2636,16 +1871,10 @@
         "points": 60,
         "sharePct": 1.4,
         "note": "",
-        "keywords": [
-          "tyler joseph",
-          "twenty one pilots",
+        "aliases": [
           "twenty \u00f8ne pil\u00f8ts",
           "t\u00f8p",
-          "tyler from twenty one pilots",
-          "the Tyler Joseph",
-          "i think Tyler Joseph",
-          "the twenty one pilots",
-          "i think twenty one pilots"
+          "tyler from twenty one pilots"
         ]
       },
       {
@@ -2656,16 +1885,10 @@
         "points": 60,
         "sharePct": 1.2,
         "note": "",
-        "keywords": [
-          "larry sanger",
-          "sanger",
+        "aliases": [
           "wikipedia sanger",
           "cofounder of wikipedia",
-          "sanger wikipedia",
-          "the Larry Sanger",
-          "i think Larry Sanger",
-          "the Sanger",
-          "i think Sanger"
+          "sanger wikipedia"
         ]
       },
       {
@@ -2675,14 +1898,11 @@
         "points": 60,
         "sharePct": 1.1,
         "note": "",
-        "keywords": [
-          "jack buck",
+        "aliases": [
           "buck the announcer",
           "cardinals announcer jack buck",
           "broadcaster jack buck",
-          "jack buck alum",
-          "the Jack Buck",
-          "i think Jack Buck"
+          "jack buck alum"
         ]
       },
       {
@@ -2694,18 +1914,9 @@
         "points": 60,
         "sharePct": 1.0,
         "note": "",
-        "keywords": [
-          "jim jinkins",
-          "jinkins",
-          "doug",
+        "aliases": [
           "doug funnie",
-          "creator of doug",
-          "the Jim Jinkins",
-          "i think Jim Jinkins",
-          "the Jinkins",
-          "i think Jinkins",
-          "the Doug",
-          "i think Doug"
+          "creator of doug"
         ]
       },
       {
@@ -2716,16 +1927,10 @@
         "points": 85,
         "sharePct": 0.7,
         "note": "",
-        "keywords": [
-          "roy plunkett",
-          "plunkett",
+        "aliases": [
           "teflon inventor",
           "plunkett teflon",
-          "inventor plunkett",
-          "the Roy Plunkett",
-          "i think Roy Plunkett",
-          "the Plunkett",
-          "i think Plunkett"
+          "inventor plunkett"
         ]
       },
       {
@@ -2736,16 +1941,10 @@
         "points": 85,
         "sharePct": 0.6,
         "note": "",
-        "keywords": [
-          "charles kettering",
-          "kettering",
+        "aliases": [
           "boss ket",
           "kettering inventor",
-          "charles f kettering",
-          "the Charles Kettering",
-          "i think Charles Kettering",
-          "the Kettering",
-          "i think Kettering"
+          "charles f kettering"
         ]
       },
       {
@@ -2755,14 +1954,11 @@
         "points": 85,
         "sharePct": 0.5,
         "note": "",
-        "keywords": [
-          "mary oliver",
+        "aliases": [
           "oliver the poet",
           "poet mary oliver",
           "mary oliver poetry",
-          "wild geese mary oliver",
-          "the Mary Oliver",
-          "i think Mary Oliver"
+          "wild geese mary oliver"
         ]
       },
       {
@@ -2773,16 +1969,10 @@
         "points": 85,
         "sharePct": 0.42,
         "note": "",
-        "keywords": [
-          "paul flory",
-          "flory",
+        "aliases": [
           "nobel flory",
           "chemist paul flory",
-          "flory nobel",
-          "the Paul Flory",
-          "i think Paul Flory",
-          "the Flory",
-          "i think Flory"
+          "flory nobel"
         ]
       },
       {
@@ -2794,14 +1984,9 @@
         "points": 85,
         "sharePct": 0.36,
         "note": "",
-        "keywords": [
-          "melvin de groote",
-          "de groote",
+        "aliases": [
           "de groote inventor",
-          "the Melvin De Groote",
-          "i think Melvin De Groote",
-          "the De Groote",
-          "i think De Groote"
+          "melvin degroote"
         ]
       },
       {
@@ -2813,18 +1998,9 @@
         "points": 100,
         "sharePct": 0.18,
         "note": "",
-        "keywords": [
-          "david huffman",
-          "huffman",
+        "aliases": [
           "huffman coding guy",
-          "david a huffman",
-          "compression huffman",
-          "the David Huffman",
-          "i think David Huffman",
-          "the Huffman",
-          "i think Huffman",
-          "the David A. Huffman",
-          "i think David A. Huffman"
+          "compression huffman"
         ]
       }
     ]
@@ -2858,18 +2034,8 @@
         "points": 10,
         "sharePct": 22,
         "note": "",
-        "keywords": [
-          "thompson library",
-          "thompson",
-          "main library",
-          "the main library",
-          "thompson lib",
-          "the Thompson Library",
-          "i think Thompson Library",
-          "the Thompson",
-          "i think Thompson",
-          "i think the Main Library",
-          "i think Main Library"
+        "aliases": [
+          "thompson lib"
         ]
       },
       {
@@ -2882,24 +2048,7 @@
         ],
         "points": 15,
         "sharePct": 9,
-        "note": "",
-        "keywords": [
-          "18th avenue library",
-          "18th ave library",
-          "sel",
-          "science and engineering library",
-          "eighteenth avenue library",
-          "the 18th Avenue Library",
-          "i think 18th Avenue Library",
-          "the 18th Ave Library",
-          "i think 18th Ave Library",
-          "the SEL",
-          "i think SEL",
-          "the Science and Engineering Library",
-          "i think Science and Engineering Library",
-          "the eighteenth avenue library",
-          "i think eighteenth avenue library"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -2910,22 +2059,7 @@
         ],
         "points": 30,
         "sharePct": 5,
-        "note": "",
-        "keywords": [
-          "billy ireland",
-          "cartoon library",
-          "biclm",
-          "the cartoon library",
-          "billy ireland library",
-          "Billy Ireland Cartoon Library",
-          "the Billy Ireland Cartoon Library",
-          "i think Billy Ireland Cartoon Library",
-          "the Billy Ireland",
-          "i think Billy Ireland",
-          "i think Cartoon Library",
-          "the BICLM",
-          "i think BICLM"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -2936,17 +2070,8 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "geology library",
-          "orton library",
-          "orton hall library",
-          "the geology library",
-          "library in orton",
-          "i think Geology Library",
-          "the Orton Library",
-          "i think Orton Library",
-          "the Orton Hall Library",
-          "i think Orton Hall Library"
+        "aliases": [
+          "library in orton"
         ]
       },
       {
@@ -2958,18 +2083,9 @@
         "points": 60,
         "sharePct": 2,
         "note": "",
-        "keywords": [
-          "health sciences library",
-          "health sciences",
-          "prior hall",
+        "aliases": [
           "the medical library",
-          "prior health library",
-          "the Health Sciences Library",
-          "i think Health Sciences Library",
-          "the Health Sciences",
-          "i think Health Sciences",
-          "the Prior Hall",
-          "i think Prior Hall"
+          "prior health library"
         ]
       },
       {
@@ -2981,20 +2097,7 @@
         ],
         "points": 60,
         "sharePct": 1.6,
-        "note": "",
-        "keywords": [
-          "law library",
-          "moritz law library",
-          "the law library",
-          "drinko",
-          "moritz library",
-          "the Moritz Law Library",
-          "i think Moritz Law Library",
-          "i think Law Library",
-          "i think the Law Library",
-          "the Drinko",
-          "i think Drinko"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -3004,15 +2107,9 @@
         "points": 60,
         "sharePct": 1.3,
         "note": "",
-        "keywords": [
-          "architecture library",
-          "knowlton library",
-          "the architecture library",
+        "aliases": [
           "knowlton lib",
-          "design library",
-          "i think Architecture Library",
-          "the Knowlton Library",
-          "i think Knowlton Library"
+          "design library"
         ]
       },
       {
@@ -3022,13 +2119,10 @@
         "points": 85,
         "sharePct": 0.7,
         "note": "",
-        "keywords": [
-          "fine arts library",
-          "the fine arts library",
+        "aliases": [
           "art library",
           "fine arts lib",
-          "library for art",
-          "i think Fine Arts Library"
+          "library for art"
         ]
       },
       {
@@ -3039,15 +2133,8 @@
         "points": 85,
         "sharePct": 0.55,
         "note": "",
-        "keywords": [
-          "music library",
-          "music and dance library",
-          "the music library",
-          "dance library",
-          "18th ave music library",
-          "the Music and Dance Library",
-          "i think Music and Dance Library",
-          "i think Music Library"
+        "aliases": [
+          "18th ave music library"
         ]
       },
       {
@@ -3058,16 +2145,8 @@
         "points": 85,
         "sharePct": 0.45,
         "note": "",
-        "keywords": [
-          "vet med library",
-          "veterinary medicine library",
-          "the vet library",
-          "vet library",
-          "library at vet med",
-          "the Veterinary Medicine Library",
-          "i think Veterinary Medicine Library",
-          "the Vet Med Library",
-          "i think Vet Med Library"
+        "aliases": [
+          "library at vet med"
         ]
       },
       {
@@ -3079,19 +2158,10 @@
         "points": 85,
         "sharePct": 0.38,
         "note": "",
-        "keywords": [
-          "faes library",
-          "agriculture library",
+        "aliases": [
           "ag library",
           "food ag library",
-          "faes lib",
-          "the FAES Library",
-          "i think FAES Library",
-          "the Agriculture Library",
-          "i think Agriculture Library",
-          "Food Agricultural and Environmental Sciences Library",
-          "the Food Agricultural and Environmental Sciences Library",
-          "i think Food Agricultural and Environmental Sciences Library"
+          "faes lib"
         ]
       },
       {
@@ -3103,17 +2173,8 @@
         "points": 100,
         "sharePct": 0.2,
         "note": "",
-        "keywords": [
-          "hilandar",
-          "hilandar library",
-          "hilandar research library",
-          "slavic library",
-          "the hilandar",
-          "the Hilandar Research Library",
-          "i think Hilandar Research Library",
-          "i think Hilandar",
-          "the Hilandar Library",
-          "i think Hilandar Library"
+        "aliases": [
+          "slavic library"
         ]
       }
     ]
@@ -3152,30 +2213,12 @@
         "points": 10,
         "sharePct": 20,
         "note": "",
-        "keywords": [
-          "cross out ms",
-          "crossing out the ms",
-          "cross out the m's",
+        "aliases": [
           "x out the m",
           "letter m",
-          "crossing out ms",
           "sharpie the ms",
           "tape over the m",
-          "black out the ms",
-          "Crossing out the M",
-          "the Crossing out the M",
-          "i think Crossing out the M",
-          "the crossing out the Ms",
-          "i think crossing out the Ms",
-          "the Ms",
-          "Ms",
-          "i think the Ms",
-          "red tape",
-          "the red tape",
-          "i think red tape",
-          "taping the M",
-          "the taping the M",
-          "i think taping the M"
+          "black out the ms"
         ]
       },
       {
@@ -3185,13 +2228,9 @@
         "points": 10,
         "sharePct": 12,
         "note": "",
-        "keywords": [
-          "gold pants",
-          "the gold pants",
+        "aliases": [
           "gold pants charm",
-          "pants for beating michigan",
-          "gold pant",
-          "i think Gold Pants"
+          "pants for beating michigan"
         ]
       },
       {
@@ -3201,14 +2240,9 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "scarlet letter saturday",
+        "aliases": [
           "wear scarlet",
-          "scarlet saturday",
-          "all scarlet saturday",
-          "scarlet out",
-          "the Scarlet Letter Saturday",
-          "i think Scarlet Letter Saturday"
+          "all scarlet saturday"
         ]
       },
       {
@@ -3218,13 +2252,10 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "rivalry run",
-          "the rivalry run",
+        "aliases": [
           "rivalry 5k",
           "the 5k",
-          "michigan week run",
-          "i think Rivalry Run"
+          "michigan week run"
         ]
       },
       {
@@ -3234,14 +2265,9 @@
         "points": 60,
         "sharePct": 2,
         "note": "",
-        "keywords": [
-          "tunnel of pride",
-          "the tunnel",
-          "pride tunnel",
+        "aliases": [
           "run through the tunnel",
-          "michigan week tunnel",
-          "the Tunnel of Pride",
-          "i think Tunnel of Pride"
+          "michigan week tunnel"
         ]
       },
       {
@@ -3252,14 +2278,10 @@
         "points": 100,
         "sharePct": 0.3,
         "note": "",
-        "keywords": [
-          "blood battle",
-          "the blood battle",
+        "aliases": [
           "blood drive",
           "rivalry blood drive",
-          "versiti blood battle",
-          "i think Blood Battle",
-          "i think the Blood Battle"
+          "versiti blood battle"
         ]
       }
     ]
@@ -3285,18 +2307,9 @@
         "points": 10,
         "sharePct": 18,
         "note": "",
-        "keywords": [
-          "ohio stadium",
-          "the shoe",
-          "the horseshoe",
+        "aliases": [
           "football stadium",
-          "at the shoe",
-          "the Ohio Stadium",
-          "i think Ohio Stadium",
-          "Shoe",
-          "i think the Shoe",
-          "Horseshoe",
-          "i think the Horseshoe"
+          "at the shoe"
         ]
       },
       {
@@ -3308,15 +2321,9 @@
         "points": 10,
         "sharePct": 12,
         "note": "",
-        "keywords": [
-          "schottenstein center",
-          "the schott",
-          "schott",
+        "aliases": [
           "value city arena",
-          "at the schott",
-          "the Schottenstein Center",
-          "i think Schottenstein Center",
-          "i think the Schott"
+          "at the schott"
         ]
       },
       {
@@ -3328,16 +2335,8 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "st john arena",
-          "saint john",
-          "st john",
-          "old basketball arena",
-          "saint john arena",
-          "the St. John Arena",
-          "i think St. John Arena",
-          "the Saint John Arena",
-          "i think Saint John Arena"
+        "aliases": [
+          "old basketball arena"
         ]
       },
       {
@@ -3347,13 +2346,10 @@
         "points": 30,
         "sharePct": 4.2,
         "note": "",
-        "keywords": [
-          "rpac",
-          "the rpac",
+        "aliases": [
           "rec center",
           "the gym",
-          "recreation and physical activity center",
-          "i think RPAC"
+          "recreation and physical activity center"
         ]
       },
       {
@@ -3364,16 +2360,8 @@
         "points": 30,
         "sharePct": 3.5,
         "note": "",
-        "keywords": [
-          "jesse owens stadium",
-          "jesse owens memorial stadium",
-          "track stadium",
-          "owens stadium",
-          "the track stadium",
-          "the Jesse Owens Memorial Stadium",
-          "i think Jesse Owens Memorial Stadium",
-          "the Jesse Owens Stadium",
-          "i think Jesse Owens Stadium"
+        "aliases": [
+          "track stadium"
         ]
       },
       {
@@ -3384,15 +2372,9 @@
         "points": 60,
         "sharePct": 2,
         "note": "",
-        "keywords": [
-          "covelli",
-          "the covelli",
-          "covelli center",
+        "aliases": [
           "volleyball arena",
-          "at the covelli",
-          "the Covelli Center",
-          "i think Covelli Center",
-          "i think the Covelli"
+          "at the covelli"
         ]
       },
       {
@@ -3402,14 +2384,9 @@
         "points": 60,
         "sharePct": 1.6,
         "note": "",
-        "keywords": [
-          "bill davis stadium",
-          "bill davis",
+        "aliases": [
           "baseball stadium",
-          "the baseball field",
-          "davis stadium",
-          "the Bill Davis Stadium",
-          "i think Bill Davis Stadium"
+          "the baseball field"
         ]
       },
       {
@@ -3421,18 +2398,9 @@
         "points": 60,
         "sharePct": 1.3,
         "note": "",
-        "keywords": [
-          "woody hayes athletic center",
-          "whac",
-          "the woody",
+        "aliases": [
           "woody facility",
-          "practice facility",
-          "the Woody Hayes Athletic Center",
-          "i think Woody Hayes Athletic Center",
-          "the WHAC",
-          "i think WHAC",
-          "Woody",
-          "i think the Woody"
+          "practice facility"
         ]
       },
       {
@@ -3444,16 +2412,8 @@
         "points": 85,
         "sharePct": 0.7,
         "note": "",
-        "keywords": [
-          "scarlet course",
-          "the scarlet course",
-          "ohio state golf club",
-          "golf course",
-          "the scarlet",
-          "the Ohio State Golf Club",
-          "i think Ohio State Golf Club",
-          "i think the Scarlet course",
-          "i think Scarlet course"
+        "aliases": [
+          "golf course"
         ]
       },
       {
@@ -3465,18 +2425,9 @@
         "points": 100,
         "sharePct": 0.25,
         "note": "",
-        "keywords": [
-          "mccorkle",
-          "the aquatic pavilion",
+        "aliases": [
           "mccorkle pool",
-          "the pool",
-          "aquatic pavilion",
-          "McCorkle Aquatic Pavilion",
-          "the McCorkle Aquatic Pavilion",
-          "i think McCorkle Aquatic Pavilion",
-          "the McCorkle",
-          "i think McCorkle",
-          "i think the Aquatic Pavilion"
+          "the pool"
         ]
       }
     ]
@@ -3501,12 +2452,8 @@
         "points": 10,
         "sharePct": 16,
         "note": "",
-        "keywords": [
-          "buckid",
-          "my buckid",
-          "student id",
-          "the buck id",
-          "i think BuckID"
+        "aliases": [
+          "student id"
         ]
       },
       {
@@ -3518,14 +2465,8 @@
         "points": 10,
         "sharePct": 14,
         "note": "",
-        "keywords": [
-          "o h i o",
-          "ohio chant",
-          "the ohio chant",
-          "spell ohio",
-          "the O-H-I-O",
-          "i think O-H-I-O",
-          "i think OHIO chant"
+        "aliases": [
+          "spell ohio"
         ]
       },
       {
@@ -3535,14 +2476,8 @@
         "points": 10,
         "sharePct": 10,
         "note": "",
-        "keywords": [
-          "go bucks",
-          "bucks",
-          "go buck",
-          "lets go bucks",
-          "yeah go bucks",
-          "the Go Bucks",
-          "i think Go Bucks"
+        "aliases": [
+          "lets go bucks"
         ]
       },
       {
@@ -3552,13 +2487,9 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "oval beach",
-          "the oval beach",
+        "aliases": [
           "tanning on the oval",
-          "beach",
-          "oval tanning",
-          "i think Oval Beach"
+          "oval tanning"
         ]
       },
       {
@@ -3570,17 +2501,8 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "34 chitt",
-          "34 chittenden",
-          "thirty four chitt",
-          "chitt house",
-          "the 34 chitt",
-          "i think 34 Chitt",
-          "the 34 Chittenden",
-          "i think 34 Chittenden",
-          "the thirty four chitt",
-          "i think thirty four chitt"
+        "aliases": [
+          "chitt house"
         ]
       },
       {
@@ -3590,18 +2512,7 @@
         ],
         "points": 30,
         "sharePct": 3.4,
-        "note": "",
-        "keywords": [
-          "tbdbitl",
-          "best damn band",
-          "the best damn band in the land",
-          "the band",
-          "damn band",
-          "the TBDBITL",
-          "i think TBDBITL",
-          "Best Damn Band in the Land",
-          "i think The Best Damn Band in the Land"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -3611,14 +2522,10 @@
         "points": 60,
         "sharePct": 1.8,
         "note": "",
-        "keywords": [
-          "the lantern",
-          "lantern",
+        "aliases": [
           "student paper",
           "the lantern paper",
-          "read the lantern",
-          "i think the Lantern",
-          "i think Lantern"
+          "read the lantern"
         ]
       },
       {
@@ -3628,13 +2535,9 @@
         "points": 85,
         "sharePct": 0.6,
         "note": "",
-        "keywords": [
-          "buckeye nuthouse",
-          "nuthouse",
+        "aliases": [
           "the nut house",
-          "student section nuthouse",
-          "the Buckeye Nuthouse",
-          "i think Buckeye Nuthouse"
+          "student section nuthouse"
         ]
       },
       {
@@ -3645,14 +2548,9 @@
         "points": 100,
         "sharePct": 0.22,
         "note": "",
-        "keywords": [
-          "afro duck",
-          "the afro duck",
+        "aliases": [
           "mirror lake duck",
-          "the duck",
-          "crested duck",
-          "i think Afro Duck",
-          "i think the Afro Duck"
+          "crested duck"
         ]
       }
     ]
@@ -3689,34 +2587,24 @@
         "points": 10,
         "sharePct": 18,
         "note": "",
-        "keywords": [
-          "2014",
+        "aliases": [
           "twenty fourteen",
           "2014 season",
           "the 2014 title",
-          "cardale year",
-          "the 2014",
-          "i think 2014"
+          "cardale year"
         ]
       },
       {
         "names": [
-          "2024",
-          "2025"
+          "2024"
         ],
         "points": 10,
         "sharePct": 14,
         "note": "",
-        "keywords": [
-          "2024",
-          "2025",
+        "aliases": [
           "twenty twenty four",
           "the 2024 title",
-          "last title 2024",
-          "the 2024",
-          "i think 2024",
-          "the 2025",
-          "i think 2025"
+          "last title 2024"
         ]
       },
       {
@@ -3726,14 +2614,11 @@
         "points": 10,
         "sharePct": 11,
         "note": "",
-        "keywords": [
-          "2002",
+        "aliases": [
           "twenty oh two",
           "the 2002 title",
           "tressel 2002",
-          "2002 national title",
-          "the 2002",
-          "i think 2002"
+          "2002 national title"
         ]
       },
       {
@@ -3743,14 +2628,11 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "1968",
+        "aliases": [
           "nineteen sixty eight",
           "the 1968 title",
           "68 title",
-          "woody 1968",
-          "the 1968",
-          "i think 1968"
+          "woody 1968"
         ]
       },
       {
@@ -3760,14 +2642,11 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "1970",
+        "aliases": [
           "nineteen seventy",
           "the 1970 title",
           "70 title",
-          "woody 1970",
-          "the 1970",
-          "i think 1970"
+          "woody 1970"
         ]
       },
       {
@@ -3777,14 +2656,11 @@
         "points": 60,
         "sharePct": 2,
         "note": "",
-        "keywords": [
-          "1954",
+        "aliases": [
           "nineteen fifty four",
           "the 1954 title",
           "54 title",
-          "woody 1954",
-          "the 1954",
-          "i think 1954"
+          "woody 1954"
         ]
       },
       {
@@ -3794,14 +2670,11 @@
         "points": 60,
         "sharePct": 1.5,
         "note": "",
-        "keywords": [
-          "1957",
+        "aliases": [
           "nineteen fifty seven",
           "the 1957 title",
           "57 title",
-          "woody 1957",
-          "the 1957",
-          "i think 1957"
+          "woody 1957"
         ]
       },
       {
@@ -3811,14 +2684,11 @@
         "points": 85,
         "sharePct": 0.7,
         "note": "",
-        "keywords": [
-          "1961",
+        "aliases": [
           "nineteen sixty one",
           "the 1961 title",
           "61 title",
-          "woody 1961",
-          "the 1961",
-          "i think 1961"
+          "woody 1961"
         ]
       },
       {
@@ -3828,14 +2698,11 @@
         "points": 100,
         "sharePct": 0.25,
         "note": "",
-        "keywords": [
-          "1942",
+        "aliases": [
           "nineteen forty two",
           "the 1942 title",
           "paul brown year",
-          "42 title",
-          "the 1942",
-          "i think 1942"
+          "42 title"
         ]
       }
     ]
@@ -3876,16 +2743,8 @@
         "points": 10,
         "sharePct": 14,
         "note": "",
-        "keywords": [
-          "engineering",
-          "college of engineering",
-          "the engineering college",
-          "osu engineering",
-          "engineers",
-          "the College of Engineering",
-          "i think College of Engineering",
-          "the Engineering",
-          "i think Engineering"
+        "aliases": [
+          "osu engineering"
         ]
       },
       {
@@ -3897,21 +2756,7 @@
         ],
         "points": 10,
         "sharePct": 11,
-        "note": "",
-        "keywords": [
-          "arts and sciences",
-          "asc",
-          "arts & sciences",
-          "college of arts and sciences",
-          "the asc",
-          "the College of Arts and Sciences",
-          "i think College of Arts and Sciences",
-          "the Arts and Sciences",
-          "i think Arts and Sciences",
-          "the Arts & Sciences",
-          "i think Arts & Sciences",
-          "i think ASC"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -3922,22 +2767,7 @@
         ],
         "points": 10,
         "sharePct": 9,
-        "note": "",
-        "keywords": [
-          "fisher",
-          "college of business",
-          "business school",
-          "fisher college",
-          "the business school",
-          "Fisher College of Business",
-          "the Fisher College of Business",
-          "i think Fisher College of Business",
-          "the Fisher",
-          "i think Fisher",
-          "the College of Business",
-          "i think College of Business",
-          "i think Business School"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -3948,17 +2778,8 @@
         "points": 30,
         "sharePct": 4.5,
         "note": "",
-        "keywords": [
-          "medicine",
-          "med school",
-          "college of medicine",
-          "the med school",
-          "osu med",
-          "the College of Medicine",
-          "i think College of Medicine",
-          "the Medicine",
-          "i think Medicine",
-          "i think Med School"
+        "aliases": [
+          "osu med"
         ]
       },
       {
@@ -3969,16 +2790,9 @@
         "points": 30,
         "sharePct": 3.8,
         "note": "",
-        "keywords": [
-          "nursing",
-          "college of nursing",
+        "aliases": [
           "the nursing school",
-          "nursing college",
-          "osu nursing",
-          "the College of Nursing",
-          "i think College of Nursing",
-          "the Nursing",
-          "i think Nursing"
+          "osu nursing"
         ]
       },
       {
@@ -3991,21 +2805,9 @@
         "points": 30,
         "sharePct": 3.2,
         "note": "",
-        "keywords": [
-          "faes",
-          "college of ag",
-          "agriculture",
+        "aliases": [
           "ag school",
-          "food ag and environmental",
-          "College of Food, Agricultural, and Environmental Sciences",
-          "the College of Food, Agricultural, and Environmental Sciences",
-          "i think College of Food, Agricultural, and Environmental Sciences",
-          "the FAES",
-          "i think FAES",
-          "the College of Ag",
-          "i think College of Ag",
-          "the Agriculture",
-          "i think Agriculture"
+          "food ag and environmental"
         ]
       },
       {
@@ -4017,19 +2819,9 @@
         "points": 30,
         "sharePct": 2.8,
         "note": "",
-        "keywords": [
-          "glenn college",
-          "public affairs",
-          "john glenn college",
+        "aliases": [
           "glenn school",
-          "public policy glenn",
-          "John Glenn College of Public Affairs",
-          "the John Glenn College of Public Affairs",
-          "i think John Glenn College of Public Affairs",
-          "the Glenn College",
-          "i think Glenn College",
-          "the Public Affairs",
-          "i think Public Affairs"
+          "public policy glenn"
         ]
       },
       {
@@ -4041,22 +2833,7 @@
         ],
         "points": 60,
         "sharePct": 1.6,
-        "note": "",
-        "keywords": [
-          "moritz",
-          "law school",
-          "college of law",
-          "moritz law",
-          "the law school",
-          "Moritz College of Law",
-          "the Moritz College of Law",
-          "i think Moritz College of Law",
-          "the Moritz",
-          "i think Moritz",
-          "the College of Law",
-          "i think College of Law",
-          "i think Law School"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -4067,22 +2844,7 @@
         ],
         "points": 60,
         "sharePct": 1.3,
-        "note": "",
-        "keywords": [
-          "ehe",
-          "college of education",
-          "education",
-          "human ecology",
-          "the ehe",
-          "College of Education and Human Ecology",
-          "the College of Education and Human Ecology",
-          "i think College of Education and Human Ecology",
-          "i think EHE",
-          "the College of Education",
-          "i think College of Education",
-          "the Education",
-          "i think Education"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -4092,16 +2854,10 @@
         "points": 60,
         "sharePct": 1.1,
         "note": "",
-        "keywords": [
-          "pharmacy",
-          "college of pharmacy",
+        "aliases": [
           "the pharmacy school",
           "pharm school",
-          "osu pharmacy",
-          "the College of Pharmacy",
-          "i think College of Pharmacy",
-          "the Pharmacy",
-          "i think Pharmacy"
+          "osu pharmacy"
         ]
       },
       {
@@ -4112,16 +2868,9 @@
         "points": 60,
         "sharePct": 1.0,
         "note": "",
-        "keywords": [
-          "public health",
-          "college of public health",
-          "the public health college",
+        "aliases": [
           "cph",
-          "osu public health",
-          "the College of Public Health",
-          "i think College of Public Health",
-          "the Public Health",
-          "i think Public Health"
+          "osu public health"
         ]
       },
       {
@@ -4132,16 +2881,9 @@
         "points": 85,
         "sharePct": 0.6,
         "note": "",
-        "keywords": [
-          "dentistry",
-          "college of dentistry",
+        "aliases": [
           "dental school",
-          "the dental school",
-          "osu dentistry",
-          "the College of Dentistry",
-          "i think College of Dentistry",
-          "the Dentistry",
-          "i think Dentistry"
+          "osu dentistry"
         ]
       },
       {
@@ -4152,16 +2894,9 @@
         "points": 85,
         "sharePct": 0.5,
         "note": "",
-        "keywords": [
-          "social work",
-          "college of social work",
-          "the social work college",
+        "aliases": [
           "social work school",
-          "osu social work",
-          "the College of Social Work",
-          "i think College of Social Work",
-          "the Social Work",
-          "i think Social Work"
+          "osu social work"
         ]
       },
       {
@@ -4171,13 +2906,9 @@
         "points": 85,
         "sharePct": 0.4,
         "note": "",
-        "keywords": [
-          "graduate school",
-          "the graduate school",
+        "aliases": [
           "grad school",
-          "the grad school",
-          "osu graduate school",
-          "i think Graduate School"
+          "osu graduate school"
         ]
       },
       {
@@ -4188,16 +2919,10 @@
         "points": 85,
         "sharePct": 0.35,
         "note": "",
-        "keywords": [
-          "optometry",
-          "college of optometry",
+        "aliases": [
           "the optometry school",
           "eye school",
-          "osu optometry",
-          "the College of Optometry",
-          "i think College of Optometry",
-          "the Optometry",
-          "i think Optometry"
+          "osu optometry"
         ]
       },
       {
@@ -4210,20 +2935,8 @@
         "points": 100,
         "sharePct": 0.2,
         "note": "",
-        "keywords": [
-          "vet med",
-          "veterinary medicine",
-          "cvm",
-          "the vet school",
-          "college of veterinary medicine",
-          "the College of Veterinary Medicine",
-          "i think College of Veterinary Medicine",
-          "the Vet Med",
-          "i think Vet Med",
-          "the Veterinary Medicine",
-          "i think Veterinary Medicine",
-          "the CVM",
-          "i think CVM"
+        "aliases": [
+          "the vet school"
         ]
       }
     ]
@@ -4248,12 +2961,9 @@
         "points": 10,
         "sharePct": 16,
         "note": "",
-        "keywords": [
-          "block o",
-          "the block o",
+        "aliases": [
           "student section block o",
-          "i think Block O",
-          "yeah Block O"
+          "blocko"
         ]
       },
       {
@@ -4266,20 +2976,8 @@
         "points": 10,
         "sharePct": 12,
         "note": "",
-        "keywords": [
-          "tbdbitl",
-          "the marching band",
-          "ohio state marching band",
-          "the band",
-          "best damn band",
-          "the TBDBITL",
-          "i think TBDBITL",
-          "marching band",
-          "i think the marching band",
-          "the Ohio State Marching Band",
-          "i think Ohio State Marching Band",
-          "band",
-          "i think the band"
+        "aliases": [
+          "best damn band"
         ]
       },
       {
@@ -4291,15 +2989,8 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "ohio staters",
-          "ohio staters inc",
-          "staters",
-          "osi",
-          "the ohio staters",
-          "i think Ohio Staters",
-          "the Ohio Staters Inc",
-          "i think Ohio Staters Inc"
+        "aliases": [
+          "osi"
         ]
       },
       {
@@ -4310,15 +3001,8 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "usg",
-          "undergraduate student government",
-          "student government",
-          "the usg",
-          "undergrad student gov",
-          "the Undergraduate Student Government",
-          "i think Undergraduate Student Government",
-          "i think USG"
+        "aliases": [
+          "undergrad student gov"
         ]
       },
       {
@@ -4328,17 +3012,7 @@
         ],
         "points": 30,
         "sharePct": 3.2,
-        "note": "",
-        "keywords": [
-          "ouab",
-          "ohio union activities board",
-          "activities board",
-          "the ouab",
-          "union activities board",
-          "i think OUAB",
-          "the Ohio Union Activities Board",
-          "i think Ohio Union Activities Board"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -4348,15 +3022,9 @@
         "points": 60,
         "sharePct": 1.8,
         "note": "",
-        "keywords": [
-          "alpha phi omega",
-          "apo",
-          "the apo",
+        "aliases": [
           "service fraternity apo",
-          "alpha phi o",
-          "the Alpha Phi Omega",
-          "i think Alpha Phi Omega",
-          "i think APO"
+          "alpha phi o"
         ]
       },
       {
@@ -4368,16 +3036,8 @@
         "points": 60,
         "sharePct": 1.4,
         "note": "",
-        "keywords": [
-          "glee club",
-          "the glee club",
-          "mens glee club",
-          "men's glee",
-          "ohio state glee club",
-          "the Men's Glee Club",
-          "i think Men's Glee Club",
-          "i think Glee Club",
-          "i think the Glee Club"
+        "aliases": [
+          "ohio state glee club"
         ]
       },
       {
@@ -4388,12 +3048,9 @@
         "points": 60,
         "sharePct": 1.2,
         "note": "",
-        "keywords": [
-          "nuthouse",
-          "the nuthouse",
-          "student section nuthouse",
-          "i think the NutHouse",
-          "i think NutHouse"
+        "aliases": [
+          "nut house",
+          "student section nuthouse"
         ]
       },
       {
@@ -4403,14 +3060,9 @@
         "points": 60,
         "sharePct": 1.0,
         "note": "",
-        "keywords": [
-          "buckeye sluggers",
-          "the sluggers",
+        "aliases": [
           "baseball student section",
-          "sluggers",
-          "sluggers section",
-          "the Buckeye Sluggers",
-          "i think Buckeye Sluggers"
+          "sluggers section"
         ]
       },
       {
@@ -4421,16 +3073,8 @@
         "points": 85,
         "sharePct": 0.6,
         "note": "",
-        "keywords": [
-          "bucket and dipper",
-          "bucket & dipper",
-          "the bucket",
-          "bucket honorary",
-          "dipper",
-          "the Bucket and Dipper",
-          "i think Bucket and Dipper",
-          "the Bucket & Dipper",
-          "i think Bucket & Dipper"
+        "aliases": [
+          "bucket honorary"
         ]
       },
       {
@@ -4440,17 +3084,7 @@
         ],
         "points": 85,
         "sharePct": 0.45,
-        "note": "",
-        "keywords": [
-          "sphinx",
-          "sphinx senior honorary",
-          "the sphinx",
-          "sphinx honorary",
-          "senior sphinx",
-          "i think Sphinx",
-          "the Sphinx Senior Honorary",
-          "i think Sphinx Senior Honorary"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -4459,13 +3093,10 @@
         "points": 85,
         "sharePct": 0.35,
         "note": "",
-        "keywords": [
-          "romophos",
-          "the romophos",
+        "aliases": [
           "romophos honorary",
           "junior honorary romophos",
-          "romophos society",
-          "i think Romophos"
+          "romophos society"
         ]
       },
       {
@@ -4476,15 +3107,9 @@
         "points": 100,
         "sharePct": 0.2,
         "note": "",
-        "keywords": [
-          "scarlet mask",
-          "scarlet mask club",
-          "the scarlet mask",
+        "aliases": [
           "comedy club scarlet mask",
-          "thurber scarlet mask",
-          "i think Scarlet Mask",
-          "the Scarlet Mask Club",
-          "i think Scarlet Mask Club"
+          "thurber scarlet mask"
         ]
       }
     ]
@@ -4509,16 +3134,10 @@
         "points": 10,
         "sharePct": 16,
         "note": "",
-        "keywords": [
-          "orton hall",
-          "orton",
+        "aliases": [
           "haunted orton",
           "orton ghost",
-          "the orton building",
-          "the Orton Hall",
-          "i think Orton Hall",
-          "the Orton",
-          "i think Orton"
+          "the orton building"
         ]
       },
       {
@@ -4529,16 +3148,10 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "ohio union",
-          "the union",
+        "aliases": [
           "haunted union",
           "union ghost",
-          "the student union",
-          "the Ohio Union",
-          "i think Ohio Union",
-          "Union",
-          "i think the Union"
+          "the student union"
         ]
       },
       {
@@ -4549,16 +3162,10 @@
         "points": 30,
         "sharePct": 4.2,
         "note": "",
-        "keywords": [
-          "thompson",
-          "thompson library",
+        "aliases": [
           "haunted thompson",
           "library ghost",
-          "main library ghost",
-          "the Thompson Library",
-          "i think Thompson Library",
-          "the Thompson",
-          "i think Thompson"
+          "main library ghost"
         ]
       },
       {
@@ -4569,16 +3176,10 @@
         "points": 30,
         "sharePct": 3.6,
         "note": "",
-        "keywords": [
-          "hayes hall",
-          "hayes",
+        "aliases": [
           "whispering hayes",
           "haunted hayes",
-          "the hayes building",
-          "the Hayes Hall",
-          "i think Hayes Hall",
-          "the Hayes",
-          "i think Hayes"
+          "the hayes building"
         ]
       },
       {
@@ -4589,15 +3190,9 @@
         "points": 30,
         "sharePct": 3,
         "note": "",
-        "keywords": [
-          "pomerene",
-          "pomerene hall",
+        "aliases": [
           "haunted pomerene",
-          "the pomerene",
-          "pomerene ghost",
-          "the Pomerene Hall",
-          "i think Pomerene Hall",
-          "i think Pomerene"
+          "pomerene ghost"
         ]
       },
       {
@@ -4608,15 +3203,9 @@
         "points": 60,
         "sharePct": 1.8,
         "note": "",
-        "keywords": [
-          "denney",
-          "denney hall",
+        "aliases": [
           "haunted denney",
-          "the denney",
-          "english denney",
-          "the Denney Hall",
-          "i think Denney Hall",
-          "i think Denney"
+          "english denney"
         ]
       },
       {
@@ -4627,15 +3216,9 @@
         "points": 60,
         "sharePct": 1.5,
         "note": "",
-        "keywords": [
-          "derby",
-          "derby hall",
+        "aliases": [
           "haunted derby",
-          "the derby",
-          "derby ghost",
-          "the Derby Hall",
-          "i think Derby Hall",
-          "i think Derby"
+          "derby ghost"
         ]
       },
       {
@@ -4646,15 +3229,9 @@
         "points": 60,
         "sharePct": 1.3,
         "note": "",
-        "keywords": [
-          "hopkins",
-          "hopkins hall",
+        "aliases": [
           "haunted hopkins",
-          "the hopkins",
-          "art hopkins",
-          "the Hopkins Hall",
-          "i think Hopkins Hall",
-          "i think Hopkins"
+          "art hopkins"
         ]
       },
       {
@@ -4665,15 +3242,9 @@
         "points": 60,
         "sharePct": 1.1,
         "note": "",
-        "keywords": [
-          "oxley",
-          "oxley hall",
+        "aliases": [
           "haunted oxley",
-          "the oxley",
-          "oxley ghost",
-          "the Oxley Hall",
-          "i think Oxley Hall",
-          "i think Oxley"
+          "oxley ghost"
         ]
       },
       {
@@ -4684,15 +3255,9 @@
         "points": 60,
         "sharePct": 0.9,
         "note": "",
-        "keywords": [
-          "morrill",
-          "morrill tower",
+        "aliases": [
           "haunted morrill",
-          "the morrill tower",
-          "morrill ghost",
-          "i think Morrill Tower",
-          "the Morrill",
-          "i think Morrill"
+          "morrill ghost"
         ]
       },
       {
@@ -4704,17 +3269,8 @@
         "points": 85,
         "sharePct": 0.55,
         "note": "",
-        "keywords": [
-          "mendenhall",
-          "mendenhall lab",
-          "mendenhall laboratory",
-          "haunted mendenhall",
-          "the mendenhall",
-          "the Mendenhall Laboratory",
-          "i think Mendenhall Laboratory",
-          "i think Mendenhall",
-          "the Mendenhall Lab",
-          "i think Mendenhall Lab"
+        "aliases": [
+          "haunted mendenhall"
         ]
       },
       {
@@ -4725,15 +3281,9 @@
         "points": 85,
         "sharePct": 0.42,
         "note": "",
-        "keywords": [
-          "mack",
-          "mack hall",
+        "aliases": [
           "haunted mack",
-          "the mack",
-          "mack ghost",
-          "the Mack Hall",
-          "i think Mack Hall",
-          "i think Mack"
+          "mack ghost"
         ]
       },
       {
@@ -4744,15 +3294,9 @@
         "points": 85,
         "sharePct": 0.34,
         "note": "",
-        "keywords": [
-          "rhodes",
-          "rhodes hall",
+        "aliases": [
           "haunted rhodes",
-          "the rhodes",
-          "rhodes ghost",
-          "the Rhodes Hall",
-          "i think Rhodes Hall",
-          "i think Rhodes"
+          "rhodes ghost"
         ]
       },
       {
@@ -4763,15 +3307,9 @@
         "points": 100,
         "sharePct": 0.18,
         "note": "",
-        "keywords": [
-          "bricker",
-          "bricker hall",
-          "the bricker",
+        "aliases": [
           "trustee ghost",
-          "bricker ghost",
-          "the Bricker Hall",
-          "i think Bricker Hall",
-          "i think Bricker"
+          "bricker ghost"
         ]
       }
     ]
@@ -4795,13 +3333,10 @@
         "points": 10,
         "sharePct": 14,
         "note": "",
-        "keywords": [
-          "teflon",
-          "the teflon",
+        "aliases": [
           "nonstick coating",
           "plunkett teflon",
-          "invented teflon",
-          "i think Teflon"
+          "invented teflon"
         ]
       },
       {
@@ -4811,13 +3346,10 @@
         "points": 10,
         "sharePct": 10,
         "note": "",
-        "keywords": [
-          "windex",
-          "the windex",
+        "aliases": [
           "glass cleaner",
           "invented windex",
-          "blue glass cleaner",
-          "i think Windex"
+          "blue glass cleaner"
         ]
       },
       {
@@ -4828,14 +3360,9 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "the jeep",
-          "jeep",
-          "a jeep",
+        "aliases": [
           "the military jeep",
-          "invented the jeep",
-          "i think the Jeep",
-          "i think Jeep"
+          "invented the jeep"
         ]
       },
       {
@@ -4847,16 +3374,9 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "drumstick",
-          "the drumstick",
-          "ice cream drumstick",
+        "aliases": [
           "the ice cream cone",
-          "chocolate drumstick",
-          "i think the Drumstick",
-          "i think Drumstick",
-          "the ice cream drumstick",
-          "i think ice cream drumstick"
+          "chocolate drumstick"
         ]
       },
       {
@@ -4866,13 +3386,10 @@
         "points": 60,
         "sharePct": 2,
         "note": "",
-        "keywords": [
-          "buckeye bullet",
-          "the buckeye bullet",
+        "aliases": [
           "electric car bullet",
           "land speed buckeye",
-          "bullet car",
-          "i think Buckeye Bullet"
+          "bullet car"
         ]
       },
       {
@@ -4884,18 +3401,9 @@
         "points": 100,
         "sharePct": 0.3,
         "note": "",
-        "keywords": [
-          "huffman coding",
-          "huffman code",
-          "huffman",
+        "aliases": [
           "the compression algorithm",
-          "huffman algorithm",
-          "the Huffman coding",
-          "i think Huffman coding",
-          "the Huffman code",
-          "i think Huffman code",
-          "the Huffman",
-          "i think Huffman"
+          "huffman algorithm"
         ]
       }
     ]
@@ -4920,16 +3428,10 @@
         "points": 10,
         "sharePct": 16,
         "note": "",
-        "keywords": [
-          "math 1151",
-          "1151",
+        "aliases": [
           "calc 1",
           "calculus 1151",
-          "the calc class",
-          "the Math 1151",
-          "i think Math 1151",
-          "the 1151",
-          "i think 1151"
+          "the calc class"
         ]
       },
       {
@@ -4940,16 +3442,10 @@
         "points": 10,
         "sharePct": 13,
         "note": "",
-        "keywords": [
-          "math 1172",
-          "1172",
+        "aliases": [
           "calc 2",
           "engineering calc",
-          "1172 calc",
-          "the Math 1172",
-          "i think Math 1172",
-          "the 1172",
-          "i think 1172"
+          "1172 calc"
         ]
       },
       {
@@ -4960,16 +3456,10 @@
         "points": 10,
         "sharePct": 10,
         "note": "",
-        "keywords": [
-          "physics 1250",
-          "1250",
+        "aliases": [
           "physics 1",
           "mechanics 1250",
-          "the physics weedout",
-          "the Physics 1250",
-          "i think Physics 1250",
-          "the 1250",
-          "i think 1250"
+          "the physics weedout"
         ]
       },
       {
@@ -4981,17 +3471,8 @@
         "points": 15,
         "sharePct": 7,
         "note": "",
-        "keywords": [
-          "engr 1181",
-          "engineering 1181",
-          "1181",
-          "fundamentals of engineering",
-          "the 1181",
-          "the ENGR 1181",
-          "i think ENGR 1181",
-          "the Engineering 1181",
-          "i think Engineering 1181",
-          "i think 1181"
+        "aliases": [
+          "fundamentals of engineering"
         ]
       },
       {
@@ -5002,16 +3483,9 @@
         "points": 30,
         "sharePct": 4.5,
         "note": "",
-        "keywords": [
-          "chem 1210",
-          "chemistry 1210",
-          "1210",
+        "aliases": [
           "gen chem",
-          "general chemistry 1210",
-          "the Chem 1210",
-          "i think Chem 1210",
-          "the Chemistry 1210",
-          "i think Chemistry 1210"
+          "general chemistry 1210"
         ]
       },
       {
@@ -5022,16 +3496,10 @@
         "points": 30,
         "sharePct": 3.8,
         "note": "",
-        "keywords": [
-          "physics 1251",
-          "1251",
+        "aliases": [
           "physics 2",
           "e and m 1251",
-          "the second physics",
-          "the Physics 1251",
-          "i think Physics 1251",
-          "the 1251",
-          "i think 1251"
+          "the second physics"
         ]
       },
       {
@@ -5043,18 +3511,8 @@
         "points": 30,
         "sharePct": 3.2,
         "note": "",
-        "keywords": [
-          "cse 2221",
-          "software 1",
-          "software i",
-          "2221",
-          "the java class",
-          "the CSE 2221",
-          "i think CSE 2221",
-          "the Software I",
-          "i think Software I",
-          "the Software 1",
-          "i think Software 1"
+        "aliases": [
+          "the java class"
         ]
       },
       {
@@ -5065,16 +3523,9 @@
         "points": 60,
         "sharePct": 1.8,
         "note": "",
-        "keywords": [
-          "chem 1220",
-          "chemistry 1220",
-          "1220",
+        "aliases": [
           "gen chem 2",
-          "second chemistry",
-          "the Chem 1220",
-          "i think Chem 1220",
-          "the Chemistry 1220",
-          "i think Chemistry 1220"
+          "second chemistry"
         ]
       },
       {
@@ -5086,18 +3537,8 @@
         "points": 60,
         "sharePct": 1.4,
         "note": "",
-        "keywords": [
-          "cse 2231",
-          "software 2",
-          "software ii",
-          "2231",
-          "software sequence 2",
-          "the CSE 2231",
-          "i think CSE 2231",
-          "the Software II",
-          "i think Software II",
-          "the Software 2",
-          "i think Software 2"
+        "aliases": [
+          "software sequence 2"
         ]
       },
       {
@@ -5109,18 +3550,8 @@
         "points": 60,
         "sharePct": 1.2,
         "note": "",
-        "keywords": [
-          "cse 2321",
-          "foundations 1",
-          "foundations i",
-          "2321",
-          "discrete math cse",
-          "the CSE 2321",
-          "i think CSE 2321",
-          "the Foundations I",
-          "i think Foundations I",
-          "the Foundations 1",
-          "i think Foundations 1"
+        "aliases": [
+          "discrete math cse"
         ]
       },
       {
@@ -5132,18 +3563,8 @@
         "points": 85,
         "sharePct": 0.6,
         "note": "",
-        "keywords": [
-          "cse 2421",
-          "systems 1",
-          "systems i",
-          "2421",
-          "the c class",
-          "the CSE 2421",
-          "i think CSE 2421",
-          "the Systems I",
-          "i think Systems I",
-          "the Systems 1",
-          "i think Systems 1"
+        "aliases": [
+          "the c class"
         ]
       },
       {
@@ -5155,18 +3576,8 @@
         "points": 85,
         "sharePct": 0.45,
         "note": "",
-        "keywords": [
-          "cse 2331",
-          "foundations 2",
-          "foundations ii",
-          "2331",
-          "foundations sequence",
-          "the CSE 2331",
-          "i think CSE 2331",
-          "the Foundations II",
-          "i think Foundations II",
-          "the Foundations 2",
-          "i think Foundations 2"
+        "aliases": [
+          "foundations sequence"
         ]
       },
       {
@@ -5177,16 +3588,9 @@
         "points": 100,
         "sharePct": 0.22,
         "note": "",
-        "keywords": [
-          "chem 1250",
-          "chemistry 1250",
-          "1250 chem",
+        "aliases": [
           "the compressed chem",
-          "engineering chemistry",
-          "the Chem 1250",
-          "i think Chem 1250",
-          "the Chemistry 1250",
-          "i think Chemistry 1250"
+          "engineering chemistry"
         ]
       }
     ]
@@ -5218,16 +3622,9 @@
         "points": 10,
         "sharePct": 28,
         "note": "",
-        "keywords": [
-          "brutus",
-          "brutus buckeye",
+        "aliases": [
           "the buckeye mascot",
-          "brutus the buckeye",
-          "our mascot brutus",
-          "the Brutus",
-          "i think Brutus",
-          "the Brutus Buckeye",
-          "i think Brutus Buckeye"
+          "our mascot brutus"
         ]
       },
       {
@@ -5240,20 +3637,8 @@
         "points": 30,
         "sharePct": 6,
         "note": "",
-        "keywords": [
-          "a buck",
-          "a deer",
-          "buck deer",
-          "a buck deer",
-          "the deer idea",
-          "the a buck",
-          "i think a buck",
-          "the a deer",
-          "i think a deer",
-          "the buck deer",
-          "i think buck deer",
-          "the a buck deer",
-          "i think a buck deer"
+        "aliases": [
+          "the deer idea"
         ]
       },
       {
@@ -5264,15 +3649,9 @@
         "points": 60,
         "sharePct": 2,
         "note": "",
-        "keywords": [
-          "a ram",
-          "ram",
-          "the ram",
+        "aliases": [
           "ram mascot",
-          "they considered a ram",
-          "the a ram",
-          "i think a ram",
-          "i think ram"
+          "they considered a ram"
         ]
       },
       {
@@ -5283,15 +3662,9 @@
         "points": 60,
         "sharePct": 1.5,
         "note": "",
-        "keywords": [
-          "an elk",
-          "elk",
-          "the elk",
+        "aliases": [
           "elk mascot",
-          "they considered an elk",
-          "the an elk",
-          "i think an elk",
-          "i think elk"
+          "they considered an elk"
         ]
       },
       {
@@ -5302,15 +3675,9 @@
         "points": 60,
         "sharePct": 1.2,
         "note": "",
-        "keywords": [
-          "a moose",
-          "moose",
-          "the moose",
+        "aliases": [
           "moose mascot",
-          "they considered a moose",
-          "the a moose",
-          "i think a moose",
-          "i think moose"
+          "they considered a moose"
         ]
       },
       {
@@ -5322,18 +3689,9 @@
         "points": 100,
         "sharePct": 0.25,
         "note": "",
-        "keywords": [
-          "chris",
-          "chris the dog",
-          "the police dog",
+        "aliases": [
           "the german shepherd",
-          "cheerleader dog chris",
-          "the Chris",
-          "i think Chris",
-          "the Chris the dog",
-          "i think Chris the dog",
-          "police dog",
-          "i think the police dog"
+          "cheerleader dog chris"
         ]
       }
     ]
@@ -5375,21 +3733,9 @@
         "points": 10,
         "sharePct": 16,
         "note": "",
-        "keywords": [
-          "gordon gee",
-          "gee",
-          "e gordon gee",
+        "aliases": [
           "bow tie gee",
-          "president gee",
-          "the Gordon Gee",
-          "i think Gordon Gee",
-          "the E. Gordon Gee",
-          "i think E. Gordon Gee",
-          "the Gee",
-          "i think Gee",
-          "Elwood Gordon Gee",
-          "the Elwood Gordon Gee",
-          "i think Elwood Gordon Gee"
+          "president gee"
         ]
       },
       {
@@ -5401,18 +3747,9 @@
         "points": 10,
         "sharePct": 11,
         "note": "",
-        "keywords": [
-          "michael drake",
-          "drake",
-          "michael v drake",
+        "aliases": [
           "president drake",
-          "drake the president",
-          "the Michael Drake",
-          "i think Michael Drake",
-          "the Drake",
-          "i think Drake",
-          "the Michael V. Drake",
-          "i think Michael V. Drake"
+          "drake the president"
         ]
       },
       {
@@ -5424,18 +3761,9 @@
         "points": 15,
         "sharePct": 7,
         "note": "",
-        "keywords": [
-          "kristina johnson",
-          "johnson",
+        "aliases": [
           "president johnson",
-          "kristina m johnson",
-          "dr johnson",
-          "the Kristina Johnson",
-          "i think Kristina Johnson",
-          "the Kristina M. Johnson",
-          "i think Kristina M. Johnson",
-          "the Johnson",
-          "i think Johnson"
+          "dr johnson"
         ]
       },
       {
@@ -5447,18 +3775,9 @@
         "points": 30,
         "sharePct": 4.5,
         "note": "",
-        "keywords": [
-          "ted carter",
-          "carter",
-          "walter ted carter",
+        "aliases": [
           "president carter",
-          "admiral carter",
-          "the Ted Carter",
-          "i think Ted Carter",
-          "the Walter Ted Carter",
-          "i think Walter Ted Carter",
-          "the Carter",
-          "i think Carter"
+          "admiral carter"
         ]
       },
       {
@@ -5470,18 +3789,8 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "oxley thompson",
-          "william oxley thompson",
-          "thompson",
-          "president thompson",
-          "oxley",
-          "the William Oxley Thompson",
-          "i think William Oxley Thompson",
-          "the Oxley Thompson",
-          "i think Oxley Thompson",
-          "the Thompson",
-          "i think Thompson"
+        "aliases": [
+          "president thompson"
         ]
       },
       {
@@ -5493,18 +3802,9 @@
         "points": 30,
         "sharePct": 3.2,
         "note": "",
-        "keywords": [
-          "ravi bellamkonda",
-          "bellamkonda",
+        "aliases": [
           "president bellamkonda",
-          "ravi v bellamkonda",
-          "interim ravi",
-          "the Ravi Bellamkonda",
-          "i think Ravi Bellamkonda",
-          "the Bellamkonda",
-          "i think Bellamkonda",
-          "the Ravi V. Bellamkonda",
-          "i think Ravi V. Bellamkonda"
+          "interim ravi"
         ]
       },
       {
@@ -5516,18 +3816,9 @@
         "points": 60,
         "sharePct": 1.6,
         "note": "",
-        "keywords": [
-          "karen holbrook",
-          "holbrook",
+        "aliases": [
           "president holbrook",
-          "karen a holbrook",
-          "dr holbrook",
-          "the Karen Holbrook",
-          "i think Karen Holbrook",
-          "the Holbrook",
-          "i think Holbrook",
-          "the Karen A. Holbrook",
-          "i think Karen A. Holbrook"
+          "dr holbrook"
         ]
       },
       {
@@ -5539,18 +3830,9 @@
         "points": 60,
         "sharePct": 1.3,
         "note": "",
-        "keywords": [
-          "harold enarson",
-          "enarson",
+        "aliases": [
           "president enarson",
-          "harold l enarson",
-          "dr enarson",
-          "the Harold Enarson",
-          "i think Harold Enarson",
-          "the Enarson",
-          "i think Enarson",
-          "the Harold L. Enarson",
-          "i think Harold L. Enarson"
+          "dr enarson"
         ]
       },
       {
@@ -5562,18 +3844,9 @@
         "points": 60,
         "sharePct": 1.1,
         "note": "",
-        "keywords": [
-          "edward jennings",
-          "jennings",
-          "ed jennings",
+        "aliases": [
           "president jennings",
-          "dr jennings",
-          "the Edward Jennings",
-          "i think Edward Jennings",
-          "the Jennings",
-          "i think Jennings",
-          "the Ed Jennings",
-          "i think Ed Jennings"
+          "dr jennings"
         ]
       },
       {
@@ -5585,18 +3858,9 @@
         "points": 60,
         "sharePct": 0.9,
         "note": "",
-        "keywords": [
-          "novice fawcett",
-          "fawcett",
+        "aliases": [
           "president fawcett",
-          "novice g fawcett",
-          "fawcett hall guy",
-          "the Novice Fawcett",
-          "i think Novice Fawcett",
-          "the Fawcett",
-          "i think Fawcett",
-          "the Novice G. Fawcett",
-          "i think Novice G. Fawcett"
+          "fawcett hall guy"
         ]
       },
       {
@@ -5608,18 +3872,9 @@
         "points": 85,
         "sharePct": 0.55,
         "note": "",
-        "keywords": [
-          "howard bevis",
-          "bevis",
+        "aliases": [
           "president bevis",
-          "howard l bevis",
-          "dr bevis",
-          "the Howard Bevis",
-          "i think Howard Bevis",
-          "the Bevis",
-          "i think Bevis",
-          "the Howard L. Bevis",
-          "i think Howard L. Bevis"
+          "dr bevis"
         ]
       },
       {
@@ -5632,20 +3887,8 @@
         "points": 85,
         "sharePct": 0.45,
         "note": "",
-        "keywords": [
-          "william kirwan",
-          "kirwan",
-          "brit kirwan",
-          "president kirwan",
-          "william english kirwan",
-          "the William Kirwan",
-          "i think William Kirwan",
-          "the Kirwan",
-          "i think Kirwan",
-          "the Brit Kirwan",
-          "i think Brit Kirwan",
-          "the William English Kirwan",
-          "i think William English Kirwan"
+        "aliases": [
+          "president kirwan"
         ]
       },
       {
@@ -5657,18 +3900,9 @@
         "points": 85,
         "sharePct": 0.4,
         "note": "",
-        "keywords": [
-          "edward orton",
-          "orton",
-          "edward orton sr",
+        "aliases": [
           "president orton",
-          "orton the president",
-          "the Edward Orton",
-          "i think Edward Orton",
-          "the Orton",
-          "i think Orton",
-          "the Edward Orton Sr",
-          "i think Edward Orton Sr"
+          "orton the president"
         ]
       },
       {
@@ -5679,16 +3913,10 @@
         "points": 85,
         "sharePct": 0.34,
         "note": "",
-        "keywords": [
-          "george rightmire",
-          "rightmire",
+        "aliases": [
           "president rightmire",
           "dr rightmire",
-          "rightmire the president",
-          "the George Rightmire",
-          "i think George Rightmire",
-          "the Rightmire",
-          "i think Rightmire"
+          "rightmire the president"
         ]
       },
       {
@@ -5699,16 +3927,10 @@
         "points": 85,
         "sharePct": 0.3,
         "note": "",
-        "keywords": [
-          "james canfield",
-          "canfield",
+        "aliases": [
           "president canfield",
           "dr canfield",
-          "canfield the president",
-          "the James Canfield",
-          "i think James Canfield",
-          "the Canfield",
-          "i think Canfield"
+          "canfield the president"
         ]
       },
       {
@@ -5719,16 +3941,10 @@
         "points": 85,
         "sharePct": 0.26,
         "note": "",
-        "keywords": [
-          "joseph alutto",
-          "alutto",
+        "aliases": [
           "president alutto",
           "interim alutto",
-          "dr alutto",
-          "the Joseph Alutto",
-          "i think Joseph Alutto",
-          "the Alutto",
-          "i think Alutto"
+          "dr alutto"
         ]
       },
       {
@@ -5739,16 +3955,10 @@
         "points": 85,
         "sharePct": 0.22,
         "note": "",
-        "keywords": [
-          "william mcpherson",
-          "mcpherson",
+        "aliases": [
           "president mcpherson",
           "dr mcpherson",
-          "mcpherson the president",
-          "the William McPherson",
-          "i think William McPherson",
-          "the McPherson",
-          "i think McPherson"
+          "mcpherson the president"
         ]
       },
       {
@@ -5759,16 +3969,10 @@
         "points": 85,
         "sharePct": 0.2,
         "note": "",
-        "keywords": [
-          "peter mohler",
-          "mohler",
+        "aliases": [
           "president mohler",
           "interim mohler",
-          "dr mohler",
-          "the Peter Mohler",
-          "i think Peter Mohler",
-          "the Mohler",
-          "i think Mohler"
+          "dr mohler"
         ]
       },
       {
@@ -5779,16 +3983,8 @@
         "points": 85,
         "sharePct": 0.18,
         "note": "",
-        "keywords": [
-          "william henry scott",
-          "william h scott",
-          "the third president scott",
-          "henry scott",
-          "william henry",
-          "the William Henry Scott",
-          "i think William Henry Scott",
-          "the William H. Scott",
-          "i think William H. Scott"
+        "aliases": [
+          "the third president scott"
         ]
       },
       {
@@ -5800,18 +3996,9 @@
         "points": 85,
         "sharePct": 0.16,
         "note": "",
-        "keywords": [
-          "john sisson",
-          "sisson",
-          "john richard sisson",
+        "aliases": [
           "interim sisson",
-          "president sisson",
-          "the John Sisson",
-          "i think John Sisson",
-          "the John Richard Sisson",
-          "i think John Richard Sisson",
-          "the Sisson",
-          "i think Sisson"
+          "president sisson"
         ]
       },
       {
@@ -5824,20 +4011,8 @@
         "points": 100,
         "sharePct": 0.15,
         "note": "",
-        "keywords": [
-          "walter quincy scott",
-          "walter q scott",
-          "walter scott",
-          "w q scott",
-          "the second president",
-          "the Walter Quincy Scott",
-          "i think Walter Quincy Scott",
-          "the Walter Q. Scott",
-          "i think Walter Q. Scott",
-          "the Walter Scott",
-          "i think Walter Scott",
-          "the W. Q. Scott",
-          "i think W. Q. Scott"
+        "aliases": [
+          "the second president"
         ]
       }
     ]
@@ -5871,21 +4046,7 @@
         ],
         "points": 10,
         "sharePct": 16,
-        "note": "",
-        "keywords": [
-          "dreese",
-          "dreese lab",
-          "dreese laboratories",
-          "dl",
-          "the dreese",
-          "the Dreese Lab",
-          "i think Dreese Lab",
-          "i think Dreese",
-          "the Dreese Laboratories",
-          "i think Dreese Laboratories",
-          "the DL",
-          "i think DL"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -5896,17 +4057,8 @@
         "points": 10,
         "sharePct": 11,
         "note": "",
-        "keywords": [
-          "caldwell",
-          "caldwell lab",
-          "caldwell laboratory",
-          "the caldwell",
-          "cse caldwell",
-          "the Caldwell Lab",
-          "i think Caldwell Lab",
-          "i think Caldwell",
-          "the Caldwell Laboratory",
-          "i think Caldwell Laboratory"
+        "aliases": [
+          "cse caldwell"
         ]
       },
       {
@@ -5917,15 +4069,9 @@
         "points": 10,
         "sharePct": 8,
         "note": "",
-        "keywords": [
-          "smith lab",
-          "smith laboratory",
-          "the smith lab",
+        "aliases": [
           "physics smith",
-          "smith laboratory building",
-          "i think Smith Lab",
-          "the Smith Laboratory",
-          "i think Smith Laboratory"
+          "smith laboratory building"
         ]
       },
       {
@@ -5937,17 +4083,8 @@
         "points": 30,
         "sharePct": 4.5,
         "note": "",
-        "keywords": [
-          "baker systems",
-          "bse",
-          "baker systems engineering",
-          "the bse",
-          "baker systems hall",
-          "the Baker Systems",
-          "i think Baker Systems",
-          "the Baker Systems Engineering",
-          "i think Baker Systems Engineering",
-          "i think BSE"
+        "aliases": [
+          "baker systems hall"
         ]
       },
       {
@@ -5958,15 +4095,9 @@
         "points": 30,
         "sharePct": 3.8,
         "note": "",
-        "keywords": [
-          "scott lab",
-          "scott laboratory",
-          "the scott lab",
+        "aliases": [
           "mechanical scott",
-          "scott lab building",
-          "i think Scott Lab",
-          "the Scott Laboratory",
-          "i think Scott Laboratory"
+          "scott lab building"
         ]
       },
       {
@@ -5977,15 +4108,9 @@
         "points": 30,
         "sharePct": 3.2,
         "note": "",
-        "keywords": [
-          "bolz hall",
-          "bolz",
-          "the bolz",
+        "aliases": [
           "civil bolz",
-          "bolz building",
-          "the Bolz Hall",
-          "i think Bolz Hall",
-          "i think Bolz"
+          "bolz building"
         ]
       },
       {
@@ -5997,17 +4122,8 @@
         "points": 30,
         "sharePct": 2.8,
         "note": "",
-        "keywords": [
-          "18th ave",
-          "sel",
-          "18th avenue library",
-          "the sel",
-          "science library",
-          "the 18th Avenue Library",
-          "i think 18th Avenue Library",
-          "the 18th Ave",
-          "i think 18th Ave",
-          "i think SEL"
+        "aliases": [
+          "science library"
         ]
       },
       {
@@ -6018,15 +4134,9 @@
         "points": 60,
         "sharePct": 1.6,
         "note": "",
-        "keywords": [
-          "cbec",
-          "chemical and biomolecular engineering",
-          "the cbec",
+        "aliases": [
           "chem e building",
-          "biomolecular building",
-          "i think CBEC",
-          "the Chemical and Biomolecular Engineering",
-          "i think Chemical and Biomolecular Engineering"
+          "biomolecular building"
         ]
       },
       {
@@ -6038,17 +4148,8 @@
         "points": 60,
         "sharePct": 1.3,
         "note": "",
-        "keywords": [
-          "fontana",
-          "fontana lab",
-          "fontana laboratories",
-          "the fontana",
-          "materials fontana",
-          "the Fontana Lab",
-          "i think Fontana Lab",
-          "i think Fontana",
-          "the Fontana Laboratories",
-          "i think Fontana Laboratories"
+        "aliases": [
+          "materials fontana"
         ]
       },
       {
@@ -6059,15 +4160,9 @@
         "points": 60,
         "sharePct": 1.1,
         "note": "",
-        "keywords": [
-          "mcpherson",
-          "mcpherson lab",
-          "the mcpherson",
+        "aliases": [
           "chem mcpherson",
-          "mcpherson laboratory",
-          "the McPherson Lab",
-          "i think McPherson Lab",
-          "i think McPherson"
+          "mcpherson laboratory"
         ]
       },
       {
@@ -6079,17 +4174,8 @@
         "points": 85,
         "sharePct": 0.6,
         "note": "",
-        "keywords": [
-          "koffolt",
-          "koffolt lab",
-          "koffolt laboratories",
-          "the koffolt",
-          "chem e koffolt",
-          "the Koffolt Lab",
-          "i think Koffolt Lab",
-          "i think Koffolt",
-          "the Koffolt Laboratories",
-          "i think Koffolt Laboratories"
+        "aliases": [
+          "chem e koffolt"
         ]
       },
       {
@@ -6100,15 +4186,9 @@
         "points": 85,
         "sharePct": 0.45,
         "note": "",
-        "keywords": [
-          "watts",
-          "watts hall",
-          "the watts",
+        "aliases": [
           "electrical watts",
-          "watts building",
-          "the Watts Hall",
-          "i think Watts Hall",
-          "i think Watts"
+          "watts building"
         ]
       },
       {
@@ -6119,15 +4199,9 @@
         "points": 85,
         "sharePct": 0.35,
         "note": "",
-        "keywords": [
-          "evans lab",
-          "evans laboratory",
-          "the evans lab",
+        "aliases": [
           "evans chemistry",
-          "evans building",
-          "i think Evans Lab",
-          "the Evans Laboratory",
-          "i think Evans Laboratory"
+          "evans building"
         ]
       },
       {
@@ -6138,15 +4212,9 @@
         "points": 100,
         "sharePct": 0.22,
         "note": "",
-        "keywords": [
-          "hitchcock",
-          "hitchcock hall",
-          "the hitchcock",
+        "aliases": [
           "jet engine building",
-          "hitchcock lobby",
-          "the Hitchcock Hall",
-          "i think Hitchcock Hall",
-          "i think Hitchcock"
+          "hitchcock lobby"
         ]
       }
     ]
@@ -6170,14 +4238,9 @@
         "points": 10,
         "sharePct": 18,
         "note": "",
-        "keywords": [
-          "script ohio",
-          "the script",
+        "aliases": [
           "script formation",
-          "do script ohio",
-          "band script",
-          "the Script Ohio",
-          "i think Script Ohio"
+          "band script"
         ]
       },
       {
@@ -6189,21 +4252,7 @@
         ],
         "points": 10,
         "sharePct": 12,
-        "note": "",
-        "keywords": [
-          "dot the i",
-          "dotting the i",
-          "the i dot",
-          "i-dotter",
-          "dotting i",
-          "the dotting the i",
-          "i think dotting the i",
-          "i-dot",
-          "i think the i-dot",
-          "i think i dot",
-          "the i-dotter",
-          "i think i-dotter"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -6212,13 +4261,10 @@
         "points": 10,
         "sharePct": 9,
         "note": "",
-        "keywords": [
-          "skull session",
-          "the skull session",
+        "aliases": [
           "friday skull",
           "skull session in st john",
-          "going to skull",
-          "i think Skull Session"
+          "going to skull"
         ]
       },
       {
@@ -6229,15 +4275,9 @@
         "points": 30,
         "sharePct": 4.5,
         "note": "",
-        "keywords": [
-          "hang on sloopy",
-          "sloopy",
+        "aliases": [
           "sloopy song",
-          "band plays sloopy",
-          "the sloopy",
-          "the Hang On Sloopy",
-          "i think Hang On Sloopy",
-          "i think Sloopy"
+          "band plays sloopy"
         ]
       },
       {
@@ -6248,16 +4288,10 @@
         "points": 30,
         "sharePct": 3.6,
         "note": "",
-        "keywords": [
-          "ramp entrance",
-          "the ramp",
+        "aliases": [
           "band up the ramp",
           "ramp into the stadium",
-          "the ramp walk",
-          "the Ramp Entrance",
-          "i think Ramp Entrance",
-          "Ramp",
-          "i think the Ramp"
+          "the ramp walk"
         ]
       },
       {
@@ -6267,14 +4301,10 @@
         "points": 30,
         "sharePct": 3,
         "note": "",
-        "keywords": [
-          "carmen ohio",
-          "carmen",
+        "aliases": [
           "alma mater",
           "sing carmen ohio",
-          "hats off carmen",
-          "the Carmen Ohio",
-          "i think Carmen Ohio"
+          "hats off carmen"
         ]
       },
       {
@@ -6285,14 +4315,10 @@
         "points": 60,
         "sharePct": 1.6,
         "note": "",
-        "keywords": [
-          "sousaphone",
-          "the sousaphone",
+        "aliases": [
           "sousaphone dot",
           "the tuba dot",
-          "sousaphone player",
-          "i think the sousaphone",
-          "i think sousaphone"
+          "sousaphone player"
         ]
       },
       {
@@ -6303,16 +4329,10 @@
         "points": 85,
         "sharePct": 0.7,
         "note": "",
-        "keywords": [
-          "le regiment",
-          "sambre et meuse",
+        "aliases": [
           "the regiment song",
           "script ohio march",
-          "le regiment march",
-          "the Le Regiment",
-          "i think Le Regiment",
-          "the Sambre et Meuse",
-          "i think Sambre et Meuse"
+          "le regiment march"
         ]
       },
       {
@@ -6324,18 +4344,9 @@
         "points": 100,
         "sharePct": 0.25,
         "note": "",
-        "keywords": [
-          "the bow",
-          "i dotters bow",
-          "johnsons bow",
+        "aliases": [
           "the sousaphone bow",
-          "bow at the top of the i",
-          "bow",
-          "i think The bow",
-          "the i-dotter's bow",
-          "i think the i-dotter's bow",
-          "the Johnson's bow",
-          "i think Johnson's bow"
+          "bow at the top of the i"
         ]
       }
     ]
@@ -6373,16 +4384,10 @@
         "points": 10,
         "sharePct": 18,
         "note": "",
-        "keywords": [
-          "traditions at scott",
-          "scott traditions",
+        "aliases": [
           "scott dining",
           "eat at scott",
-          "traditions scott house",
-          "the Traditions at Scott",
-          "i think Traditions at Scott",
-          "the Scott Traditions",
-          "i think Scott Traditions"
+          "traditions scott house"
         ]
       },
       {
@@ -6393,16 +4398,7 @@
         ],
         "points": 10,
         "sharePct": 11,
-        "note": "",
-        "keywords": [
-          "sloopys",
-          "sloopys diner",
-          "diner sloopys",
-          "the Sloopy's",
-          "i think Sloopy's",
-          "the Sloopys Diner",
-          "i think Sloopys Diner"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -6412,16 +4408,9 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "oxleys",
-          "oxley's by the numbers",
-          "the numbers",
+        "aliases": [
           "oxley dining",
-          "eat at oxleys",
-          "the Oxley's by the Numbers",
-          "i think Oxley's by the Numbers",
-          "the Oxleys",
-          "i think Oxleys"
+          "eat at oxleys"
         ]
       },
       {
@@ -6431,13 +4420,10 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "union market",
-          "the union market",
+        "aliases": [
           "market at the union",
           "ohio union food",
-          "eat at union market",
-          "i think Union Market"
+          "eat at union market"
         ]
       },
       {
@@ -6447,14 +4433,8 @@
         "points": 30,
         "sharePct": 3.4,
         "note": "",
-        "keywords": [
-          "marketplace on neil",
-          "neil marketplace",
-          "the neil marketplace",
-          "marketplace neil",
-          "eat on neil",
-          "the Marketplace on Neil",
-          "i think Marketplace on Neil"
+        "aliases": [
+          "eat on neil"
         ]
       },
       {
@@ -6465,16 +4445,10 @@
         "points": 60,
         "sharePct": 1.8,
         "note": "",
-        "keywords": [
-          "traditions at morrill",
-          "morrill traditions",
+        "aliases": [
           "morrill dining",
           "eat at morrill",
-          "traditions morrill tower",
-          "the Traditions at Morrill",
-          "i think Traditions at Morrill",
-          "the Morrill Traditions",
-          "i think Morrill Traditions"
+          "traditions morrill tower"
         ]
       },
       {
@@ -6484,14 +4458,9 @@
         "points": 60,
         "sharePct": 1.4,
         "note": "",
-        "keywords": [
-          "mirror lake eatery",
-          "the eatery",
-          "lake eatery",
+        "aliases": [
           "dining by the lake",
-          "mirror lake dining",
-          "the Mirror Lake Eatery",
-          "i think Mirror Lake Eatery"
+          "mirror lake dining"
         ]
       },
       {
@@ -6501,13 +4470,10 @@
         "points": 85,
         "sharePct": 0.6,
         "note": "",
-        "keywords": [
-          "connecting grounds",
-          "the connecting grounds",
+        "aliases": [
           "coffee connecting grounds",
           "grounds coffee",
-          "kenney hall coffee",
-          "i think Connecting Grounds"
+          "kenney hall coffee"
         ]
       },
       {
@@ -6519,18 +4485,9 @@
         "points": 100,
         "sharePct": 0.28,
         "note": "",
-        "keywords": [
-          "curl market",
-          "curl hall",
-          "curl",
+        "aliases": [
           "eat at curl",
-          "curl dining",
-          "the Curl Market",
-          "i think Curl Market",
-          "the Curl Hall",
-          "i think Curl Hall",
-          "the Curl",
-          "i think Curl"
+          "curl dining"
         ]
       }
     ]
@@ -6565,18 +4522,9 @@
         "points": 10,
         "sharePct": 18,
         "note": "",
-        "keywords": [
-          "woody hayes",
-          "woody",
-          "hayes",
+        "aliases": [
           "coach hayes",
-          "woody the coach",
-          "the Woody Hayes",
-          "i think Woody Hayes",
-          "the Woody",
-          "i think Woody",
-          "the Hayes",
-          "i think Hayes"
+          "woody the coach"
         ]
       },
       {
@@ -6588,18 +4536,9 @@
         "points": 10,
         "sharePct": 12,
         "note": "",
-        "keywords": [
-          "urban meyer",
-          "meyer",
-          "urban",
+        "aliases": [
           "coach meyer",
-          "urban the coach",
-          "the Urban Meyer",
-          "i think Urban Meyer",
-          "the Meyer",
-          "i think Meyer",
-          "the Urban",
-          "i think Urban"
+          "urban the coach"
         ]
       },
       {
@@ -6610,16 +4549,10 @@
         "points": 10,
         "sharePct": 9,
         "note": "",
-        "keywords": [
-          "ryan day",
-          "day",
+        "aliases": [
           "coach day",
           "ry day",
-          "coach ryan day",
-          "the Ryan Day",
-          "i think Ryan Day",
-          "the Day",
-          "i think Day"
+          "coach ryan day"
         ]
       },
       {
@@ -6630,16 +4563,10 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "jim tressel",
-          "tressel",
+        "aliases": [
           "the senator",
           "coach tressel",
-          "sweater vest",
-          "the Jim Tressel",
-          "i think Jim Tressel",
-          "the Tressel",
-          "i think Tressel"
+          "sweater vest"
         ]
       },
       {
@@ -6650,16 +4577,9 @@
         "points": 30,
         "sharePct": 3.5,
         "note": "",
-        "keywords": [
-          "earle bruce",
-          "bruce",
+        "aliases": [
           "coach bruce",
-          "earle",
-          "bruce after woody",
-          "the Earle Bruce",
-          "i think Earle Bruce",
-          "the Bruce",
-          "i think Bruce"
+          "bruce after woody"
         ]
       },
       {
@@ -6670,16 +4590,10 @@
         "points": 60,
         "sharePct": 1.8,
         "note": "",
-        "keywords": [
-          "john cooper",
-          "cooper",
+        "aliases": [
           "coach cooper",
           "cooper the coach",
-          "coach john cooper",
-          "the John Cooper",
-          "i think John Cooper",
-          "the Cooper",
-          "i think Cooper"
+          "coach john cooper"
         ]
       },
       {
@@ -6689,14 +4603,11 @@
         "points": 60,
         "sharePct": 1.4,
         "note": "",
-        "keywords": [
-          "paul brown",
+        "aliases": [
           "coach paul brown",
           "brown the coach",
           "paul brown coach",
-          "1942 coach brown",
-          "the Paul Brown",
-          "i think Paul Brown"
+          "1942 coach brown"
         ]
       },
       {
@@ -6707,16 +4618,10 @@
         "points": 60,
         "sharePct": 1.1,
         "note": "",
-        "keywords": [
-          "luke fickell",
-          "fickell",
+        "aliases": [
           "coach fickell",
           "interim fickell",
-          "luke the coach",
-          "the Luke Fickell",
-          "i think Luke Fickell",
-          "the Fickell",
-          "i think Fickell"
+          "luke the coach"
         ]
       },
       {
@@ -6727,16 +4632,10 @@
         "points": 100,
         "sharePct": 0.25,
         "note": "",
-        "keywords": [
-          "francis schmidt",
-          "schmidt",
+        "aliases": [
           "coach schmidt",
           "gold pants coach",
-          "pants on one leg schmidt",
-          "the Francis Schmidt",
-          "i think Francis Schmidt",
-          "the Schmidt",
-          "i think Schmidt"
+          "pants on one leg schmidt"
         ]
       }
     ]
@@ -6769,16 +4668,7 @@
         ],
         "points": 10,
         "sharePct": 18,
-        "note": "",
-        "keywords": [
-          "light up the lake",
-          "lighting the lake",
-          "lights on the lake",
-          "the light up",
-          "lake lights",
-          "the Light Up the Lake",
-          "i think Light Up the Lake"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -6788,14 +4678,9 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "lady of the lake",
-          "the lady of the lake",
-          "the lady",
+        "aliases": [
           "lake ghost",
-          "lady in the lake",
-          "i think the Lady of the Lake",
-          "i think Lady of the Lake"
+          "lady in the lake"
         ]
       },
       {
@@ -6805,14 +4690,10 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "carmen ohio",
-          "carmen",
+        "aliases": [
           "singing carmen at the lake",
           "alma mater at the lake",
-          "carmen by the water",
-          "the Carmen Ohio",
-          "i think Carmen Ohio"
+          "carmen by the water"
         ]
       },
       {
@@ -6823,16 +4704,9 @@
         "points": 60,
         "sharePct": 1.8,
         "note": "",
-        "keywords": [
-          "the spring",
-          "mirror lake spring",
+        "aliases": [
           "natural spring",
-          "the lake spring",
-          "spring that feeds the lake",
-          "spring",
-          "i think the spring",
-          "the Mirror Lake spring",
-          "i think Mirror Lake spring"
+          "spring that feeds the lake"
         ]
       },
       {
@@ -6843,13 +4717,9 @@
         "points": 85,
         "sharePct": 0.6,
         "note": "",
-        "keywords": [
-          "quick drain",
-          "the quick drain",
+        "aliases": [
           "lake drains fast",
-          "the drain system",
-          "i think the quick drain",
-          "i think quick-drain"
+          "the drain system"
         ]
       },
       {
@@ -6860,14 +4730,9 @@
         "points": 100,
         "sharePct": 0.25,
         "note": "",
-        "keywords": [
-          "afro duck",
-          "the afro duck",
-          "the duck",
+        "aliases": [
           "crested duck",
-          "mirror lake duck",
-          "i think Afro Duck",
-          "i think the Afro Duck"
+          "mirror lake duck"
         ]
       }
     ]
@@ -6893,18 +4758,9 @@
         "points": 10,
         "sharePct": 14,
         "note": "",
-        "keywords": [
-          "thompson 11th floor",
-          "the 11th floor",
-          "thompson view",
+        "aliases": [
           "eleventh floor",
-          "view from thompson",
-          "the Thompson 11th floor",
-          "i think Thompson 11th floor",
-          "11th floor",
-          "i think the 11th floor",
-          "the Thompson view",
-          "i think Thompson view"
+          "view from thompson"
         ]
       },
       {
@@ -6916,18 +4772,9 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "knowlton rooftop",
-          "knowlton roof",
-          "the rooftop garden",
+        "aliases": [
           "knowlton garden",
-          "architecture roof",
-          "the Knowlton rooftop",
-          "i think Knowlton rooftop",
-          "the Knowlton roof",
-          "i think Knowlton roof",
-          "rooftop garden",
-          "i think the rooftop garden"
+          "architecture roof"
         ]
       },
       {
@@ -6938,16 +4785,9 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "orton bell tower",
-          "the bell tower",
-          "orton tower",
+        "aliases": [
           "climb the bell tower",
-          "orton chime tower",
-          "the Orton bell tower",
-          "i think Orton bell tower",
-          "bell tower",
-          "i think the bell tower"
+          "orton chime tower"
         ]
       },
       {
@@ -6959,18 +4799,8 @@
         "points": 60,
         "sharePct": 1.8,
         "note": "",
-        "keywords": [
-          "the jet engine",
-          "hitchcock jet engine",
-          "jet engine in hitchcock",
-          "the engine in the lobby",
-          "hitchcock engine",
-          "jet engine",
-          "i think the jet engine",
-          "the Hitchcock jet engine",
-          "i think Hitchcock jet engine",
-          "the jet engine in Hitchcock",
-          "i think jet engine in Hitchcock"
+        "aliases": [
+          "the engine in the lobby"
         ]
       },
       {
@@ -6982,18 +4812,9 @@
         "points": 60,
         "sharePct": 1.4,
         "note": "",
-        "keywords": [
-          "the planetarium",
-          "smith lab planetarium",
-          "ohio state planetarium",
+        "aliases": [
           "planetarium in smith",
-          "the stars room",
-          "the Smith Lab planetarium",
-          "i think Smith Lab planetarium",
-          "planetarium",
-          "i think the planetarium",
-          "the Ohio State Planetarium",
-          "i think Ohio State Planetarium"
+          "the stars room"
         ]
       },
       {
@@ -7003,14 +4824,9 @@
         "points": 60,
         "sharePct": 1.1,
         "note": "",
-        "keywords": [
-          "chadwick arboretum",
-          "the arboretum",
-          "chadwick",
+        "aliases": [
           "the arb",
-          "arboretum trails",
-          "the Chadwick Arboretum",
-          "i think Chadwick Arboretum"
+          "arboretum trails"
         ]
       },
       {
@@ -7021,15 +4837,9 @@
         "points": 85,
         "sharePct": 0.6,
         "note": "",
-        "keywords": [
-          "the secret desk",
-          "orton secret desk",
-          "secret desk",
+        "aliases": [
           "hidden desk",
-          "desk in orton",
-          "i think the secret desk",
-          "the Orton secret desk",
-          "i think Orton secret desk"
+          "desk in orton"
         ]
       },
       {
@@ -7040,15 +4850,9 @@
         "points": 85,
         "sharePct": 0.45,
         "note": "",
-        "keywords": [
-          "aronoff jungle room",
-          "the jungle room",
-          "jungle room",
+        "aliases": [
           "aronoff plants",
-          "the plant room",
-          "the Aronoff jungle room",
-          "i think Aronoff jungle room",
-          "i think the jungle room"
+          "the plant room"
         ]
       },
       {
@@ -7060,16 +4864,9 @@
         "points": 100,
         "sharePct": 0.22,
         "note": "",
-        "keywords": [
-          "the moon rock",
-          "moon rock",
-          "glenn moon rock",
+        "aliases": [
           "the rock from the moon",
-          "page hall moon rock",
-          "i think the moon rock",
-          "i think moon rock",
-          "the Glenn moon rock",
-          "i think Glenn moon rock"
+          "page hall moon rock"
         ]
       }
     ]
@@ -7094,16 +4891,10 @@
         "points": 10,
         "sharePct": 18,
         "note": "",
-        "keywords": [
-          "woody hayes",
-          "woody",
+        "aliases": [
           "coach woody dotted",
           "hayes dotted the i",
-          "woody the i dot",
-          "the Woody Hayes",
-          "i think Woody Hayes",
-          "the Woody",
-          "i think Woody"
+          "woody the i dot"
         ]
       },
       {
@@ -7114,16 +4905,10 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "jack nicklaus",
-          "nicklaus",
+        "aliases": [
           "the golden bear dotted",
           "nicklaus i dot",
-          "jack dotted the i",
-          "the Jack Nicklaus",
-          "i think Jack Nicklaus",
-          "the Nicklaus",
-          "i think Nicklaus"
+          "jack dotted the i"
         ]
       },
       {
@@ -7133,14 +4918,10 @@
         "points": 30,
         "sharePct": 4.2,
         "note": "",
-        "keywords": [
-          "bob hope",
-          "hope",
+        "aliases": [
           "bob hope dotted the i",
           "comedian bob hope",
-          "hope the i dot",
-          "the Bob Hope",
-          "i think Bob Hope"
+          "hope the i dot"
         ]
       },
       {
@@ -7151,16 +4932,10 @@
         "points": 30,
         "sharePct": 3.6,
         "note": "",
-        "keywords": [
-          "john glenn",
-          "glenn",
+        "aliases": [
           "senator glenn",
           "astronaut glenn",
-          "glenn dotted the i",
-          "the John Glenn",
-          "i think John Glenn",
-          "the Glenn",
-          "i think Glenn"
+          "glenn dotted the i"
         ]
       },
       {
@@ -7171,16 +4946,10 @@
         "points": 30,
         "sharePct": 3,
         "note": "",
-        "keywords": [
-          "archie griffin",
-          "archie",
+        "aliases": [
           "archie dotted the i",
           "griffin i dot",
-          "archie the dotter",
-          "the Archie Griffin",
-          "i think Archie Griffin",
-          "the Archie",
-          "i think Archie"
+          "archie the dotter"
         ]
       },
       {
@@ -7190,14 +4959,10 @@
         "points": 30,
         "sharePct": 2.4,
         "note": "",
-        "keywords": [
-          "earle bruce",
-          "bruce",
+        "aliases": [
           "coach bruce dotted",
           "earle dotted the i",
-          "bruce the i dot",
-          "the Earle Bruce",
-          "i think Earle Bruce"
+          "bruce the i dot"
         ]
       },
       {
@@ -7208,16 +4973,10 @@
         "points": 60,
         "sharePct": 1.4,
         "note": "",
-        "keywords": [
-          "annie glenn",
-          "anne glenn",
+        "aliases": [
           "mrs glenn",
           "annie dotted the i",
-          "glenn's wife annie",
-          "the Annie Glenn",
-          "i think Annie Glenn",
-          "the Anne Glenn",
-          "i think Anne Glenn"
+          "glenn's wife annie"
         ]
       },
       {
@@ -7227,14 +4986,10 @@
         "points": 85,
         "sharePct": 0.5,
         "note": "",
-        "keywords": [
-          "jon woods",
-          "woods",
+        "aliases": [
           "jon woods dotted",
           "woods the i dot",
-          "honorary jon woods",
-          "the Jon Woods",
-          "i think Jon Woods"
+          "honorary jon woods"
         ]
       },
       {
@@ -7246,18 +5001,9 @@
         "points": 100,
         "sharePct": 0.2,
         "note": "",
-        "keywords": [
-          "anthony violi",
-          "tony violi",
-          "violi",
+        "aliases": [
           "the 100 year old dotter",
-          "violi dotted the i",
-          "the Anthony Violi",
-          "i think Anthony Violi",
-          "the Tony Violi",
-          "i think Tony Violi",
-          "the Violi",
-          "i think Violi"
+          "violi dotted the i"
         ]
       }
     ]
@@ -7292,16 +5038,8 @@
         "points": 10,
         "sharePct": 16,
         "note": "",
-        "keywords": [
-          "the bell tower",
-          "bell tower",
-          "the chimes",
-          "chimes",
-          "orton chimes",
-          "i think the bell tower",
-          "i think bell tower",
-          "i think the chimes",
-          "i think chimes"
+        "aliases": [
+          "orton chimes"
         ]
       },
       {
@@ -7313,18 +5051,9 @@
         "points": 10,
         "sharePct": 11,
         "note": "",
-        "keywords": [
-          "fossils",
-          "fossil steps",
-          "fossils in the steps",
+        "aliases": [
           "the fossil stairs",
-          "steps with fossils",
-          "the fossils",
-          "i think fossils",
-          "the fossil steps",
-          "i think fossil steps",
-          "the fossils in the steps",
-          "i think fossils in the steps"
+          "steps with fossils"
         ]
       },
       {
@@ -7336,18 +5065,9 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "ground sloth",
-          "the sloth",
-          "giant ground sloth",
+        "aliases": [
           "the skeleton sloth",
-          "sloth fossil",
-          "the giant ground sloth",
-          "i think the giant ground sloth",
-          "the ground sloth",
-          "i think ground sloth",
-          "sloth",
-          "i think the sloth"
+          "sloth fossil"
         ]
       },
       {
@@ -7358,15 +5078,9 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "gargoyles",
-          "grotesques",
-          "the gargoyles",
+        "aliases": [
           "orton gargoyles",
-          "stone faces",
-          "i think gargoyles",
-          "the grotesques",
-          "i think grotesques"
+          "stone faces"
         ]
       },
       {
@@ -7377,15 +5091,8 @@
         "points": 30,
         "sharePct": 3.2,
         "note": "",
-        "keywords": [
-          "the geology museum",
-          "orton geological museum",
-          "geology museum",
-          "museum in orton",
-          "orton museum",
-          "i think the geology museum",
-          "the Orton Geological Museum",
-          "i think Orton Geological Museum"
+        "aliases": [
+          "museum in orton"
         ]
       },
       {
@@ -7397,18 +5104,9 @@
         "points": 60,
         "sharePct": 1.6,
         "note": "",
-        "keywords": [
-          "geologic stone",
-          "stone in geologic order",
-          "ohio stone",
+        "aliases": [
           "the stone columns",
-          "rocks in order",
-          "the geologic stone",
-          "i think geologic stone",
-          "the stone in geologic order",
-          "i think stone in geologic order",
-          "the Ohio stone",
-          "i think Ohio stone"
+          "rocks in order"
         ]
       },
       {
@@ -7419,15 +5117,9 @@
         "points": 85,
         "sharePct": 0.6,
         "note": "",
-        "keywords": [
-          "scorch marks",
-          "lamp scorch marks",
-          "the scorch marks",
+        "aliases": [
           "gas lamp marks",
-          "burn marks on the stone",
-          "the lamp scorch marks",
-          "i think lamp scorch marks",
-          "i think scorch marks"
+          "burn marks on the stone"
         ]
       },
       {
@@ -7438,14 +5130,10 @@
         "points": 100,
         "sharePct": 0.22,
         "note": "",
-        "keywords": [
-          "the secret desk",
-          "secret desk",
+        "aliases": [
           "hidden desk",
           "the desk in the library",
-          "orton desk",
-          "i think the secret desk",
-          "i think secret desk"
+          "orton desk"
         ]
       }
     ]
@@ -7470,16 +5158,10 @@
         "points": 10,
         "sharePct": 16,
         "note": "",
-        "keywords": [
-          "jerry lucas",
-          "lucas",
+        "aliases": [
           "lucas the player",
           "buckeye lucas",
-          "national player lucas",
-          "the Jerry Lucas",
-          "i think Jerry Lucas",
-          "the Lucas",
-          "i think Lucas"
+          "national player lucas"
         ]
       },
       {
@@ -7491,18 +5173,9 @@
         "points": 10,
         "sharePct": 12,
         "note": "",
-        "keywords": [
-          "john havlicek",
-          "havlicek",
-          "hondo",
+        "aliases": [
           "hondo havlicek",
-          "havlicek the player",
-          "the John Havlicek",
-          "i think John Havlicek",
-          "the Havlicek",
-          "i think Havlicek",
-          "the Hondo",
-          "i think Hondo"
+          "havlicek the player"
         ]
       },
       {
@@ -7513,16 +5186,10 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "clark kellogg",
-          "kellogg",
+        "aliases": [
           "kellogg the analyst",
           "clark the player",
-          "buckeye kellogg",
-          "the Clark Kellogg",
-          "i think Clark Kellogg",
-          "the Kellogg",
-          "i think Kellogg"
+          "buckeye kellogg"
         ]
       },
       {
@@ -7534,18 +5201,9 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "bobby knight",
-          "knight",
-          "bob knight",
+        "aliases": [
           "coach knight the player",
-          "bobby knight played here",
-          "the Bobby Knight",
-          "i think Bobby Knight",
-          "the Knight",
-          "i think Knight",
-          "the Bob Knight",
-          "i think Bob Knight"
+          "bobby knight played here"
         ]
       },
       {
@@ -7557,18 +5215,9 @@
         "points": 100,
         "sharePct": 0.3,
         "note": "",
-        "keywords": [
-          "1960",
-          "nineteen sixty",
-          "1960 title",
+        "aliases": [
           "the basketball title",
-          "only basketball championship",
-          "the 1960",
-          "i think 1960",
-          "the 1960 title",
-          "i think 1960 title",
-          "the nineteen sixty",
-          "i think nineteen sixty"
+          "only basketball championship"
         ]
       }
     ]
@@ -7601,15 +5250,9 @@
         "points": 10,
         "sharePct": 22,
         "note": "",
-        "keywords": [
-          "scarlet",
-          "red",
-          "the scarlet",
+        "aliases": [
           "our red",
-          "scarlet color",
-          "i think Scarlet",
-          "the red",
-          "i think red"
+          "scarlet color"
         ]
       },
       {
@@ -7620,15 +5263,9 @@
         "points": 10,
         "sharePct": 14,
         "note": "",
-        "keywords": [
-          "gray",
-          "grey",
-          "the gray",
+        "aliases": [
           "our gray",
-          "grey color",
-          "i think Gray",
-          "the Grey",
-          "i think Grey"
+          "grey color"
         ]
       },
       {
@@ -7640,18 +5277,9 @@
         "points": 15,
         "sharePct": 8,
         "note": "",
-        "keywords": [
-          "scarlet and gray",
-          "scarlet and grey",
-          "scarlet & gray",
+        "aliases": [
           "red and gray",
-          "the school colors",
-          "the Scarlet and gray",
-          "i think Scarlet and gray",
-          "the Scarlet and grey",
-          "i think Scarlet and grey",
-          "the scarlet & gray",
-          "i think scarlet & gray"
+          "the school colors"
         ]
       },
       {
@@ -7663,17 +5291,8 @@
         "points": 100,
         "sharePct": 0.3,
         "note": "",
-        "keywords": [
-          "orange and black",
-          "orange & black",
-          "princeton colors",
-          "the first colors",
-          "the Orange and black",
-          "i think Orange and black",
-          "the orange & black",
-          "i think orange & black",
-          "the Princeton colors",
-          "i think Princeton colors"
+        "aliases": [
+          "the first colors"
         ]
       }
     ]
@@ -7698,14 +5317,10 @@
         "points": 10,
         "sharePct": 16,
         "note": "",
-        "keywords": [
-          "the long walk",
-          "long walk",
+        "aliases": [
           "mirror lake long walk",
           "walking the long way",
-          "the long way around",
-          "i think the Long Walk",
-          "i think Long Walk"
+          "the long way around"
         ]
       },
       {
@@ -7717,18 +5332,8 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "rub the bust",
-          "thompson bust",
-          "rub thompsons bust",
-          "the bust",
-          "rub the head",
-          "the rub Thompson's bust",
-          "i think rub Thompson's bust",
-          "the Thompson bust",
-          "i think Thompson bust",
-          "the rub the bust",
-          "i think rub the bust"
+        "aliases": [
+          "rub the head"
         ]
       },
       {
@@ -7739,20 +5344,7 @@
         ],
         "points": 30,
         "sharePct": 4,
-        "note": "",
-        "keywords": [
-          "the oval seal",
-          "bronze seal",
-          "dont step on the seal",
-          "the seal",
-          "seal on the oval",
-          "Oval seal",
-          "i think the Oval seal",
-          "the bronze seal",
-          "i think bronze seal",
-          "the don't step on the seal",
-          "i think don't step on the seal"
-        ]
+        "note": ""
       },
       {
         "names": [
@@ -7761,14 +5353,8 @@
         "points": 30,
         "sharePct": 3.2,
         "note": "",
-        "keywords": [
-          "light up the lake",
-          "lighting the lake",
-          "lake lights",
-          "the light up",
-          "lights around the lake",
-          "the Light Up the Lake",
-          "i think Light Up the Lake"
+        "aliases": [
+          "lights around the lake"
         ]
       },
       {
@@ -7778,13 +5364,9 @@
         "points": 60,
         "sharePct": 1.6,
         "note": "",
-        "keywords": [
-          "buckeye grove",
-          "the grove",
+        "aliases": [
           "captain trees",
-          "the buckeye grove",
-          "trees behind the stadium",
-          "i think Buckeye Grove"
+          "trees behind the stadium"
         ]
       },
       {
@@ -7796,18 +5378,8 @@
         "points": 85,
         "sharePct": 0.6,
         "note": "",
-        "keywords": [
-          "ring the chimes",
-          "orton chimes",
-          "ring the orton chimes",
-          "the chimes",
-          "play the bells",
-          "the ring the Orton chimes",
-          "i think ring the Orton chimes",
-          "the Orton chimes",
-          "i think Orton chimes",
-          "the ring the chimes",
-          "i think ring the chimes"
+        "aliases": [
+          "play the bells"
         ]
       },
       {
@@ -7819,16 +5391,8 @@
         "points": 100,
         "sharePct": 0.22,
         "note": "",
-        "keywords": [
-          "whispering arch",
-          "the whispering arch",
-          "hayes hall whispering arch",
-          "the arch",
-          "proposal arch",
-          "the Hayes Hall whispering arch",
-          "i think Hayes Hall whispering arch",
-          "i think whispering arch",
-          "i think the whispering arch"
+        "aliases": [
+          "proposal arch"
         ]
       }
     ]
@@ -7861,18 +5425,9 @@
         "points": 10,
         "sharePct": 16,
         "note": "",
-        "keywords": [
-          "basketball",
-          "mens basketball",
-          "womens basketball",
+        "aliases": [
           "hoops",
-          "the basketball team",
-          "the Basketball",
-          "i think Basketball",
-          "the men's basketball",
-          "i think men's basketball",
-          "the women's basketball",
-          "i think women's basketball"
+          "the basketball team"
         ]
       },
       {
@@ -7884,18 +5439,9 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "hockey",
-          "ice hockey",
-          "mens hockey",
+        "aliases": [
           "the hockey team",
-          "buckeye hockey",
-          "the Hockey",
-          "i think Hockey",
-          "the ice hockey",
-          "i think ice hockey",
-          "the men's hockey",
-          "i think men's hockey"
+          "buckeye hockey"
         ]
       },
       {
@@ -7905,14 +5451,11 @@
         "points": 30,
         "sharePct": 4.2,
         "note": "",
-        "keywords": [
-          "baseball",
+        "aliases": [
           "the baseball team",
           "buckeye baseball",
           "college baseball",
-          "osubaseball",
-          "the Baseball",
-          "i think Baseball"
+          "osubaseball"
         ]
       },
       {
@@ -7922,14 +5465,11 @@
         "points": 30,
         "sharePct": 3.6,
         "note": "",
-        "keywords": [
-          "soccer",
+        "aliases": [
           "the soccer team",
           "buckeye soccer",
           "mens soccer",
-          "womens soccer",
-          "the Soccer",
-          "i think Soccer"
+          "womens soccer"
         ]
       },
       {
@@ -7939,14 +5479,11 @@
         "points": 30,
         "sharePct": 3.1,
         "note": "",
-        "keywords": [
-          "volleyball",
+        "aliases": [
           "the volleyball team",
           "buckeye volleyball",
           "womens volleyball",
-          "vb",
-          "the Volleyball",
-          "i think Volleyball"
+          "vb"
         ]
       },
       {
@@ -7956,14 +5493,11 @@
         "points": 30,
         "sharePct": 2.7,
         "note": "",
-        "keywords": [
-          "wrestling",
+        "aliases": [
           "the wrestling team",
           "buckeye wrestling",
           "college wrestling",
-          "mat team",
-          "the Wrestling",
-          "i think Wrestling"
+          "mat team"
         ]
       },
       {
@@ -7973,14 +5507,11 @@
         "points": 60,
         "sharePct": 1.6,
         "note": "",
-        "keywords": [
-          "gymnastics",
+        "aliases": [
           "the gymnastics team",
           "buckeye gymnastics",
           "womens gymnastics",
-          "gym team",
-          "the Gymnastics",
-          "i think Gymnastics"
+          "gym team"
         ]
       },
       {
@@ -7991,16 +5522,10 @@
         "points": 60,
         "sharePct": 1.3,
         "note": "",
-        "keywords": [
-          "swimming",
-          "swimming and diving",
+        "aliases": [
           "the swim team",
           "buckeye swimming",
-          "swim and dive",
-          "the Swimming",
-          "i think Swimming",
-          "the swimming and diving",
-          "i think swimming and diving"
+          "swim and dive"
         ]
       },
       {
@@ -8010,14 +5535,10 @@
         "points": 60,
         "sharePct": 1.1,
         "note": "",
-        "keywords": [
-          "softball",
+        "aliases": [
           "the softball team",
           "buckeye softball",
-          "womens softball",
-          "softball team",
-          "the Softball",
-          "i think Softball"
+          "womens softball"
         ]
       },
       {
@@ -8027,14 +5548,11 @@
         "points": 60,
         "sharePct": 1.0,
         "note": "",
-        "keywords": [
-          "lacrosse",
+        "aliases": [
           "the lacrosse team",
           "buckeye lacrosse",
           "lax",
-          "lax team",
-          "the Lacrosse",
-          "i think Lacrosse"
+          "lax team"
         ]
       },
       {
@@ -8045,16 +5563,9 @@
         "points": 60,
         "sharePct": 0.9,
         "note": "",
-        "keywords": [
-          "track",
-          "track and field",
+        "aliases": [
           "the track team",
-          "buckeye track",
-          "track team",
-          "the Track and field",
-          "i think Track and field",
-          "the track",
-          "i think track"
+          "buckeye track"
         ]
       },
       {
@@ -8064,14 +5575,10 @@
         "points": 85,
         "sharePct": 0.55,
         "note": "",
-        "keywords": [
-          "tennis",
+        "aliases": [
           "the tennis team",
           "buckeye tennis",
-          "college tennis",
-          "tennis team",
-          "the Tennis",
-          "i think Tennis"
+          "college tennis"
         ]
       },
       {
@@ -8081,14 +5588,10 @@
         "points": 85,
         "sharePct": 0.42,
         "note": "",
-        "keywords": [
-          "golf",
+        "aliases": [
           "the golf team",
           "buckeye golf",
-          "college golf",
-          "golf team",
-          "the Golf",
-          "i think Golf"
+          "college golf"
         ]
       },
       {
@@ -8098,14 +5601,11 @@
         "points": 85,
         "sharePct": 0.34,
         "note": "",
-        "keywords": [
-          "cross country",
+        "aliases": [
           "the cross country team",
           "xc",
           "buckeye cross country",
-          "harriers",
-          "the Cross country",
-          "i think Cross country"
+          "harriers"
         ]
       },
       {
@@ -8115,14 +5615,11 @@
         "points": 100,
         "sharePct": 0.2,
         "note": "",
-        "keywords": [
-          "fencing",
+        "aliases": [
           "the fencing team",
           "buckeye fencing",
           "the fencers",
-          "foil team",
-          "the Fencing",
-          "i think Fencing"
+          "foil team"
         ]
       }
     ]
@@ -8155,14 +5652,10 @@
         "points": 10,
         "sharePct": 18,
         "note": "",
-        "keywords": [
-          "short north",
-          "the short north",
+        "aliases": [
           "high street short north",
           "short north arts",
-          "live in the short north",
-          "i think Short North",
-          "i think the Short North"
+          "live in the short north"
         ]
       },
       {
@@ -8174,16 +5667,8 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "the gateway",
-          "south campus gateway",
-          "gateway",
-          "campus gateway",
-          "the gateway apartments",
-          "i think the Gateway",
-          "the South Campus Gateway",
-          "i think South Campus Gateway",
-          "i think Gateway"
+        "aliases": [
+          "the gateway apartments"
         ]
       },
       {
@@ -8194,15 +5679,9 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "university district",
-          "campus area",
-          "the university district",
+        "aliases": [
           "off campus houses",
-          "the ud",
-          "i think University District",
-          "the campus area",
-          "i think campus area"
+          "the ud"
         ]
       },
       {
@@ -8212,14 +5691,11 @@
         "points": 30,
         "sharePct": 3.4,
         "note": "",
-        "keywords": [
-          "clintonville",
+        "aliases": [
           "north in clintonville",
           "live in clintonville",
           "clintonville columbus",
-          "up in clintonville",
-          "the Clintonville",
-          "i think Clintonville"
+          "up in clintonville"
         ]
       },
       {
@@ -8229,13 +5705,10 @@
         "points": 60,
         "sharePct": 1.6,
         "note": "",
-        "keywords": [
-          "victorian village",
-          "the victorian village",
+        "aliases": [
           "vic village",
           "live in victorian village",
-          "victorian village columbus",
-          "i think Victorian Village"
+          "victorian village columbus"
         ]
       },
       {
@@ -8246,15 +5719,9 @@
         "points": 60,
         "sharePct": 1.3,
         "note": "",
-        "keywords": [
-          "grandview",
-          "grandview heights",
+        "aliases": [
           "live in grandview",
-          "grandview yards side",
-          "the grandview",
-          "i think Grandview",
-          "the Grandview Heights",
-          "i think Grandview Heights"
+          "grandview yards side"
         ]
       },
       {
@@ -8264,13 +5731,10 @@
         "points": 60,
         "sharePct": 1.1,
         "note": "",
-        "keywords": [
-          "german village",
-          "the german village",
+        "aliases": [
           "live in german village",
           "south german village",
-          "brick street village",
-          "i think German Village"
+          "brick street village"
         ]
       },
       {
@@ -8280,13 +5744,10 @@
         "points": 85,
         "sharePct": 0.55,
         "note": "",
-        "keywords": [
-          "italian village",
-          "the italian village",
+        "aliases": [
           "live in italian village",
           "near short north italian",
-          "italian village columbus",
-          "i think Italian Village"
+          "italian village columbus"
         ]
       },
       {
@@ -8296,14 +5757,10 @@
         "points": 100,
         "sharePct": 0.22,
         "note": "",
-        "keywords": [
-          "weinland park",
-          "weinland",
+        "aliases": [
           "north of lane",
           "live in weinland",
-          "weinland park columbus",
-          "the Weinland Park",
-          "i think Weinland Park"
+          "weinland park columbus"
         ]
       }
     ]
@@ -8334,14 +5791,10 @@
         "points": 10,
         "sharePct": 16,
         "note": "",
-        "keywords": [
-          "newark",
+        "aliases": [
           "osu newark",
           "newark campus",
-          "the newark campus",
-          "licking newark",
-          "the Newark",
-          "i think Newark"
+          "licking newark"
         ]
       },
       {
@@ -8351,14 +5804,10 @@
         "points": 30,
         "sharePct": 6,
         "note": "",
-        "keywords": [
-          "marion",
+        "aliases": [
           "osu marion",
           "marion campus",
-          "the marion campus",
-          "marion regional",
-          "the Marion",
-          "i think Marion"
+          "marion regional"
         ]
       },
       {
@@ -8368,14 +5817,10 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "mansfield",
+        "aliases": [
           "osu mansfield",
           "mansfield campus",
-          "the mansfield campus",
-          "mansfield regional",
-          "the Mansfield",
-          "i think Mansfield"
+          "mansfield regional"
         ]
       },
       {
@@ -8385,14 +5830,10 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "lima",
+        "aliases": [
           "osu lima",
           "lima campus",
-          "the lima campus",
-          "lima regional",
-          "the Lima",
-          "i think Lima"
+          "lima regional"
         ]
       },
       {
@@ -8404,18 +5845,9 @@
         "points": 100,
         "sharePct": 0.3,
         "note": "",
-        "keywords": [
-          "wooster",
-          "ati",
-          "agricultural technical institute",
+        "aliases": [
           "the wooster campus",
-          "ati wooster",
-          "the Wooster",
-          "i think Wooster",
-          "the ATI",
-          "i think ATI",
-          "the Agricultural Technical Institute",
-          "i think Agricultural Technical Institute"
+          "ati wooster"
         ]
       }
     ]
@@ -8440,14 +5872,10 @@
         "points": 10,
         "sharePct": 22,
         "note": "",
-        "keywords": [
-          "the lantern",
-          "lantern",
+        "aliases": [
           "student newspaper",
           "the campus paper",
-          "read the lantern",
-          "i think The Lantern",
-          "i think Lantern"
+          "read the lantern"
         ]
       },
       {
@@ -8459,16 +5887,9 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "the makio",
-          "makio",
-          "the yearbook",
+        "aliases": [
           "osu yearbook",
-          "makio yearbook",
-          "i think The Makio",
-          "i think Makio",
-          "yearbook",
-          "i think the yearbook"
+          "makio yearbook"
         ]
       },
       {
@@ -8478,13 +5899,11 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "arouse",
+        "aliases": [
+          "a r o u s e",
           "student radio arouse",
           "the student station",
-          "arouse radio",
-          "the AROUSE",
-          "i think AROUSE"
+          "arouse radio"
         ]
       },
       {
@@ -8494,14 +5913,11 @@
         "points": 60,
         "sharePct": 1.6,
         "note": "",
-        "keywords": [
-          "buckeye tv",
+        "aliases": [
           "student tv",
           "the tv station",
           "buckeye television",
-          "campus tv",
-          "the Buckeye TV",
-          "i think Buckeye TV"
+          "campus tv"
         ]
       },
       {
@@ -8511,14 +5927,9 @@
         "points": 60,
         "sharePct": 1.2,
         "note": "",
-        "keywords": [
-          "scarlet and gray sports radio",
-          "sports radio",
-          "scarlet gray radio",
+        "aliases": [
           "the sports station",
-          "student sports radio",
-          "the Scarlet and Gray Sports Radio",
-          "i think Scarlet and Gray Sports Radio"
+          "student sports radio"
         ]
       },
       {
@@ -8529,16 +5940,10 @@
         "points": 85,
         "sharePct": 0.6,
         "note": "",
-        "keywords": [
-          "wosu",
-          "wosu fm",
+        "aliases": [
           "public radio wosu",
           "the npr station",
-          "wosu radio",
-          "the WOSU",
-          "i think WOSU",
-          "the WOSU-FM",
-          "i think WOSU-FM"
+          "wosu radio"
         ]
       },
       {
@@ -8549,14 +5954,10 @@
         "points": 100,
         "sharePct": 0.22,
         "note": "",
-        "keywords": [
-          "the sundial",
-          "sundial",
+        "aliases": [
           "humor magazine",
           "the sundial magazine",
-          "student humor magazine",
-          "i think The Sundial",
-          "i think Sundial"
+          "student humor magazine"
         ]
       }
     ]
@@ -8581,16 +5982,10 @@
         "points": 10,
         "sharePct": 18,
         "note": "",
-        "keywords": [
-          "taylor swift",
-          "taylor",
+        "aliases": [
           "taylor at the shoe",
           "swift concert",
-          "eras tour taylor",
-          "the Taylor Swift",
-          "i think Taylor Swift",
-          "the Taylor",
-          "i think Taylor"
+          "eras tour taylor"
         ]
       },
       {
@@ -8600,14 +5995,11 @@
         "points": 10,
         "sharePct": 12,
         "note": "",
-        "keywords": [
-          "u2",
+        "aliases": [
           "u2 concert",
           "the u2 show",
           "u2 at the shoe",
-          "bono at the shoe",
-          "the U2",
-          "i think U2"
+          "bono at the shoe"
         ]
       },
       {
@@ -8619,16 +6011,9 @@
         "points": 30,
         "sharePct": 5,
         "note": "",
-        "keywords": [
-          "rolling stones",
-          "the stones",
-          "the rolling stones",
+        "aliases": [
           "stones concert",
-          "mick at the shoe",
-          "i think The Rolling Stones",
-          "i think Rolling Stones",
-          "Stones",
-          "i think the Stones"
+          "mick at the shoe"
         ]
       },
       {
@@ -8638,14 +6023,11 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "metallica",
+        "aliases": [
           "metallica concert",
           "the metallica show",
           "metallica at the stadium",
-          "metal show",
-          "the Metallica",
-          "i think Metallica"
+          "metal show"
         ]
       },
       {
@@ -8655,14 +6037,11 @@
         "points": 60,
         "sharePct": 1.8,
         "note": "",
-        "keywords": [
-          "genesis",
+        "aliases": [
           "genesis concert",
           "the genesis show",
           "genesis at the shoe",
-          "phil collins genesis",
-          "the Genesis",
-          "i think Genesis"
+          "phil collins genesis"
         ]
       },
       {
@@ -8672,14 +6051,10 @@
         "points": 100,
         "sharePct": 0.3,
         "note": "",
-        "keywords": [
-          "pink floyd",
-          "floyd",
+        "aliases": [
           "the pink floyd show",
           "floyd at the stadium",
-          "pink floyd concert",
-          "the Pink Floyd",
-          "i think Pink Floyd"
+          "pink floyd concert"
         ]
       }
     ]
@@ -8713,14 +6088,11 @@
         "points": 10,
         "sharePct": 14,
         "note": "",
-        "keywords": [
-          "ohio union",
+        "aliases": [
           "the union stop",
           "union bus stop",
           "get off at the union",
-          "cabs ohio union",
-          "the Ohio Union",
-          "i think Ohio Union"
+          "cabs ohio union"
         ]
       },
       {
@@ -8730,13 +6102,10 @@
         "points": 10,
         "sharePct": 11,
         "note": "",
-        "keywords": [
-          "buckeye lot",
-          "the buckeye lot",
+        "aliases": [
           "buckeye lot stop",
           "west buckeye lot",
-          "parking buckeye lot",
-          "i think Buckeye Lot"
+          "parking buckeye lot"
         ]
       },
       {
@@ -8748,18 +6117,8 @@
         "points": 10,
         "sharePct": 8,
         "note": "",
-        "keywords": [
-          "herrick",
-          "herrick drive",
-          "herrick transit hub",
-          "the herrick stop",
-          "herrick hub",
-          "the Herrick Drive",
-          "i think Herrick Drive",
-          "the Herrick",
-          "i think Herrick",
-          "the Herrick Transit Hub",
-          "i think Herrick Transit Hub"
+        "aliases": [
+          "the herrick stop"
         ]
       },
       {
@@ -8769,14 +6128,11 @@
         "points": 30,
         "sharePct": 4.5,
         "note": "",
-        "keywords": [
-          "st john arena",
+        "aliases": [
           "st john stop",
           "saint john stop",
           "arena stop",
-          "bus to st john",
-          "the St. John Arena",
-          "i think St. John Arena"
+          "bus to st john"
         ]
       },
       {
@@ -8787,16 +6143,10 @@
         "points": 30,
         "sharePct": 3.8,
         "note": "",
-        "keywords": [
-          "arps",
-          "arps hall",
+        "aliases": [
           "the arps stop",
           "arps garage side",
-          "bus at arps",
-          "the Arps Hall",
-          "i think Arps Hall",
-          "the Arps",
-          "i think Arps"
+          "bus at arps"
         ]
       },
       {
@@ -8807,16 +6157,10 @@
         "points": 30,
         "sharePct": 3.2,
         "note": "",
-        "keywords": [
-          "carmack",
-          "carmack lot",
+        "aliases": [
           "the carmack stop",
           "carmack road",
-          "west carmack",
-          "the Carmack",
-          "i think Carmack",
-          "the Carmack lot",
-          "i think Carmack lot"
+          "west carmack"
         ]
       },
       {
@@ -8827,16 +6171,10 @@
         "points": 30,
         "sharePct": 2.8,
         "note": "",
-        "keywords": [
-          "lane",
-          "lane avenue",
+        "aliases": [
           "the lane stop",
           "lane and high side",
-          "bus on lane",
-          "the Lane Avenue",
-          "i think Lane Avenue",
-          "the Lane",
-          "i think Lane"
+          "bus on lane"
         ]
       },
       {
@@ -8848,18 +6186,9 @@
         "points": 30,
         "sharePct": 2.4,
         "note": "",
-        "keywords": [
-          "high and 15th",
-          "15th and high",
-          "high street and 15th",
+        "aliases": [
           "the 15th stop",
-          "high street stop",
-          "the High and 15th",
-          "i think High and 15th",
-          "the 15th and High",
-          "i think 15th and High",
-          "the High Street and 15th",
-          "i think High Street and 15th"
+          "high street stop"
         ]
       },
       {
@@ -8870,16 +6199,10 @@
         "points": 60,
         "sharePct": 1.5,
         "note": "",
-        "keywords": [
-          "doan",
-          "doan hall",
+        "aliases": [
           "the doan stop",
           "hospital doan",
-          "med center doan",
-          "the Doan Hall",
-          "i think Doan Hall",
-          "the Doan",
-          "i think Doan"
+          "med center doan"
         ]
       },
       {
@@ -8889,14 +6212,11 @@
         "points": 60,
         "sharePct": 1.2,
         "note": "",
-        "keywords": [
-          "university hall",
+        "aliases": [
           "uh stop",
           "the university hall stop",
           "bus at uh",
-          "uhall stop",
-          "the University Hall",
-          "i think University Hall"
+          "uhall stop"
         ]
       },
       {
@@ -8906,14 +6226,10 @@
         "points": 60,
         "sharePct": 1.0,
         "note": "",
-        "keywords": [
-          "mack hall",
+        "aliases": [
           "mack stop",
-          "the mack stop",
           "bus at mack",
-          "mack hall stop",
-          "the Mack Hall",
-          "i think Mack Hall"
+          "mack hall stop"
         ]
       },
       {
@@ -8924,16 +6240,10 @@
         "points": 60,
         "sharePct": 0.9,
         "note": "",
-        "keywords": [
-          "blackburn",
-          "blackburn house",
+        "aliases": [
           "the blackburn stop",
           "bus at blackburn",
-          "south blackburn stop",
-          "the Blackburn House",
-          "i think Blackburn House",
-          "the Blackburn",
-          "i think Blackburn"
+          "south blackburn stop"
         ]
       },
       {
@@ -8944,16 +6254,10 @@
         "points": 60,
         "sharePct": 0.8,
         "note": "",
-        "keywords": [
-          "fontana",
-          "fontana lab",
+        "aliases": [
           "the fontana stop",
           "bus at fontana",
-          "fontana laboratories",
-          "the Fontana Lab",
-          "i think Fontana Lab",
-          "the Fontana",
-          "i think Fontana"
+          "fontana laboratories"
         ]
       },
       {
@@ -8964,16 +6268,10 @@
         "points": 85,
         "sharePct": 0.5,
         "note": "",
-        "keywords": [
-          "stillman",
-          "stillman hall",
+        "aliases": [
           "the stillman stop",
           "bus at stillman",
-          "ag stillman",
-          "the Stillman Hall",
-          "i think Stillman Hall",
-          "the Stillman",
-          "i think Stillman"
+          "ag stillman"
         ]
       },
       {
@@ -8984,16 +6282,9 @@
         "points": 85,
         "sharePct": 0.4,
         "note": "",
-        "keywords": [
-          "blankenship",
-          "blankenship hall",
+        "aliases": [
           "the blankenship stop",
-          "bus at blankenship",
-          "blankenship stop",
-          "the Blankenship Hall",
-          "i think Blankenship Hall",
-          "the Blankenship",
-          "i think Blankenship"
+          "bus at blankenship"
         ]
       },
       {
@@ -9004,16 +6295,10 @@
         "points": 85,
         "sharePct": 0.32,
         "note": "",
-        "keywords": [
-          "kinnear",
-          "kinnear road",
+        "aliases": [
           "the kinnear stop",
           "west kinnear",
-          "bus on kinnear",
-          "the Kinnear Road",
-          "i think Kinnear Road",
-          "the Kinnear",
-          "i think Kinnear"
+          "bus on kinnear"
         ]
       },
       {
@@ -9023,14 +6308,10 @@
         "points": 85,
         "sharePct": 0.28,
         "note": "",
-        "keywords": [
-          "siebert hall",
+        "aliases": [
           "siebert stop",
-          "the siebert stop",
           "bus at siebert",
-          "west siebert stop",
-          "the Siebert Hall",
-          "i think Siebert Hall"
+          "west siebert stop"
         ]
       },
       {
@@ -9040,14 +6321,10 @@
         "points": 85,
         "sharePct": 0.24,
         "note": "",
-        "keywords": [
-          "mount hall",
+        "aliases": [
           "the mount hall stop",
           "bus at mount",
-          "mount hall stop",
-          "ag mount hall",
-          "the Mount Hall",
-          "i think Mount Hall"
+          "ag mount hall"
         ]
       },
       {
@@ -9059,18 +6336,9 @@
         "points": 100,
         "sharePct": 0.18,
         "note": "",
-        "keywords": [
-          "fred taylor",
-          "fred taylor drive",
-          "fred taylor and irving schottenstein",
+        "aliases": [
           "the fred taylor stop",
-          "south loop fred taylor",
-          "the Fred Taylor Drive",
-          "i think Fred Taylor Drive",
-          "the Fred Taylor",
-          "i think Fred Taylor",
-          "the Fred Taylor and Irving Schottenstein",
-          "i think Fred Taylor and Irving Schottenstein"
+          "south loop fred taylor"
         ]
       }
     ]
@@ -9094,12 +6362,10 @@
         "points": 10,
         "sharePct": 22,
         "note": "",
-        "keywords": [
-          "block o",
-          "the block o",
+        "aliases": [
+          "blocko",
           "football student section",
-          "block o section",
-          "i think Block O"
+          "block o section"
         ]
       },
       {
@@ -9111,15 +6377,9 @@
         "points": 30,
         "sharePct": 6,
         "note": "",
-        "keywords": [
-          "nuthouse",
-          "the nuthouse",
-          "buckeye nuthouse",
-          "basketball nuthouse",
-          "i think the NutHouse",
-          "i think NutHouse",
-          "the Buckeye NutHouse",
-          "i think Buckeye NutHouse"
+        "aliases": [
+          "nut house",
+          "basketball nuthouse"
         ]
       },
       {
@@ -9130,15 +6390,9 @@
         "points": 60,
         "sharePct": 2,
         "note": "",
-        "keywords": [
-          "buckeye sluggers",
-          "the sluggers",
+        "aliases": [
           "baseball section",
-          "sluggers",
-          "sluggers student section",
-          "the Buckeye Sluggers",
-          "i think Buckeye Sluggers",
-          "i think the Sluggers"
+          "sluggers student section"
         ]
       },
       {
@@ -9148,12 +6402,10 @@
         "points": 85,
         "sharePct": 0.7,
         "note": "",
-        "keywords": [
-          "knucklebucks",
-          "the knucklebucks",
+        "aliases": [
           "hockey section",
           "hockey student section",
-          "i think Knucklebucks"
+          "knuckle bucks"
         ]
       },
       {
@@ -9164,13 +6416,9 @@
         "points": 100,
         "sharePct": 0.25,
         "note": "",
-        "keywords": [
-          "connors crew",
-          "the crew",
+        "aliases": [
           "soccer student section",
-          "mens soccer section",
-          "the Connor's Crew",
-          "i think Connor's Crew"
+          "mens soccer section"
         ]
       }
     ]
@@ -9203,14 +6451,10 @@
         "points": 10,
         "sharePct": 18,
         "note": "",
-        "keywords": [
-          "ohio stadium",
-          "the stadium",
+        "aliases": [
           "horseshoe on the register",
           "historic stadium",
-          "registered stadium",
-          "the Ohio Stadium",
-          "i think Ohio Stadium"
+          "registered stadium"
         ]
       },
       {
@@ -9220,14 +6464,10 @@
         "points": 10,
         "sharePct": 12,
         "note": "",
-        "keywords": [
-          "orton hall",
-          "orton",
+        "aliases": [
           "historic orton",
           "orton on the register",
-          "the orton building",
-          "the Orton Hall",
-          "i think Orton Hall"
+          "the orton building"
         ]
       },
       {
@@ -9237,14 +6477,10 @@
         "points": 30,
         "sharePct": 6,
         "note": "",
-        "keywords": [
-          "hayes hall",
-          "hayes",
+        "aliases": [
           "oldest hayes",
           "hayes on the register",
-          "historic hayes",
-          "the Hayes Hall",
-          "i think Hayes Hall"
+          "historic hayes"
         ]
       },
       {
@@ -9254,14 +6490,10 @@
         "points": 100,
         "sharePct": 0.3,
         "note": "",
-        "keywords": [
-          "hale hall",
-          "hale",
+        "aliases": [
           "old union",
           "the first union",
-          "historic hale",
-          "the Hale Hall",
-          "i think Hale Hall"
+          "historic hale"
         ]
       }
     ]
@@ -9293,16 +6525,10 @@
         "points": 10,
         "sharePct": 14,
         "note": "",
-        "keywords": [
-          "archie griffin",
-          "archie",
+        "aliases": [
           "maxwell archie",
           "archie the trophy",
-          "griffin maxwell",
-          "the Archie Griffin",
-          "i think Archie Griffin",
-          "the Archie",
-          "i think Archie"
+          "griffin maxwell"
         ]
       },
       {
@@ -9312,14 +6538,10 @@
         "points": 10,
         "sharePct": 11,
         "note": "",
-        "keywords": [
-          "eddie george",
-          "eddie",
+        "aliases": [
           "doak walker eddie",
           "george the back",
-          "eddie george maxwell",
-          "the Eddie George",
-          "i think Eddie George"
+          "eddie george maxwell"
         ]
       },
       {
@@ -9330,16 +6552,9 @@
         "points": 10,
         "sharePct": 9,
         "note": "",
-        "keywords": [
-          "orlando pace",
-          "pace",
+        "aliases": [
           "pancake",
-          "the pancake",
-          "two lombardis pace",
-          "the Orlando Pace",
-          "i think Orlando Pace",
-          "the Pace",
-          "i think Pace"
+          "two lombardis pace"
         ]
       },
       {
@@ -9349,14 +6564,10 @@
         "points": 10,
         "sharePct": 8,
         "note": "",
-        "keywords": [
-          "jeremiah smith",
-          "jeremiah",
+        "aliases": [
           "j smith",
           "maxwell jeremiah",
-          "2026 maxwell",
-          "the Jeremiah Smith",
-          "i think Jeremiah Smith"
+          "2026 maxwell"
         ]
       },
       {
@@ -9367,16 +6578,10 @@
         "points": 30,
         "sharePct": 4,
         "note": "",
-        "keywords": [
-          "chris spielman",
-          "spielman",
+        "aliases": [
           "lombardi spielman",
           "spielman the linebacker",
-          "chris the lombardi",
-          "the Chris Spielman",
-          "i think Chris Spielman",
-          "the Spielman",
-          "i think Spielman"
+          "chris the lombardi"
         ]
       },
       {
@@ -9388,15 +6593,9 @@
         "points": 30,
         "sharePct": 3.2,
         "note": "",
-        "keywords": [
-          "aj hawk",
-          "hawk",
+        "aliases": [
           "lombardi hawk",
-          "aj the linebacker",
-          "the A.J. Hawk",
-          "i think A.J. Hawk",
-          "the Hawk",
-          "i think Hawk"
+          "aj the linebacker"
         ]
       },
       {
@@ -9408,18 +6607,9 @@
         "points": 30,
         "sharePct": 2.6,
         "note": "",
-        "keywords": [
-          "howard cassady",
-          "hopalong",
-          "cassady",
+        "aliases": [
           "maxwell cassady",
-          "hopalong maxwell",
-          "the Howard Cassady",
-          "i think Howard Cassady",
-          "the Hopalong",
-          "i think Hopalong",
-          "the Cassady",
-          "i think Cassady"
+          "hopalong maxwell"
         ]
       },
       {
@@ -9430,16 +6620,10 @@
         "points": 60,
         "sharePct": 1.4,
         "note": "",
-        "keywords": [
-          "john hicks",
-          "hicks",
+        "aliases": [
           "lombardi hicks",
           "hicks the lineman",
-          "two trophies hicks",
-          "the John Hicks",
-          "i think John Hicks",
-          "the Hicks",
-          "i think Hicks"
+          "two trophies hicks"
         ]
       },
       {
@@ -9450,16 +6634,10 @@
         "points": 60,
         "sharePct": 1.1,
         "note": "",
-        "keywords": [
-          "bob ferguson",
-          "ferguson",
+        "aliases": [
           "maxwell ferguson",
           "ferguson the back",
-          "bob the maxwell",
-          "the Bob Ferguson",
-          "i think Bob Ferguson",
-          "the Ferguson",
-          "i think Ferguson"
+          "bob the maxwell"
         ]
       },
       {
@@ -9470,16 +6648,10 @@
         "points": 100,
         "sharePct": 0.22,
         "note": "",
-        "keywords": [
-          "jim stillwagon",
-          "stillwagon",
+        "aliases": [
           "first lombardi",
           "stillwagon the nose",
-          "1970 stillwagon",
-          "the Jim Stillwagon",
-          "i think Jim Stillwagon",
-          "the Stillwagon",
-          "i think Stillwagon"
+          "1970 stillwagon"
         ]
       }
     ]

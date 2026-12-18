@@ -12,7 +12,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from fan_phrases import attach_keywords
+from fan_phrases import attach_aliases, validate_aliases
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -422,7 +422,7 @@ PROMPTS = [
         "Paul Brown's Buckeyes. The first title the university claims, in the middle of the war.",
         [
             A(10, 18, "2014"),
-            A(10, 14, "2024 | 2025"),
+            A(10, 14, "2024"),
             A(10, 11, "2002"),
             A(30, 5, "1968"),
             A(30, 4, "1970"),
@@ -1026,7 +1026,8 @@ def main() -> None:
         if len(day) != 7 or len(set(day)) != 7:
             raise SystemExit(f"bad day {day}")
 
-    attach_keywords(PROMPTS)
+    attach_aliases(PROMPTS)
+    validate_aliases(PROMPTS)
 
     blocked = ("dahmer", "strychnine", "john barclay", "frederick clark", "gator bowl")
     for prompt in PROMPTS:

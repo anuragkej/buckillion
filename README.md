@@ -40,7 +40,7 @@ Prompts live in `scripts/build_content.py`. That file is the editable source. `d
 
 1. Add a `P(...)` entry. Give it a unique `id`, a `Name ...` question a typical student can answer, a short hint, an `https` source, and exactly one 100-point answer whose first name equals `golden`.
 2. Keep points to 10, 15, 30, 60, 85, and 100. Use 15 only for a "Too Clever" answer, the obvious-obscure pick.
-3. `names[0]` is the canonical name. The rest are aliases. `scripts/fan_phrases.py` adds the ways fans actually type an answer (`keywords`). Matching strips punctuation and apostrophes, stems simple plurals (`crossing` → `cross`, `ms` → `m`), drops filler words (`the`, `a`, `of`, `out`, `on`, `do`, `we`), and accepts a keyword set when it points at one answer. A near-miss still asks you to confirm. Within one prompt, aliases must not collide after normalization.
+3. `names[0]` is the canonical name. The rest are spelling variants. `scripts/fan_phrases.py` adds nicknames that do not repeat that name (`aliases`). Matching strips punctuation, stems simple plurals, and drops filler such as "the" and "i think". A typo of an official name still asks you to confirm. Nicknames score on the first submit. Within one prompt, names and aliases must not collide after normalization.
 4. Put the id in exactly one day inside `SCHEDULE`. Each day is 7 ids, and a prompt should not repeat inside a 6-day cycle.
 5. Run `npm run content`, then `npm test`.
 
