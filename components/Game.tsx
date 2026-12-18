@@ -1,10 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState, type ReactNode } from "react";
-import { FinishBurst, Plunge } from "@/components/Plunge";
+import { AnswerSequence, FinishBurst } from "@/components/Plunge";
 import { Scene } from "@/components/Scene";
 import { dailyForDate, formatCountdown, isPreviewDate, nextReset } from "@/lib/daily";
-import { haptic, prefersReducedMotion } from "@/lib/feel";
+import { haptic, prefersReducedMotion, sinkDuration } from "@/lib/feel";
 import { promptById } from "@/lib/content";
 import { applyLiveFacts, FALLBACK_FACTS, factsAreValid, type LiveFacts } from "@/lib/liveFacts";
 import { normalize } from "@/lib/matcher";
@@ -48,8 +48,9 @@ export function Game() {
   const [mounted, setMounted] = useState(false);
   const [facts, setFacts] = useState<LiveFacts>(FALLBACK_FACTS);
   const [now, setNow] = useState<number | null>(null);
-  const [plunge, setPlunge] = useState(0);
   const [shake, setShake] = useState(0);
+  const [sinking, setSinking] = useState(false);
+  const [held, setHeld] = useState<{ score: number; depth: number } | null>(null);
   const [draftEpoch, setDraftEpoch] = useState(0);
 
   const saveRef = useRef(save);
@@ -248,15 +249,33 @@ export function Game() {
       return;
     }
     resolving.current = true;
+    const previousScore = scoreOf(current);
     const next = withAnswer(current, judged.answer);
     commit(next);
     clearDraft();
     setPending(null);
     setNotice(null);
-    setPlunge((value) => value + 1);
+    const motion = sinkDuration(judged.answer.points, prefersReducedMotion());
+    if (motion.ms === 0) {
+      setHeld(null);
+      setSinking(false);
+      celebrate(judged.answer);
+    } else {
+      setHeld({ score: previousScore, depth: depthForPoints(previousScore) });
+      setSinking(true);
+    }
     setPhase("feedback");
-    haptic(judged.answer.points >= 85 ? "great" : judged.answer.points > 0 ? "hit" : "miss");
-    if (saveRef.current?.settings.sound) toneFor(judged.answer.tier);
+  }
+
+  function celebrate(answer: SavedAnswer) {
+    haptic(answer.points >= 85 ? "great" : answer.points > 0 ? "hit" : "miss");
+    if (saveRef.current?.settings.sound) toneFor(answer.tier);
+  }
+
+  function revealAnswer() {
+    const last = runRef.current?.answers.at(-1);
+    setHeld(null);
+    if (last) celebrate(last);
   }
 
   function resolveTimeout() {
@@ -268,6 +287,8 @@ export function Game() {
     const current = runRef.current;
     if (!current) return;
     resolving.current = false;
+    setSinking(false);
+    setHeld(null);
     if (current.answers.length >= 7) {
       const done: SavedRun = {
         ...current,
@@ -341,7 +362,9 @@ export function Game() {
 
   const score = run ? scoreOf(run) : 0;
   const depth = depthForPoints(score);
-  const zone = zoneForDepth(phase === "start" ? 0 : depth);
+  const shownScore = held?.score ?? score;
+  const shownDepth = held?.depth ?? depth;
+  const zone = zoneForDepth(phase === "start" ? 0 : shownDepth);
   const prompt = phase === "countdown" || phase === "prompt" ? currentPrompt() : null;
   const last = run && run.answers.length > 0 ? run.answers[run.answers.length - 1] : null;
   const stats = save && daily ? statsFor(save, daily.dateKey) : null;
@@ -352,8 +375,8 @@ export function Game() {
 
   return (
     <div ref={gameRef} className={`game ${reduce ? "reduce-motion" : ""}`}>
-      <Scene depth={phase === "start" ? 0 : depth} plunge={plunge} />
-      {(phase === "prompt" || phase === "countdown" || phase === "feedback") && <DepthRuler depth={depth} />}
+      <Scene depth={phase === "start" ? 0 : shownDepth} />
+      {(phase === "prompt" || phase === "countdown" || phase === "feedback") && <DepthRuler depth={shownDepth} />}
       <div className={`shell ${phase === "start" ? "is-start" : "is-playing"}`}>
         <div className={`topbar ${phase === "start" ? "" : "play-top"}`}>
           <button className="icon-btn" type="button" aria-label="Menu" onClick={() => setMenu(true)}>
@@ -370,7 +393,7 @@ export function Game() {
           </button>
         </div>
         {phase !== "start" && (
-          <Hud score={score} depth={depth} zoneName={zone.name} index={run?.answers.length ?? 0} active={phase !== "feedback"} />
+          <Hud score={shownScore} depth={shownDepth} zoneName={zone.name} index={run?.answers.length ?? 0} active={phase !== "feedback"} />
         )}
 
         {phase === "start" && (
@@ -404,6 +427,8 @@ export function Game() {
             startedAt={phase === "prompt" ? run.promptStartedAt : null}
             gameRef={gameRef}
             feedback={phase === "feedback" ? last : null}
+            sinking={sinking}
+            onRevealed={revealAnswer}
             finalRound={run.answers.length >= 7}
             onEdit={(value) => {
               draftRef.current = value;
@@ -416,7 +441,6 @@ export function Game() {
             onNext={descend}
           />
         )}
-        {phase === "feedback" && last && <Plunge key={`${last.promptId}-${plunge}`} answer={last} />}
         {phase === "results" && <FinishBurst />}
 
         {phase === "results" && run && daily && (
@@ -550,7 +574,7 @@ function shareText(run: SavedRun, daily: Daily): string {
   });
 }
 
-function TweenText({ value, format, className = "hud-value" }: { value: number; format: (n: number) => string; className?: string }) {
+function TweenText({ value, format, className = "hud-value", duration = 820 }: { value: number; format: (n: number) => string; className?: string; duration?: number }) {
   const node = useRef<HTMLSpanElement>(null);
   const shown = useRef(value);
   useEffect(() => {
@@ -558,7 +582,7 @@ function TweenText({ value, format, className = "hud-value" }: { value: number; 
     if (!el) return;
     const from = shown.current;
     const to = value;
-    if (prefersReducedMotion() || from === to) {
+    if (prefersReducedMotion() || duration <= 0 || from === to) {
       shown.current = to;
       el.textContent = format(Math.round(to));
       return;
@@ -566,7 +590,7 @@ function TweenText({ value, format, className = "hud-value" }: { value: number; 
     const started = performance.now();
     let frame = 0;
     const step = (now: number) => {
-      const t = Math.min(1, (now - started) / 820);
+      const t = Math.min(1, (now - started) / duration);
       const eased = 1 - Math.pow(1 - t, 3);
       const next = from + (to - from) * eased;
       shown.current = next;
@@ -575,7 +599,7 @@ function TweenText({ value, format, className = "hud-value" }: { value: number; 
     };
     frame = requestAnimationFrame(step);
     return () => cancelAnimationFrame(frame);
-  }, [format, value]);
+  }, [duration, format, value]);
   return (
     <span ref={node} className={className}>
       {format(Math.round(shown.current))}
@@ -589,7 +613,7 @@ function Hud({ score, depth, zoneName, index, active }: { score: number; depth: 
     <div className="hud" aria-label="Score and depth">
       <div className="hud-block">
         <span className="hud-label">Depth</span>
-        <TweenText value={depth} format={formatMeters} />
+        <TweenText value={depth} format={formatMeters} duration={0} />
         <span className="hud-zone">{zoneName}</span>
       </div>
       <div className="pips" aria-label={`Prompt ${Math.min(shown + 1, 7)} of 7`}>
@@ -599,7 +623,7 @@ function Hud({ score, depth, zoneName, index, active }: { score: number; depth: 
       </div>
       <div className="hud-block right">
         <span className="hud-label">Score</span>
-        <TweenText value={score} format={formatScore} />
+        <TweenText value={score} format={formatScore} duration={0} />
       </div>
     </div>
   );
@@ -701,6 +725,8 @@ function Play({
   startedAt,
   gameRef,
   feedback,
+  sinking,
+  onRevealed,
   finalRound,
   onEdit,
   onSubmit,
@@ -719,6 +745,8 @@ function Play({
   startedAt: number | null;
   gameRef: { current: HTMLDivElement | null };
   feedback: SavedAnswer | null;
+  sinking: boolean;
+  onRevealed: () => void;
   finalRound: boolean;
   onEdit: (value: string) => void;
   onSubmit: () => void;
@@ -772,7 +800,15 @@ function Play({
     <>
       <div className="prompt-wrap">
         {feedback ? (
-          <FeedbackCard answer={feedback} prompt={prompt} finalRound={finalRound} onNext={onNext} />
+          <AnswerSequence
+            key={feedback.promptId}
+            answer={feedback}
+            prompt={prompt}
+            sinking={sinking}
+            finalRound={finalRound}
+            onRevealed={onRevealed}
+            onNext={onNext}
+          />
         ) : (
           <section className="prompt-card card-swap" key={prompt.id} aria-live="polite">
             <p className="pixel-label" style={{ color: "#9ad7ff" }}>Prompt {index + 1} of 7</p>
@@ -828,34 +864,6 @@ function Play({
         <p className={noticeClass} role="status">{notice ?? ""}</p>
       </div>
     </>
-  );
-}
-
-function FeedbackCard({
-  answer,
-  prompt,
-  finalRound,
-  onNext,
-}: {
-  answer: SavedAnswer;
-  prompt: Prompt;
-  finalRound: boolean;
-  onNext: () => void;
-}) {
-  const meta = tierMeta(answer.tier);
-  const sunk = depthForPoints(answer.points);
-  return (
-    <section className={`feedback card-swap ${answer.points > 0 ? "hit" : "miss"}`} aria-live="polite">
-      <p className="tier-name" style={{ color: meta.color }}>{meta.emoji} {meta.label}</p>
-      <p className="quote">{answer.canonical ? `“${answer.canonical}”` : answer.guess ? `“${answer.guess}”` : "No answer"}</p>
-      <p className="sink">+{answer.points} pts · sink {formatMeters(sunk)}</p>
-      <p className="flavor">{meta.flavor}</p>
-      {answer.tier === "buckillion" && <p className="why">{prompt.goldenWhy}</p>}
-      <p className="fine">{zoneForDepth(sunk).name}</p>
-      <button className="btn" type="button" onPointerDown={keepFieldFocused} onClick={onNext}>
-        ▼ {finalRound ? "Surface" : "Descend"} ▼
-      </button>
-    </section>
   );
 }
 

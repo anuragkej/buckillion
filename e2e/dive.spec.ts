@@ -28,12 +28,21 @@ async function letTheClockRunOut(page: Page) {
   for (let step = 0; step < 8; step += 1) {
     if (await page.locator(".tier-name").count()) return;
     await page.clock.fastForward(5_000);
+    if (await page.locator(".sink-chip").count()) await page.clock.fastForward(2_600);
   }
+}
+
+async function settleSink(page: Page) {
+  if (!(await page.locator(".sink-chip").count())) return;
+  await page.clock.fastForward(50);
+  await page.clock.fastForward(2_600);
 }
 
 async function dive(page: Page, answer: string) {
   await page.getByLabel("Your answer").fill(answer);
   await page.getByRole("button", { name: "Dive", exact: true }).click();
+  await page.locator(".sink-chip, .tier-name, .notice.confirm, .notice.bad").first().waitFor({ state: "visible" });
+  await settleSink(page);
 }
 
 async function nextRound(page: Page) {
@@ -81,6 +90,7 @@ test("plays a full dive, then the next New York day", async ({ page }, testInfo)
   await dive(page, "archie grifin");
   await expect(page.getByText("corrects to Archie Griffin, submit again to confirm")).toBeVisible();
   await page.getByRole("button", { name: "Dive", exact: true }).click();
+  await settleSink(page);
   await expect(page.getByText("+10 pts")).toBeVisible();
   await nextRound(page);
 
@@ -206,6 +216,64 @@ test("the dive button stays on screen at phone widths", async ({ page }) => {
     expect(overflow, `overflow at ${width}`).toBeLessThanOrEqual(1);
   }
   expect(errors.filter((line) => /hydration|minified react error #418/i.test(line))).toEqual([]);
+});
+
+test("the tier stays hidden until the sink finishes", async ({ page }) => {
+  await page.clock.install({ time: new Date(LAUNCH) });
+  for (const [width, height] of [
+    [390, 844],
+    [812, 800],
+  ] as const) {
+    await page.setViewportSize({ width, height });
+    await page.goto("/");
+    await page.evaluate(() => localStorage.clear());
+    await page.reload();
+    await page.getByRole("button", { name: /begin descent/i }).click();
+    await passCountdown(page);
+    await page.getByLabel("Your answer").fill("The Shoe");
+    await page.getByRole("button", { name: "Dive", exact: true }).click();
+
+    const chip = page.locator(".sink-chip");
+    await expect(chip).toBeVisible();
+    await expect(chip).toHaveText("The Shoe");
+    await expect(page.locator(".tier-name")).toHaveCount(0);
+    await expect(page.locator(".sink-lines")).toContainText("Squirrel");
+    await expect(page.locator(".sink-lines")).toContainText("One in a Buckillion");
+    await expect(page.locator(".hud-value").nth(0)).toHaveText("0 m");
+    await expect(page.locator(".hud-value").nth(1)).toHaveText("0");
+
+    await page.clock.fastForward(800);
+    await expect(page.locator(".tier-name")).toHaveCount(0);
+
+    await page.clock.fastForward(200);
+    await expect(page.locator(".tier-name")).toHaveText("🐿️ Squirrel");
+    await expect(page.locator(".hud-value").nth(0)).toHaveText("100 m");
+    await expect(page.locator(".hud-value").nth(1)).toHaveText("10");
+    await expect(page.locator(".sink-chip")).toHaveCount(0);
+
+    for (const locator of [page.getByRole("button", { name: "Dive", exact: true }), page.getByLabel("Your answer")]) {
+      const box = await locator.boundingBox();
+      expect(box, `controls at ${width}`).not.toBeNull();
+      expect(box!.x).toBeGreaterThanOrEqual(-1);
+      expect(box!.y).toBeGreaterThanOrEqual(-1);
+      expect(box!.x + box!.width).toBeLessThanOrEqual(width + 1);
+      expect(box!.y + box!.height).toBeLessThanOrEqual(height + 1);
+    }
+    const fit = await page.evaluate(() => {
+      const scene = document.querySelector(".scene")?.getBoundingClientRect();
+      const overflow = document.documentElement.scrollWidth - document.documentElement.clientWidth;
+      const sceneInside = Boolean(
+        scene &&
+          scene.left >= -1 &&
+          scene.top >= -1 &&
+          scene.right <= window.innerWidth + 1 &&
+          scene.bottom <= window.innerHeight + 1,
+      );
+      return { overflow, sceneInside };
+    });
+    expect(fit.overflow).toBeLessThanOrEqual(1);
+    expect(fit.sceneInside).toBe(true);
+  }
 });
 
 test("a prior day's save does not lock the real dive", async ({ page }) => {
