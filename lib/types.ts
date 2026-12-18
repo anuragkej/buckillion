@@ -16,8 +16,8 @@ export type Answer = {
   points: Exclude<Points, 0>;
   sharePct: number;
   note: string;
-  /** Extra fan phrasings. Each one is a keyword set, matched after stemming. */
-  keywords?: string[];
+  /** Nicknames that do not repeat the official name. Exact only; never fuzzy. */
+  aliases?: string[];
 };
 
 export type Decoy = {

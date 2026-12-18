@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { PROMPTS, SCHEDULE } from "@/lib/content";
-import { normalize, squeeze } from "@/lib/matcher";
+import { contentTokens, normalize, squeeze } from "@/lib/matcher";
 
 const ALLOWED = new Set([10, 15, 30, 60, 85, 100]);
 const BLOCKED = ["dahmer", "strychnine", "john barclay", "frederick clark", "gator bowl"];
@@ -36,7 +36,15 @@ describe("content", () => {
         expect(answer.sharePct).toBeGreaterThan(0);
         share += answer.sharePct;
         const local = new Set<string>();
-        for (const name of answer.names) {
+        const nameSets = answer.names
+          .map((name) => new Set(contentTokens(name)))
+          .filter((tokens) => tokens.size > 0);
+        for (const alias of answer.aliases ?? []) {
+          const tokens = new Set(contentTokens(alias));
+          const derivable = nameSets.some((name) => [...tokens].every((token) => name.has(token)));
+          expect(derivable, `${prompt.id} derivable alias ${alias}`).toBe(false);
+        }
+        for (const name of [...answer.names, ...(answer.aliases ?? [])]) {
           const key = squeeze(normalize(name));
           if (local.has(key)) continue;
           local.add(key);

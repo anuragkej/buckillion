@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { promptById } from "@/lib/content";
-import { contentTokens, damerauLevenshtein, matchAnswer, normalize } from "@/lib/matcher";
+import { contentTokens, damerauLevenshtein, matchAnswer, maxFuzzyDistance, normalize } from "@/lib/matcher";
+import { judgeGuess } from "@/lib/turn";
 import type { Prompt } from "@/lib/types";
 
 const sample: Prompt = {
@@ -32,6 +33,15 @@ describe("damerauLevenshtein", () => {
   it("counts a transposition as one", () => {
     expect(damerauLevenshtein("thompsno", "thompson")).toBe(1);
     expect(damerauLevenshtein("thompson", "thompson")).toBe(0);
+  });
+});
+
+describe("maxFuzzyDistance", () => {
+  it("allows no edits under length 5", () => {
+    expect(maxFuzzyDistance(4)).toBe(0);
+    expect(maxFuzzyDistance(5)).toBe(1);
+    expect(maxFuzzyDistance(9)).toBe(1);
+    expect(maxFuzzyDistance(10)).toBe(2);
   });
 });
 
@@ -98,6 +108,25 @@ describe("matchAnswer", () => {
     const state = matchAnswer(schools, "sparty");
     expect(state.kind).toBe("hit");
     if (state.kind === "hit") expect(state.answer.names[0]).toBe("Michigan State");
+  });
+
+  it("does not fuzzy-match a nickname, and sends st to the longer school", () => {
+    const schools = promptById("big_ten");
+    expect(matchAnswer(schools, "sparky").kind).toBe("none");
+    expect(matchAnswer(schools, "state").kind).toBe("none");
+    const abbreviated = matchAnswer(schools, "michigan st");
+    expect(abbreviated.kind).toBe("hit");
+    if (abbreviated.kind === "hit") {
+      expect(abbreviated.answer.names[0]).toBe("Michigan State");
+      expect(abbreviated.via).toBe("exact");
+    }
+    expect(matchAnswer(promptById("title_years"), "2025").kind).toBe("none");
+
+    const typo = judgeGuess(schools, "michign", null, false);
+    expect(typo.type).toBe("confirm");
+    if (typo.type === "confirm") expect(typo.pending.canonical).toBe("Michigan");
+    const again = judgeGuess(schools, "michign", typo.type === "confirm" ? typo.pending : null, false);
+    expect(again.type).toBe("score");
   });
 
   it("accepts real Heisman answers and rejects a close miss", () => {

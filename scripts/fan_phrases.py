@@ -1,10 +1,14 @@
-"""Natural ways a Buckeye would type each answer.
+"""Nicknames a Buckeye would type that do not repeat the official name.
 
-`attach_keywords` stores them on the answer. The matcher stems, drops filler
-words, and accepts a keyword set when it points at one answer.
+`attach_aliases` stores those on the answer. Phrases the matcher can already
+derive (the name, "the …", "i think …") are dropped. Short aliases have to be
+on SHORT_OK. Edit distance never runs on this list.
 """
 
 from __future__ import annotations
+
+import re
+import unicodedata
 
 # prompt id + canonical name -> extra phrasings fans actually use.
 OVERRIDES: dict[tuple[str, str], list[str]] = {
@@ -62,7 +66,7 @@ OVERRIDES: dict[tuple[str, str], list[str]] = {
     ("songs", "The Navy Hymn"): ["navy hymn", "the navy hymn", "eternal father", "eternal father strong to save", "skull session hymn"],
     ("big_ten", "Michigan"): ["michigan", "ttun", "that team up north", "the team up north", "beat michigan week", "um", "michigan wolverines"],
     ("big_ten", "Penn State"): ["penn state", "psu", "penn st", "pennsylvania state", "happy valley"],
-    ("big_ten", "Michigan State"): ["michigan state", "msu", "sparty", "state", "michigan state spartans"],
+    ("big_ten", "Michigan State"): ["michigan state", "msu", "sparty", "michigan state spartans"],
     ("big_ten", "Wisconsin"): ["wisconsin", "wisco", "the badgers", "wisconsin badgers", "mad town"],
     ("big_ten", "USC"): ["usc", "southern cal", "southern california", "sc", "the trojans"],
     ("big_ten", "Oregon"): ["oregon", "the ducks", "oregon ducks", "eugene", "oregon team"],
@@ -101,7 +105,7 @@ OVERRIDES: dict[tuple[str, str], list[str]] = {
     ("football_traditions", "Buckeye Leaves"): ["buckeye leaves", "helmet stickers", "buckeye leaf", "leaf stickers", "stickers on the helmet"],
     ("football_traditions", "Hang On Sloopy"): ["hang on sloopy", "sloopy", "sloopy in the fourth", "play sloopy", "the sloopy chant"],
     ("football_traditions", "Victory Bell"): ["victory bell", "the victory bell", "ring the victory bell", "bell after a win", "stadium victory bell"],
-    ("football_traditions", "Tunnel of Pride"): ["tunnel of pride", "the tunnel", "run out the tunnel", "pride tunnel", "player tunnel"],
+    ("football_traditions", "Tunnel of Pride"): ["tunnel of pride", "run out the tunnel", "pride tunnel", "player tunnel"],
     ("football_traditions", "Senior Tackle"): ["senior tackle", "the senior tackle", "seniors tackle", "last tackle tradition", "senior day tackle"],
     ("football_traditions", "Ramp Entrance"): ["ramp entrance", "the ramp", "band ramp", "coming up the ramp", "ramp into the shoe"],
     ("football_traditions", "Card stunts"): ["card stunts", "card stunt", "the card section", "stadium cards", "flash cards"],
@@ -110,7 +114,7 @@ OVERRIDES: dict[tuple[str, str], list[str]] = {
     ("residence_halls", "Lincoln Tower"): ["lincoln tower", "lincoln", "the lincoln tower", "north campus lincoln", "linc tower"],
     ("residence_halls", "Morrill Tower"): ["morrill tower", "morrill", "the morrill tower", "morrill north", "morrill towers"],
     ("residence_halls", "Taylor Tower"): ["taylor tower", "taylor", "the taylor tower", "taylor north", "taylor dorm"],
-    ("residence_halls", "Park-Stradley"): ["park stradley", "park-stradley", "stradley", "park", "p s hall"],
+    ("residence_halls", "Park-Stradley"): ["park stradley", "park-stradley", "stradley", "p s hall"],
     ("residence_halls", "Smith-Steeb"): ["smith steeb", "smith-steeb", "steeb", "smith and steeb", "south campus steeb"],
     ("residence_halls", "Jones Tower"): ["jones tower", "jones", "the jones tower", "jones dorm", "jones on south"],
     ("residence_halls", "Scott House"): ["scott house", "scott", "the scott house", "scott dorm", "live in scott"],
@@ -174,7 +178,7 @@ OVERRIDES: dict[tuple[str, str], list[str]] = {
     ("michigan_week", "Gold Pants"): ["gold pants", "the gold pants", "gold pants charm", "pants for beating michigan", "gold pant"],
     ("michigan_week", "Scarlet Letter Saturday"): ["scarlet letter saturday", "wear scarlet", "scarlet saturday", "all scarlet saturday", "scarlet out"],
     ("michigan_week", "Rivalry Run"): ["rivalry run", "the rivalry run", "rivalry 5k", "the 5k", "michigan week run"],
-    ("michigan_week", "Tunnel of Pride"): ["tunnel of pride", "the tunnel", "pride tunnel", "run through the tunnel", "michigan week tunnel"],
+    ("michigan_week", "Tunnel of Pride"): ["tunnel of pride", "pride tunnel", "run through the tunnel", "michigan week tunnel"],
     ("michigan_week", "Blood Battle"): ["blood battle", "the blood battle", "blood drive", "rivalry blood drive", "versiti blood battle"],
     ("venues", "Ohio Stadium"): ["ohio stadium", "the shoe", "the horseshoe", "football stadium", "at the shoe"],
     ("venues", "Schottenstein Center"): ["schottenstein center", "the schott", "schott", "value city arena", "at the schott"],
@@ -196,7 +200,7 @@ OVERRIDES: dict[tuple[str, str], list[str]] = {
     ("campus_slang", "Buckeye Nuthouse"): ["buckeye nuthouse", "nuthouse", "the nut house", "nut house", "student section nuthouse"],
     ("campus_slang", "Afro Duck"): ["afro duck", "the afro duck", "mirror lake duck", "the duck", "crested duck"],
     ("title_years", "2014"): ["2014", "twenty fourteen", "2014 season", "the 2014 title", "cardale year"],
-    ("title_years", "2024"): ["2024", "2025", "twenty twenty four", "the 2024 title", "last title 2024"],
+    ("title_years", "2024"): ["2024", "twenty twenty four", "the 2024 title", "last title 2024"],
     ("title_years", "2002"): ["2002", "twenty oh two", "the 2002 title", "tressel 2002", "2002 national title"],
     ("title_years", "1968"): ["1968", "nineteen sixty eight", "the 1968 title", "68 title", "woody 1968"],
     ("title_years", "1970"): ["1970", "nineteen seventy", "the 1970 title", "70 title", "woody 1970"],
@@ -465,38 +469,179 @@ OVERRIDES: dict[tuple[str, str], list[str]] = {
 }
 
 
+# Normalized form. Short aliases (under 5 characters, or one short token) that
+# are real acronyms or fan shorthand. Anything else that short is dropped.
+SHORT_OK = {
+    "5k",
+    "apo",
+    "arb",
+    "ati",
+    "band",
+    "bds",
+    "bse",
+    "cc",
+    "cls",
+    "cph",
+    "cvm",
+    "dl",
+    "duck",
+    "ducks",
+    "ehe",
+    "er",
+    "faes",
+    "gym",
+    "hoops",
+    "iu",
+    "lax",
+    "mc",
+    "msu",
+    "osi",
+    "pool",
+    "psu",
+    "red",
+    "rpac",
+    "sc",
+    "sel",
+    "t p",
+    "terps",
+    "ttun",
+    "ucla",
+    "ud",
+    "udub",
+    "um",
+    "umd",
+    "usc",
+    "usg",
+    "uw",
+    "vb",
+    "wex",
+    "whac",
+    "xc",
+}
+
+FILLERS = {
+    "a",
+    "an",
+    "answer",
+    "definitely",
+    "do",
+    "going",
+    "i",
+    "is",
+    "its",
+    "just",
+    "like",
+    "maybe",
+    "my",
+    "of",
+    "on",
+    "out",
+    "the",
+    "think",
+    "wanna",
+    "we",
+    "yeah",
+}
+
+
 def _squeeze(value: str) -> str:
     return "".join(ch for ch in value.lower() if ch.isalnum())
 
 
-def _generic(names: list[str]) -> list[str]:
-    phrases: list[str] = []
-    for name in names:
-        phrases.append(name)
-        phrases.append(name.lower())
-        phrases.append(f"{name}?")
-        if name.lower().startswith("the "):
-            phrases.append(name[4:])
-        else:
-            phrases.append(f"the {name}")
-        phrases.append(f"i think {name}")
-    return phrases
+def normalize(raw: str) -> str:
+    folded = unicodedata.normalize("NFKD", raw)
+    folded = "".join(ch for ch in folded if not unicodedata.combining(ch))
+    lowered = folded.lower().replace("'", "").replace("’", "")
+    spaced = re.sub(r"[^a-z0-9]+", " ", lowered).strip()
+    spaced = re.sub(r"\s+", " ", spaced)
+    if spaced.startswith("the "):
+        spaced = spaced[4:]
+    return spaced
 
 
-def attach_keywords(prompts: list[dict]) -> None:
+def stem_token(token: str) -> str:
+    if token in ("ms", "mz"):
+        return "m"
+    if token == "grey":
+        return "gray"
+    if len(token) <= 3:
+        return token
+    word = token
+    if word.endswith("ing") and len(word) >= 6:
+        word = word[:-3]
+        if word and word[-1] != "s" and len(word) >= 4 and word[-2] == word[-1]:
+            word = word[:-1]
+    elif word.endswith("ied") and len(word) >= 5:
+        word = f"{word[:-3]}y"
+    elif word.endswith("ed") and len(word) >= 5:
+        stem = word[:-2]
+        if len(stem) >= 3:
+            word = stem
+    elif word.endswith("es") and len(word) >= 5 and (
+        word.endswith("ses") or word.endswith("xes") or word.endswith("zes") or word.endswith("ches") or word.endswith("shes")
+    ):
+        word = word[:-2]
+    elif word.endswith("s") and not word.endswith("ss") and len(word) >= 5:
+        word = word[:-1]
+    return word
+
+
+def content_tokens(raw: str) -> list[str]:
+    norm = normalize(raw)
+    if not norm:
+        return []
+    tokens: list[str] = []
+    for part in norm.split(" "):
+        if part in FILLERS:
+            continue
+        stemmed = stem_token(part)
+        if not stemmed or stemmed in FILLERS:
+            continue
+        tokens.append(stemmed)
+    return tokens
+
+
+def _is_short(phrase: str) -> bool:
+    norm = normalize(phrase)
+    if len(norm) < 5:
+        return True
+    tokens = content_tokens(phrase)
+    return len(tokens) == 1 and len(tokens[0]) < 5
+
+
+def _wrong_year(canonical: str, phrase: str) -> bool:
+    canon = normalize(canonical)
+    alias = normalize(phrase)
+    return bool(re.fullmatch(r"\d{4}", canon) and re.fullmatch(r"\d{4}", alias) and canon != alias)
+
+
+def attach_aliases(prompts: list[dict]) -> None:
+    rejected: list[str] = []
     for prompt in prompts:
         owners: dict[str, str] = {}
         for answer in prompt["answers"]:
             for name in answer["names"]:
-                owners.setdefault(_squeeze(name), answer["names"][0])
+                owners.setdefault(_squeeze(normalize(name)), answer["names"][0])
         for answer in prompt["answers"]:
             canonical = answer["names"][0]
-            raw = OVERRIDES.get((prompt["id"], canonical), []) + _generic(answer["names"])
+            name_sets = [set(content_tokens(name)) for name in answer["names"]]
+            name_sets = [tokens for tokens in name_sets if tokens]
             kept: list[str] = []
             local: set[str] = set()
-            for phrase in raw:
-                key = _squeeze(phrase)
+            for phrase in OVERRIDES.get((prompt["id"], canonical), []):
+                key = _squeeze(normalize(phrase))
                 if not key or key in local:
+                    continue
+                tokens = content_tokens(phrase)
+                if not tokens:
+                    continue
+                token_set = set(tokens)
+                if any(token_set <= name_set for name_set in name_sets):
+                    continue
+                if _wrong_year(canonical, phrase):
+                    continue
+                if _is_short(phrase) and normalize(phrase) not in SHORT_OK:
+                    rejected.append(f"{prompt['id']} / {canonical} / {phrase!r}")
                     continue
                 owner = owners.get(key)
                 if owner and owner != canonical:
@@ -504,19 +649,39 @@ def attach_keywords(prompts: list[dict]) -> None:
                 local.add(key)
                 owners[key] = canonical
                 kept.append(phrase)
-            if len(kept) < 5:
-                for extra in (f"yeah {canonical}", f"my answer is {canonical}", f"definitely {canonical}"):
-                    key = _squeeze(extra)
-                    if not key or key in local:
-                        continue
-                    owner = owners.get(key)
-                    if owner and owner != canonical:
-                        continue
-                    local.add(key)
-                    owners[key] = canonical
-                    kept.append(extra)
-                    if len(kept) >= 5:
-                        break
-            if len(kept) < 5:
-                raise SystemExit(f"need 5 phrasings for {prompt['id']} / {canonical}, have {len(kept)}")
-            answer["keywords"] = kept
+            answer.pop("keywords", None)
+            if kept:
+                answer["aliases"] = kept
+            else:
+                answer.pop("aliases", None)
+    if rejected:
+        raise SystemExit("short alias not allowed:\n" + "\n".join(rejected))
+
+
+def validate_aliases(prompts: list[dict]) -> None:
+    for prompt in prompts:
+        seen: dict[str, str] = {}
+        for answer in prompt["answers"]:
+            canonical = answer["names"][0]
+            name_sets = [set(content_tokens(name)) for name in answer["names"]]
+            name_sets = [tokens for tokens in name_sets if tokens]
+            phrases = answer["names"] + list(answer.get("aliases") or [])
+            for phrase in phrases:
+                key = _squeeze(normalize(phrase))
+                if not key:
+                    continue
+                owner = seen.get(key)
+                if owner and owner != canonical:
+                    raise SystemExit(f"alias collision in {prompt['id']}: {phrase}")
+                seen[key] = canonical
+            for alias in answer.get("aliases") or []:
+                tokens = set(content_tokens(alias))
+                if tokens and any(tokens <= name_set for name_set in name_sets):
+                    raise SystemExit(f"derivable alias in {prompt['id']} / {canonical}: {alias}")
+                if _is_short(alias) and normalize(alias) not in SHORT_OK:
+                    raise SystemExit(f"short alias in {prompt['id']} / {canonical}: {alias}")
+                if _wrong_year(canonical, alias):
+                    raise SystemExit(f"wrong year alias in {prompt['id']} / {canonical}: {alias}")
+            for name in answer["names"][1:]:
+                if _wrong_year(canonical, name):
+                    raise SystemExit(f"wrong year name in {prompt['id']} / {canonical}: {name}")
